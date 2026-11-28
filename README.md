@@ -14,7 +14,7 @@ Die Box-App lädt `karten.json` von hier, so wie die Musiktruhe ihre Listen aus 
 | `ungefaehr` | `true` → Rückseite zeigt „um …“ |
 | `fach` | Weltgeschichte, Bauen & Erfinden, Hamburg, Neuseeland, Kunst, Design, Musik |
 | `wiki` | Titel des deutschen Wikipedia-Artikels; Quelle für Jahr und Bilder |
-| `bild` | optional: fester Dateiname auf Wikimedia Commons, sonst nimmt die Box das Hauptbild des Artikels |
+| `bild` | Dateiname auf Wikimedia Commons (von Hand ausgesucht); leer → Hauptbild des Artikels |
 | `text` | zwei Sätze für Kinder, selbst geschrieben (kein Wikipedia-Text) |
 
 Gleiches Jahr zählt beim Einordnen in beide Richtungen als richtig.
