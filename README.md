@@ -12,7 +12,7 @@ Die Box-App lädt `karten.json` von hier, so wie die Musiktruhe ihre Listen aus 
 | `titel` | Vorderseite, ohne Jahreszahl |
 | `jahr` | Rückseite; negativ = vor Christus |
 | `ungefaehr` | `true` → Rückseite zeigt „um …“ |
-| `fach` | Weltgeschichte, Bauen & Erfinden, Hamburg, Neuseeland, Kunst, Design, Musik, Entdeckungen |
+| `fach` | Weltgeschichte, Bauen & Erfinden, Hamburg, Neuseeland, Kunst, Design, Musik, Entdeckungen, Bremen |
 | `wiki` | Titel des deutschen Wikipedia-Artikels; Quelle für Jahr und Bilder |
 | `bild` | Dateiname auf Wikimedia Commons (von Hand ausgesucht); leer → Hauptbild des Artikels |
 | `text` | zwei Sätze für Kinder, selbst geschrieben (kein Wikipedia-Text) |
