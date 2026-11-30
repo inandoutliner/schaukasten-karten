@@ -13,64 +13,73 @@
 <link rel="icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <style>
-  @font-face { font-family: "Jost"; src: url("schrift/Jost.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+  /* Schriften wie auf dem Fernseher: Handschrift für Ansagen, Kartendruck für alles Gedruckte */
+  @font-face { font-family: "Kartendruck"; src: url("schrift/kartendruck.woff2") format("woff2"); font-display: swap; }
+  @font-face { font-family: "Schaukasten Hand"; src: url("schrift/hand.woff2") format("woff2"); font-display: swap; }
   :root {
     --filz: #0e1a15;
     --filz2: #15251e;
     --papier: #f4ede0;
+    --ankerpapier: #e9dfc9;
     --tinte: #1f3a68;
     --gruen: #2e8b57;
     --rot: #c0392b;
-    --hell: rgba(255,255,255,.88);
-    --leise: rgba(255,255,255,.55);
-    --linie: rgba(255,255,255,.16);
+    --hell: #fff;
+    --leise: rgba(255,255,255,.6);
+    --linie: rgba(255,255,255,.2);
+    --druck: "Kartendruck", -apple-system, system-ui, sans-serif;
+    --hand: "Schaukasten Hand", "Kartendruck", cursive;
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body { margin: 0; height: 100%; background: var(--filz); color: var(--hell); }
   body {
-    font: 16px/1.4 "Jost", -apple-system, system-ui, sans-serif;
+    font: 16px/1.4 var(--druck); font-synthesis: none;
     display: flex; flex-direction: column;
     padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
     overscroll-behavior: none;
     -webkit-user-select: none; user-select: none;
   }
+  /* Handschrift: weiß und eine Spur kräftiger, damit sie auf dem Filz gut lesbar ist */
+  .hand { font-family: var(--hand); font-weight: normal; color: var(--hell); -webkit-text-stroke: .6px currentColor; letter-spacing: .01em; }
+  /* Jahreszahlen immer in Kartendruck, auch mitten in der Handschrift */
+  .zahl { font-family: var(--druck); -webkit-text-stroke: 0; font-size: .82em; letter-spacing: 0; }
   button { font: inherit; color: inherit; cursor: pointer; }
   .knopf {
-    border: 0; border-radius: 999px; padding: 14px 22px; font-weight: 600; font-size: 17px;
-    background: var(--papier); color: var(--tinte); min-height: 48px;
+    border: 0; border-radius: 999px; padding: 13px 22px; font-size: 18px;
+    background: var(--papier); color: var(--tinte); min-height: 50px;
     transition: transform .1s ease, opacity .2s;
   }
   .knopf:active { transform: scale(.97); }
-  .knopf.leise { background: transparent; color: var(--hell); box-shadow: inset 0 0 0 1.5px var(--linie); }
   .knopf:disabled { opacity: .35; }
   .link { background: none; border: 0; color: var(--leise); font-size: 14px; padding: 10px 6px; text-decoration: underline; text-underline-offset: 3px; }
 
   /* Kopf */
-  header { display: flex; align-items: baseline; gap: 12px; padding: 14px 18px 6px; }
-  header h1 { margin: 0; font-size: 24px; font-weight: 300; letter-spacing: .01em; flex: 1; }
-  header .stand { font-size: 15px; color: var(--leise); text-align: right; }
-  header .stand b { color: var(--hell); font-weight: 600; }
-  header button.zu { background: none; border: 0; color: var(--leise); font-size: 22px; padding: 0 0 0 8px; line-height: 1; }
+  header { display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; padding: 10px 18px 2px; }
+  header h1 { margin: 0; font-size: 34px; line-height: 1.1; flex: 1; }
+  header .stand { font-size: 24px; text-align: right; display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 0 4px; margin-left: auto; }
+  header .stand .nicht { opacity: .6; }
+  header button.zu { background: none; border: 0; color: var(--leise); font: 24px/1 var(--druck); padding: 4px 0 4px 10px; -webkit-text-stroke: 0; }
 
+  @media (max-width: 520px) { body.mehrere header h1 { display: none; } }
   main { flex: 1; display: flex; flex-direction: column; min-height: 0; }
 
   /* Startbildschirm */
-  .start { padding: 8px 18px 24px; overflow-y: auto; flex: 1; }
-  .start h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--leise); font-weight: 600; margin: 22px 0 10px; }
+  .start { padding: 0 18px 24px; overflow-y: auto; flex: 1; }
+  .start h2 { font-size: 26px; margin: 22px 0 8px; }
   .wahl { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .wahl button {
     border: 0; border-radius: 16px; padding: 14px; text-align: left; background: var(--filz2);
     box-shadow: inset 0 0 0 1.5px var(--linie); min-height: 84px;
   }
-  .wahl button b { display: block; font-size: 17px; }
+  .wahl button b { display: block; font-size: 18px; font-weight: normal; }
   .wahl button span { font-size: 13px; color: var(--leise); }
   .wahl button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px var(--papier); background: #1d3329; }
   .chips { display: flex; flex-wrap: wrap; gap: 8px; }
   .chips button {
-    border: 0; border-radius: 999px; padding: 8px 14px; font-size: 14px; background: var(--filz2);
+    border: 0; border-radius: 999px; padding: 8px 14px; font-size: 15px; background: var(--filz2);
     box-shadow: inset 0 0 0 1.5px var(--linie); color: var(--leise);
   }
-  .chips button[aria-pressed="true"] { background: var(--papier); color: var(--tinte); box-shadow: none; font-weight: 600; }
+  .chips button[aria-pressed="true"] { background: var(--papier); color: var(--tinte); box-shadow: none; }
   .zeilen { display: flex; flex-direction: column; gap: 8px; }
   .zeile { display: flex; gap: 8px; align-items: center; }
   .zeile input {
@@ -83,102 +92,103 @@
   .hinweis { font-size: 13px; color: var(--leise); margin: 6px 2px 0; }
   .los { position: sticky; bottom: 0; padding-top: 22px; background: linear-gradient(transparent, var(--filz) 30%); display: flex; flex-direction: column; gap: 6px; }
   .los .knopf { width: 100%; }
+  details.nachweis { margin-top: 28px; font-size: 12px; color: var(--leise); }
+  details.nachweis summary { cursor: pointer; padding: 6px 0; }
+  details.nachweis p { margin: 4px 0; line-height: 1.35; }
 
   /* Zeitstrahl */
-  .strahl-wrap { position: relative; padding: 4px 0 2px; }
-  .strahl-wer { padding: 0 18px; font-size: 14px; color: var(--leise); min-height: 20px; }
+  .strahl-wrap { position: relative; flex: 0 0 auto; }
+  .strahl-wer { padding: 0 18px; font-size: 20px; min-height: 22px; }
   .strahl {
-    display: flex; align-items: center; overflow-x: auto; overflow-y: hidden;
-    padding: 14px 18px 18px; scroll-snap-type: x proximity; scrollbar-width: none;
+    position: relative; display: flex; align-items: center; overflow-x: auto; overflow-y: hidden;
+    padding: 10px 18px 12px; scroll-snap-type: x proximity; scrollbar-width: none;
     -webkit-overflow-scrolling: touch;
   }
   .strahl::-webkit-scrollbar { display: none; }
-  .strahl::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 2px; background: var(--linie); pointer-events: none; }
+  .strahl-wrap::before { content: ""; position: absolute; left: 0; right: 0; bottom: calc(12px + 75px); height: 2px; background: var(--linie); pointer-events: none; }
   .mini {
-    position: relative; flex: 0 0 auto; width: 92px; height: 138px; border-radius: 9px; background: var(--papier);
-    color: var(--tinte); display: flex; flex-direction: column; padding: 5px; box-shadow: 0 4px 14px rgba(0,0,0,.35);
+    position: relative; flex: 0 0 auto; width: 100px; height: 150px; border-radius: 10px; background: var(--papier);
+    color: var(--tinte); display: flex; flex-direction: column; padding: 5px 5px 4px; box-shadow: 0 4px 14px rgba(0,0,0,.35);
     scroll-snap-align: center;
   }
-  .mini img, .mini .ohne { width: 100%; height: 62px; object-fit: cover; border-radius: 5px; background: rgba(31,58,104,.12); display: block; }
-  .mini .t { font-size: 10.5px; line-height: 1.2; font-weight: 600; text-align: center; margin-top: 5px; flex: 1; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; }
-  .mini .j { font-size: 17px; font-weight: 700; text-align: center; letter-spacing: .01em; }
-  .mini.anker { background: #e9dfc9; box-shadow: inset 0 0 0 2px rgba(31,58,104,.4), 0 4px 14px rgba(0,0,0,.35); justify-content: center; }
-  .mini.anker .t { flex: 0; font-size: 16px; -webkit-line-clamp: 2; margin: 0 0 6px; }
+  .mini img, .mini .ohne { width: 100%; height: 64px; flex: 0 0 64px; object-fit: cover; border-radius: 6px; background: rgba(31,58,104,.12); display: block; }
+  .mini .t { font-size: 11px; line-height: 1.18; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: anywhere; text-align: center; margin-top: 5px; flex: 1; min-height: 0; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; }
+  .mini .j { font-size: 21px; line-height: 1.1; text-align: center; white-space: nowrap; }
+  .mini.anker { background: var(--ankerpapier); box-shadow: inset 0 0 0 2px rgba(31,58,104,.4), 0 4px 14px rgba(0,0,0,.35); justify-content: center; }
+  .mini.anker .t { flex: 0 0 auto; font: 24px/1.05 var(--hand); -webkit-text-stroke: .4px currentColor; -webkit-line-clamp: 3; margin: 0 0 8px; }
   .mini.neu-da { animation: rein .45s ease; }
   .mini.richtig { box-shadow: 0 0 0 3px var(--gruen), 0 4px 14px rgba(0,0,0,.35); }
-  .mini.falsch { box-shadow: 0 0 0 3px var(--rot), 0 4px 14px rgba(0,0,0,.35); opacity: .9; }
+  .mini.richtig .j { color: var(--gruen); }
   @keyframes rein { from { transform: translateY(-30px) scale(.8); opacity: 0; } }
 
   .luecke {
-    flex: 0 0 auto; width: 34px; height: 120px; margin: 0 2px; border-radius: 10px; border: 0; background: none;
+    flex: 0 0 auto; width: 34px; height: 130px; margin: 0 2px; border-radius: 10px; border: 0; background: none;
     display: flex; align-items: center; justify-content: center; position: relative; z-index: 1;
     transition: width .22s ease, background .2s;
   }
   .luecke::after {
-    content: "+"; width: 26px; height: 26px; border-radius: 50%; background: var(--filz); color: var(--leise);
+    content: "+"; width: 26px; height: 26px; border-radius: 50%; background: var(--filz); color: var(--hell);
     box-shadow: inset 0 0 0 1.5px var(--linie); display: flex; align-items: center; justify-content: center; font-size: 18px; line-height: 1;
   }
-  .luecke.an { width: 92px; background: rgba(244,237,224,.1); box-shadow: inset 0 0 0 2px var(--papier); }
-  .luecke.an::after { content: "hier"; width: auto; height: auto; padding: 4px 10px; border-radius: 999px; background: var(--papier); color: var(--tinte); font-size: 13px; font-weight: 600; box-shadow: none; }
+  .luecke.an { width: 100px; background: rgba(244,237,224,.1); box-shadow: inset 0 0 0 2px var(--papier); }
+  .luecke.an::after { content: "hier"; width: auto; height: auto; padding: 4px 10px; border-radius: 999px; background: var(--papier); color: var(--tinte); font-size: 14px; box-shadow: none; }
   .strahl.ziehen .luecke::after { background: #1d3329; }
 
-  /* Die neue Karte */
-  .tisch { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 6px 18px 10px; min-height: 0; gap: 12px; }
-  .gross {
-    width: min(74vw, 290px, 44vh); aspect-ratio: 1 / 1.42; perspective: 1200px; position: relative; touch-action: none;
-  }
-  .gross.offen { width: min(52vw, 220px, 30vh); transition: width .4s ease; }
-  .gross.offen .hinten .j { font-size: clamp(36px, 11vw, 52px); }
-  .gross.offen .hinten .t { font-size: 15px; }
-  .tisch:has(.offen) { justify-content: flex-start; overflow-y: auto; }
+  /* Tisch: die neue Karte nimmt sich nur den Platz, der frei ist */
+  .tisch { flex: 1; display: flex; flex-direction: column; align-items: center; padding: 4px 18px 8px; min-height: 0; gap: 8px; overflow-y: auto; }
+  .platz { flex: 1 1 0; min-height: 120px; width: 100%; container-type: size; display: flex; align-items: center; justify-content: center; }
+  .gross { height: min(100cqh, 100cqw * 1.42, 460px); aspect-ratio: 1 / 1.42; perspective: 1200px; container-type: inline-size; position: relative; touch-action: none; }
   .gross .innen { position: absolute; inset: 0; transition: transform .6s cubic-bezier(.3,.7,.2,1); transform-style: preserve-3d; }
   .gross.dreh .innen { transform: rotateY(180deg); }
   .seite {
     position: absolute; inset: 0; border-radius: 16px; background: var(--papier); color: var(--tinte);
-    backface-visibility: hidden; -webkit-backface-visibility: hidden; padding: 10px; display: flex; flex-direction: column;
-    box-shadow: 0 14px 40px rgba(0,0,0,.45);
+    backface-visibility: hidden; -webkit-backface-visibility: hidden; padding: 9px; display: flex; flex-direction: column;
+    box-shadow: 0 14px 40px rgba(0,0,0,.45); overflow: hidden;
   }
-  .seite.hinten { transform: rotateY(180deg); align-items: center; justify-content: center; text-align: center; padding: 18px; }
+  /* kleine Karte (kleines Handy, langer Text): nur noch die Jahreszahl */
+  @container (max-width: 150px) { .hinten .t, .seite .f { display: none; } }
+  .seite.hinten { transform: rotateY(180deg); align-items: center; justify-content: center; text-align: center; padding: 14px; }
   .seite img, .seite .ohne { width: 100%; flex: 1; min-height: 0; object-fit: cover; border-radius: 10px; background: rgba(31,58,104,.12); display: block; pointer-events: none; }
-  .seite .t { font-size: clamp(15px, 4.6vw, 19px); line-height: 1.2; font-weight: 600; text-align: center; margin: 10px 4px 4px; }
-  .seite .f { font-size: 12px; text-align: center; text-transform: uppercase; letter-spacing: .08em; opacity: .55; }
-  .hinten .j { font-size: clamp(44px, 15vw, 64px); font-weight: 700; line-height: 1; letter-spacing: -.01em; }
-  .hinten .t { margin-top: 12px; }
-  .hinten .marke { margin-top: 14px; font-weight: 700; font-size: 15px; padding: 6px 14px; border-radius: 999px; color: #fff; }
-  .hinten.ok .marke { background: var(--gruen); }
-  .hinten.nein .marke { background: var(--rot); }
+  .seite .t { font-size: clamp(13px, 8.5cqw, 22px); line-height: 1.15; text-align: center; margin: 8px 2px 2px; }
+  .seite .f { font-size: clamp(9px, 4.4cqw, 12px); text-align: center; text-transform: uppercase; letter-spacing: .08em; opacity: .55; }
+  .hinten .j { font-size: clamp(30px, 24cqw, 72px); line-height: 1; white-space: nowrap; }
+  .hinten .t { margin-top: 10px; }
+  .hinten.ok { box-shadow: inset 0 0 0 4px var(--gruen), 0 14px 40px rgba(0,0,0,.45); }
+  .hinten.ok .j { color: var(--gruen); }
+  .hinten.nein { box-shadow: inset 0 0 0 4px var(--rot), 0 14px 40px rgba(0,0,0,.45); }
+  .hinten.nein .j { color: var(--rot); }
   .gross.fliegt { transition: transform .25s ease; }
   .gross.zieht { transition: none; z-index: 5; }
   .gross.wackel { animation: wackel .5s ease; }
   @keyframes wackel { 20%,60% { transform: translateX(-8px); } 40%,80% { transform: translateX(8px); } }
 
-  .sagt { text-align: center; font-size: 15px; color: var(--leise); min-height: 21px; padding: 0 10px; }
-  .sagt b { color: var(--hell); font-weight: 600; }
-  .text { text-align: center; font-size: 15px; line-height: 1.45; max-width: 520px; color: var(--hell); margin: 0; }
-  .quelle { text-align: center; font-size: 11px; color: var(--leise); max-width: 520px; margin: -4px 0 0; }
-  .unten { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 0 18px 14px; }
+  .sagt { flex: 0 0 auto; text-align: center; font-size: 24px; line-height: 1.15; min-height: 28px; padding: 0 6px; }
+  .sagt.gross-sagt { font-size: 34px; }
+  .text { flex: 0 0 auto; text-align: center; font-size: 15.5px; line-height: 1.42; max-width: 520px; color: var(--hell); margin: 0; }
+  .unten { flex: 0 0 auto; display: flex; flex-direction: column; align-items: center; gap: 0; padding: 4px 18px 10px; }
   .unten .knopf { width: min(100%, 420px); }
-  .unten .reihe { display: flex; gap: 6px; }
 
   .ende { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 24px; gap: 14px; }
-  .ende h2 { font-size: 34px; font-weight: 300; margin: 0; }
-  .ende p { margin: 0; color: var(--leise); max-width: 420px; }
+  .ende h2 { font-size: 48px; line-height: 1.1; margin: 0; }
+  .ende p { margin: 0; color: var(--hell); max-width: 420px; }
 
   .laden { flex: 1; display: flex; align-items: center; justify-content: center; color: var(--leise); padding: 24px; text-align: center; }
   .toast {
     position: fixed; left: 50%; bottom: calc(env(safe-area-inset-bottom) + 90px); transform: translateX(-50%);
-    background: var(--papier); color: var(--tinte); padding: 10px 16px; border-radius: 999px; font-size: 14px; font-weight: 600;
-    box-shadow: 0 8px 24px rgba(0,0,0,.4); display: flex; gap: 12px; align-items: center; z-index: 20;
+    background: var(--papier); color: var(--tinte); padding: 10px 16px; border-radius: 999px; font-size: 14px;
+    box-shadow: 0 8px 24px rgba(0,0,0,.4); display: flex; gap: 12px; align-items: center; z-index: 20; max-width: 92vw;
   }
   .toast[hidden] { display: none; }
-  .toast button { background: none; border: 0; color: var(--tinte); text-decoration: underline; font-weight: 700; padding: 0; }
+  .toast button { background: none; border: 0; color: var(--tinte); text-decoration: underline; padding: 0; }
 
   @media (min-width: 760px) {
-    .mini { width: 112px; height: 166px; }
-    .mini img, .mini .ohne { height: 78px; }
-    .mini .t { font-size: 12px; }
-    .luecke { height: 146px; }
-    .luecke.an { width: 112px; }
+    .mini { width: 116px; height: 172px; }
+    .mini img, .mini .ohne { height: 80px; flex-basis: 80px; }
+    .mini .t { font-size: 12.5px; }
+    .mini .j { font-size: 24px; }
+    .luecke { height: 150px; }
+    .luecke.an { width: 116px; }
+    .strahl-wrap::before { bottom: calc(12px + 86px); }
   }
   @media (prefers-reduced-motion: reduce) {
     .gross .innen, .luecke, .gross.fliegt { transition: none; }
@@ -188,8 +198,8 @@
 </head>
 <body>
 <header>
-  <h1>Schaukasten</h1>
-  <div class="stand" id="stand"></div>
+  <h1 class="hand">Schaukasten</h1>
+  <div class="stand hand" id="stand"></div>
 </header>
 <main id="main"><div class="laden">Karten werden geladen …</div></main>
 <div id="toast" class="toast" hidden></div>
@@ -353,6 +363,7 @@ function aussortieren() {
 
 function zeige(aufdecken) {
   const kopf = $("#stand");
+  document.body.classList.toggle("mehrere", !!S && ansicht === "spiel" && S.modus === "gegeneinander");
   if (ansicht === "start" || !S) { kopf.innerHTML = S ? `<button class="zu" aria-label="Zurück zum Spiel" onclick="ansicht='spiel';zeige()">→</button>` : ""; return zeigeStart(); }
   kopf.innerHTML = standText() + `<button class="zu" aria-label="Spiel beenden" onclick="ansicht='start';zeige()">×</button>`;
   if (S.phase === "ende") return zeigeEnde();
@@ -362,9 +373,9 @@ function zeige(aufdecken) {
 function standText() {
   if (S.modus === "gemeinsam") {
     const p = S.spieler[0];
-    return `<b>${punkte(p)}</b> von ${S.ziel}${p.fehler ? ` · ${p.fehler} daneben` : ""}`;
+    return `${punkte(p)} von ${S.ziel}`;
   }
-  return S.spieler.map((p, i) => i === S.amZug ? `<b>${esc(p.name)} ${punkte(p)}</b>` : `${esc(p.name)} ${punkte(p)}`).join(" · ");
+  return S.spieler.map((p, i) => `<span class="${i === S.amZug ? "" : "nicht"}">${esc(p.name)} ${punkte(p)}</span>`).join("&ensp;");
 }
 
 function miniHtml(x, extra = "") {
@@ -392,20 +403,20 @@ function zeigeSpiel(aufdecken) {
   const b = bildUrl(k);
   let sagt;
   if (offen) {
-    sagt = e.richtig ? `<b>Richtig!</b>` : `<b>Daneben.</b> Gehört ${lueckeText(e.richtigAn, r)}.`;
+    sagt = e.richtig ? "Richtig!" : `Knapp daneben – gehört ${lueckeText(e.richtigAn, r)}`;
   } else if (S.luecke >= 0) {
     sagt = `Legen ${lueckeText(S.luecke)}?`;
   } else {
-    sagt = S.modus === "gegeneinander" ? `<b>${esc(p.name)}</b> ist dran. Wohin gehört die Karte?` : `Wohin gehört die Karte? Lücke antippen oder Karte hochziehen.`;
+    sagt = S.modus === "gegeneinander" ? `${esc(p.name)} ist dran` : `Wohin gehört die Karte?`;
   }
 
   $("#main").innerHTML = `
     <div class="strahl-wrap">
-      ${S.modus === "gegeneinander" ? `<div class="strahl-wer">Zeitstrahl von ${esc(p.name)}</div>` : ""}
+      ${S.modus === "gegeneinander" ? `<div class="strahl-wer hand">Zeitstrahl von ${esc(p.name)}</div>` : ""}
       <div class="strahl" id="strahl">${strahl}</div>
     </div>
     <div class="tisch">
-      <div class="gross ${offen ? "offen" : ""} ${offen && !aufdecken ? "dreh" : ""}" id="gross" aria-live="polite">
+      <div class="platz"><div class="gross ${offen && !aufdecken ? "dreh" : ""}" id="gross" aria-live="polite">
         <div class="innen">
           <div class="seite vorne">
             ${b ? `<img src="${esc(b)}" alt="">` : `<div class="ohne"></div>`}
@@ -415,18 +426,17 @@ function zeigeSpiel(aufdecken) {
           <div class="seite hinten ${offen ? (e.richtig ? "ok" : "nein") : ""}">
             <div class="j">${esc(jahrText(k))}</div>
             <div class="t">${esc(k.titel)}</div>
-            ${offen ? `<div class="marke">${e.richtig ? "Richtig" : "Daneben"}</div>` : ""}
           </div>
         </div>
-      </div>
-      <div class="sagt">${sagt}</div>
-      ${offen ? `<p class="text">${esc(k.text)}</p>${k.urheber ? `<p class="quelle">Bild: ${esc(k.urheber)}</p>` : ""}` : ""}
+      </div></div>
+      <div class="sagt hand ${offen && e.richtig ? "gross-sagt" : ""}">${sagt.replace(/\d+/g, '<span class="zahl">$&</span>')}</div>
+      ${offen ? `<p class="text">${esc(k.text)}</p>` : ""}
     </div>
     <div class="unten">
       ${offen
         ? `<button class="knopf" id="weiter">${S.sieger ? "Zum Ergebnis" : S.modus === "gegeneinander" ? `Weiter: ${esc(S.spieler[(S.amZug + 1) % S.spieler.length].name)}` : "Nächste Karte"}</button>`
         : `<button class="knopf" id="legen" ${S.luecke < 0 ? "disabled" : ""}>Hier legen</button>
-           <div class="reihe"><button class="link" id="raus">Karte aussortieren</button></div>`}
+           <button class="link" id="raus">Karte aussortieren</button>`}
     </div>`;
 
   const st = $("#strahl");
@@ -513,7 +523,7 @@ function zeigeEnde() {
   let titel, text;
   if (S.sieger && S.modus === "gegeneinander") {
     titel = `${esc(S.sieger)} gewinnt!`;
-    text = S.spieler.map(p => `${esc(p.name)}: ${punkte(p)} Karten`).join(" · ");
+    text = S.spieler.map(p => `${esc(p.name)}: ${punkte(p)} ${punkte(p) === 1 ? "Karte" : "Karten"}`).join(" · ");
   } else if (S.sieger) {
     titel = "Geschafft!";
     const p = S.spieler[0];
@@ -525,7 +535,7 @@ function zeigeEnde() {
   const r = S.spieler[S.modus === "gegeneinander" ? S.spieler.findIndex(p => p.name === S.sieger) : 0] || S.spieler[0];
   $("#main").innerHTML = `
     <div class="ende">
-      <h2>${titel}</h2>
+      <h2 class="hand">${titel}</h2>
       <p>${text}</p>
     </div>
     <div class="strahl-wrap"><div class="strahl">${r.reihe.map(x => miniHtml(x)).join("")}</div></div>
@@ -541,27 +551,27 @@ function zeigeStart() {
   $("#main").innerHTML = `
     <div class="start">
       ${S ? `<p class="hinweis" style="margin-top:4px">Ein Spiel läuft noch. <button class="link" onclick="ansicht='spiel';zeige()">Weiterspielen</button></p>` : ""}
-      <h2>Wie spielt ihr?</h2>
+      <h2 class="hand">Wie spielt ihr?</h2>
       <div class="wahl">
         <button data-modus="gemeinsam" aria-pressed="${E.modus === "gemeinsam"}"><b>Gemeinsam</b><span>ein Zeitstrahl für alle</span></button>
         <button data-modus="gegeneinander" aria-pressed="${E.modus === "gegeneinander"}"><b>Gegeneinander</b><span>Handy reihum weitergeben</span></button>
       </div>
       ${E.modus === "gegeneinander" ? `
-        <h2>Wer spielt mit?</h2>
+        <h2 class="hand">Wer spielt mit?</h2>
         <div class="zeilen" id="namen">${E.namen.map((n, i) => `
           <div class="zeile"><input value="${esc(n)}" data-i="${i}" placeholder="Name ${i + 1}" maxlength="16" autocomplete="off">
           ${E.namen.length > 2 ? `<button class="weg" data-weg="${i}" aria-label="Entfernen">×</button>` : ""}</div>`).join("")}
         </div>
         ${E.namen.length < 4 ? `<button class="link" id="mehr">+ noch jemand</button>` : ""}` : ""}
-      <h2>Wie viele Karten bis zum Ziel?</h2>
+      <h2 class="hand">Wie viele Karten bis zum Ziel?</h2>
       <div class="chips" id="ziel">${[5, 10, 15, 20].map(z => `<button data-z="${z}" aria-pressed="${E.ziel === z}">${z}</button>`).join("")}</div>
-      <h2>Fächer</h2>
+      <h2 class="hand">Fächer</h2>
       <div class="chips" id="faecher">
         <button data-f="" aria-pressed="${alleF}">Alle</button>
         ${FAECHER.map(f => `<button data-f="${esc(f)}" aria-pressed="${E.faecher.includes(f)}">${esc(f)}</button>`).join("")}
       </div>
       <p class="hinweis">${anzahl} Karten im Spiel${geloescht.length ? ` · ${geloescht.length} aussortiert <button class="link" id="zurueck">alle zurückholen</button>` : ""}</p>
-      <h2>Ankerkarten</h2>
+      <h2 class="hand">Ankerkarten</h2>
       <div class="zeilen" id="anker">${E.anker.map((a, i) => `
         <div class="zeile"><input value="${esc(a.titel)}" data-a="${i}" placeholder="z. B. Oma geboren" maxlength="24" autocomplete="off">
         <input class="jahr" value="${Number.isInteger(a.jahr) ? a.jahr : ""}" data-aj="${i}" inputmode="numeric" placeholder="Jahr" maxlength="5">
@@ -570,6 +580,9 @@ function zeigeStart() {
       <button class="link" id="ankerneu">+ Ankerkarte</button>
       <p class="hinweis">Liegen fest auf jedem Zeitstrahl und zählen nicht mit. Bleiben nur auf diesem Gerät.</p>
       <div class="los"><button class="knopf" id="los">Los geht’s</button></div>
+      <details class="nachweis"><summary>Bildnachweise</summary>
+        ${[...KARTEN.values()].filter(k => k.urheber).map(k => `<p>${esc(k.titel)}: ${esc(k.urheber)}</p>`).join("")}
+      </details>
     </div>`;
 
   const m = $("#main");

@@ -1,3 +1,9 @@
+Schriften der Web-App
+
+kartendruck.woff2: „Kartendruck“, abgeleitet von Jost (The Jost Project Authors),
+SIL Open Font License 1.1 (Text unten).
+hand.woff2: eigene Handschrift.
+
 Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.

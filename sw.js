@@ -1,9 +1,9 @@
 // Offline-Speicher für den Schaukasten.
 // Seite + Schrift: sofort aus dem Speicher, im Hintergrund auffrischen.
 // Karten (json): erst Netz, sonst Speicher. Bilder: Speicher zuerst (die Seite legt sie vorab hinein).
-const SEITE = "schaukasten-seite-1";
+const SEITE = "schaukasten-seite-2";
 const BILDER = "schaukasten-bilder";
-const GRUNDLAGE = ["./", "index.html", "schrift/Jost.ttf", "manifest.webmanifest", "apple-touch-icon.png"];
+const GRUNDLAGE = ["./", "index.html", "schrift/kartendruck.woff2", "schrift/hand.woff2", "manifest.webmanifest", "apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(SEITE).then(c => c.addAll(GRUNDLAGE)).then(() => self.skipWaiting()));

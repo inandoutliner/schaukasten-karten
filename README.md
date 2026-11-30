@@ -23,7 +23,7 @@ Gleiches Jahr zählt beim Einordnen in beide Richtungen als richtig.
 
 ## Bilder
 
-Die Bilder liegen fertig vorbereitet im Repo: `bilder/<id>.webp` (kürzere Seite 420 px, etwa 30 KB), Urheber und Lizenz in `bilder.json`. Box, iPhone und später die Web-App laden nur diese Dateien und fragen nicht selbst bei Wikipedia nach.
+Die Bilder liegen fertig vorbereitet im Repo: `bilder/<id>.webp` (kürzere Seite 420 px, etwa 30 KB), Urheber und Lizenz in `bilder.json`. Box, iPhone und Web-App laden nur diese Dateien und fragen nicht selbst bei Wikipedia nach.
 
 - **Neue Karte:** in `karten.json` eintragen und pushen. Eine GitHub Action („Bilder vorbereiten“) holt das Bild, legt es ins Repo und prüft danach alle Karten. Danach einmal „Pull“ in GitHub Desktop.
 - **Von Hand:** `python3 werkzeuge/bilder.py` (nur neue oder geänderte Karten; `--alle` holt alles neu, `cheops` nur diese Karte). Braucht Pillow (`pip install pillow`).
@@ -33,14 +33,14 @@ Die Bilder liegen fertig vorbereitet im Repo: `bilder/<id>.webp` (kürzere Seite
 ## Web-App
 
 - `index.html` (Spiel, alles in einer Datei), `sw.js` (Offline-Speicher), `manifest.webmanifest`, Icons.
-- Schrift: Jost (`schrift/`, SIL Open Font License).
+- Schriften wie auf dem Fernseher: Handschrift für Ansagen, „Kartendruck“ (aus Jost, SIL Open Font License) für Karten und Text (`schrift/`).
 - Die Spielregeln entsprechen der Box: gleiches Jahr zählt in beide Richtungen, Ankerkarten zählen nicht mit.
 
 ## Regeln
 
 - Öffentliches Repo: keine Namen, Geburtsjahre oder Fotos aus der Familie. Persönliche Ankerkarten werden nur lokal in der App eingetragen.
 - Nur belegte Jahre; Quelle ist der Wikipedia-Artikel in `wiki`.
-- Bilder nur von Wikimedia Commons, mit Urheber und Lizenz in der Anzeige.
+- Bilder nur von Wikimedia Commons. Urheber und Lizenz stehen gesammelt unter „Bildnachweise“ auf der Startseite der Web-App, nicht im Spiel.
 
 ## Vorgemerkt
 
