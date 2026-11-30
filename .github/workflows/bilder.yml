@@ -1,0 +1,36 @@
+# Neue oder geänderte Karten bekommen ihr Bild von selbst:
+# karten.json ändern und pushen → GitHub holt die Bilder und legt sie ins Repo.
+name: Bilder vorbereiten
+
+on:
+  push:
+    branches: [main]
+    paths: [karten.json, werkzeuge/bilder.py]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bilder
+  cancel-in-progress: false
+
+jobs:
+  bilder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Bilder holen
+        run: python3 werkzeuge/bilder.py || true
+      - name: Ins Repo legen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add bilder bilder.json
+          git diff --cached --quiet || (git commit -m "Bilder vorbereitet" && git push)
+      - name: Karten prüfen
+        run: python3 werkzeuge/pruefe.py

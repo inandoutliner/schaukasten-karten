@@ -19,6 +19,15 @@ Die Box-App lädt `karten.json` von hier, so wie die Musiktruhe ihre Listen aus 
 
 Gleiches Jahr zählt beim Einordnen in beide Richtungen als richtig.
 
+## Bilder
+
+Die Bilder liegen fertig vorbereitet im Repo: `bilder/<id>.webp` (kürzere Seite 420 px, etwa 30 KB), Urheber und Lizenz in `bilder.json`. Box, iPhone und später die Web-App laden nur diese Dateien und fragen nicht selbst bei Wikipedia nach.
+
+- **Neue Karte:** in `karten.json` eintragen und pushen. Eine GitHub Action („Bilder vorbereiten“) holt das Bild, legt es ins Repo und prüft danach alle Karten. Danach einmal „Pull“ in GitHub Desktop.
+- **Von Hand:** `python3 werkzeuge/bilder.py` (nur neue oder geänderte Karten; `--alle` holt alles neu, `cheops` nur diese Karte). Braucht Pillow (`pip install pillow`).
+- **Prüfen:** `python3 werkzeuge/pruefe.py` meldet doppelte IDs, fehlende Felder, Karten ohne Bild und Titel, die das Jahr verraten.
+- Ein anderes Bild für eine Karte: Dateinamen in `bild` ändern, das Bild wird beim nächsten Lauf neu geholt.
+
 ## Regeln
 
 - Öffentliches Repo: keine Namen, Geburtsjahre oder Fotos aus der Familie. Persönliche Ankerkarten werden nur lokal in der App eingetragen.

@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "hinweis": "Karten für den Schaukasten (Box-App, Zeitstrahl-Spiel). jahr < 0 = vor Christus. Bilder lädt die Box zum Wikipedia-Artikel (wiki) von Wikimedia Commons, mit Urheber und Lizenz.",
+  "hinweis": "Karten für den Schaukasten (Box-App, Zeitstrahl-Spiel). jahr < 0 = vor Christus. Bilder liegen fertig in bilder/<id>.webp, Urheber und Lizenz in bilder.json (werkzeuge/bilder.py).",
   "karten": [
     {"id": "cheops", "titel": "Die Cheops-Pyramide wird gebaut", "jahr": -2560, "ungefaehr": true, "fach": "Weltgeschichte", "wiki": "Cheops-Pyramide", "text": "In Ägypten stapeln Arbeiter über zwei Millionen riesige Steinblöcke zu einem Grabmal für den König Cheops. Fast 4000 Jahre lang ist sie das höchste Bauwerk der Welt.", "bild": "Kheops-Pyramid.jpg"},
     {"id": "pompeji", "titel": "Der Vesuv verschüttet Pompeji", "jahr": 79, "fach": "Weltgeschichte", "wiki": "Pompeji", "text": "Der Vulkan Vesuv bricht aus und begräbt die römische Stadt Pompeji unter Asche. Weil alles so gut erhalten blieb, weiß man heute genau, wie die Römer gelebt haben.", "bild": "Pompeii Forum & Mt. Vesuvius (9809458366).jpg"},
