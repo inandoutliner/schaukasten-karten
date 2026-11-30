@@ -2,6 +2,8 @@
 
 Karten für den **Schaukasten**, ein Zeitstrahl-Spiel (wie Hitster) auf der TV-Box. Gesteuert wird über die Fernbedienungs-App am iPhone: Die neue Karte wird zwischen die anderen gewischt, am Fernseher dreht sie sich um und zeigt das Jahr.
 
+**Auf dem Handy spielen:** [inandoutliner.github.io/schaukasten-karten](https://inandoutliner.github.io/schaukasten-karten/) – gemeinsam (ein Zeitstrahl) oder gegeneinander (Handy reihum), Karte hochziehen oder Lücke antippen. In Safari „Zum Home-Bildschirm“, dann klappt es auch offline. Spielstand, Ankerkarten und aussortierte Karten bleiben nur auf dem Gerät.
+
 Die Box-App lädt `karten.json` von hier, so wie die Musiktruhe ihre Listen aus [musik-listen](https://github.com/inandoutliner/musik-listen) lädt. Neue Karten können also dazukommen, ohne dass die App neu gebaut wird.
 
 ## Aufbau einer Karte
@@ -27,6 +29,12 @@ Die Bilder liegen fertig vorbereitet im Repo: `bilder/<id>.webp` (kürzere Seite
 - **Von Hand:** `python3 werkzeuge/bilder.py` (nur neue oder geänderte Karten; `--alle` holt alles neu, `cheops` nur diese Karte). Braucht Pillow (`pip install pillow`).
 - **Prüfen:** `python3 werkzeuge/pruefe.py` meldet doppelte IDs, fehlende Felder, Karten ohne Bild und Titel, die das Jahr verraten.
 - Ein anderes Bild für eine Karte: Dateinamen in `bild` ändern, das Bild wird beim nächsten Lauf neu geholt.
+
+## Web-App
+
+- `index.html` (Spiel, alles in einer Datei), `sw.js` (Offline-Speicher), `manifest.webmanifest`, Icons.
+- Schrift: Jost (`schrift/`, SIL Open Font License).
+- Die Spielregeln entsprechen der Box: gleiches Jahr zählt in beide Richtungen, Ankerkarten zählen nicht mit.
 
 ## Regeln
 

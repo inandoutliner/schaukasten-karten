@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Schaukasten</title>
+<meta name="apple-mobile-web-app-title" content="Schaukasten">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0e1a15">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  @font-face { font-family: "Jost"; src: url("schrift/Jost.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+  :root {
+    --filz: #0e1a15;
+    --filz2: #15251e;
+    --papier: #f4ede0;
+    --tinte: #1f3a68;
+    --gruen: #2e8b57;
+    --rot: #c0392b;
+    --hell: rgba(255,255,255,.88);
+    --leise: rgba(255,255,255,.55);
+    --linie: rgba(255,255,255,.16);
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; height: 100%; background: var(--filz); color: var(--hell); }
+  body {
+    font: 16px/1.4 "Jost", -apple-system, system-ui, sans-serif;
+    display: flex; flex-direction: column;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+    overscroll-behavior: none;
+    -webkit-user-select: none; user-select: none;
+  }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  .knopf {
+    border: 0; border-radius: 999px; padding: 14px 22px; font-weight: 600; font-size: 17px;
+    background: var(--papier); color: var(--tinte); min-height: 48px;
+    transition: transform .1s ease, opacity .2s;
+  }
+  .knopf:active { transform: scale(.97); }
+  .knopf.leise { background: transparent; color: var(--hell); box-shadow: inset 0 0 0 1.5px var(--linie); }
+  .knopf:disabled { opacity: .35; }
+  .link { background: none; border: 0; color: var(--leise); font-size: 14px; padding: 10px 6px; text-decoration: underline; text-underline-offset: 3px; }
+
+  /* Kopf */
+  header { display: flex; align-items: baseline; gap: 12px; padding: 14px 18px 6px; }
+  header h1 { margin: 0; font-size: 24px; font-weight: 300; letter-spacing: .01em; flex: 1; }
+  header .stand { font-size: 15px; color: var(--leise); text-align: right; }
+  header .stand b { color: var(--hell); font-weight: 600; }
+  header button.zu { background: none; border: 0; color: var(--leise); font-size: 22px; padding: 0 0 0 8px; line-height: 1; }
+
+  main { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+
+  /* Startbildschirm */
+  .start { padding: 8px 18px 24px; overflow-y: auto; flex: 1; }
+  .start h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--leise); font-weight: 600; margin: 22px 0 10px; }
+  .wahl { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .wahl button {
+    border: 0; border-radius: 16px; padding: 14px; text-align: left; background: var(--filz2);
+    box-shadow: inset 0 0 0 1.5px var(--linie); min-height: 84px;
+  }
+  .wahl button b { display: block; font-size: 17px; }
+  .wahl button span { font-size: 13px; color: var(--leise); }
+  .wahl button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px var(--papier); background: #1d3329; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chips button {
+    border: 0; border-radius: 999px; padding: 8px 14px; font-size: 14px; background: var(--filz2);
+    box-shadow: inset 0 0 0 1.5px var(--linie); color: var(--leise);
+  }
+  .chips button[aria-pressed="true"] { background: var(--papier); color: var(--tinte); box-shadow: none; font-weight: 600; }
+  .zeilen { display: flex; flex-direction: column; gap: 8px; }
+  .zeile { display: flex; gap: 8px; align-items: center; }
+  .zeile input {
+    flex: 1; min-width: 0; font: inherit; font-size: 16px; color: var(--hell); background: var(--filz2);
+    border: 0; border-radius: 12px; padding: 12px 14px; box-shadow: inset 0 0 0 1.5px var(--linie);
+    -webkit-user-select: text; user-select: text;
+  }
+  .zeile input.jahr { flex: 0 0 96px; }
+  .zeile button.weg { background: none; border: 0; color: var(--leise); font-size: 22px; padding: 6px 8px; }
+  .hinweis { font-size: 13px; color: var(--leise); margin: 6px 2px 0; }
+  .los { position: sticky; bottom: 0; padding-top: 22px; background: linear-gradient(transparent, var(--filz) 30%); display: flex; flex-direction: column; gap: 6px; }
+  .los .knopf { width: 100%; }
+
+  /* Zeitstrahl */
+  .strahl-wrap { position: relative; padding: 4px 0 2px; }
+  .strahl-wer { padding: 0 18px; font-size: 14px; color: var(--leise); min-height: 20px; }
+  .strahl {
+    display: flex; align-items: center; overflow-x: auto; overflow-y: hidden;
+    padding: 14px 18px 18px; scroll-snap-type: x proximity; scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .strahl::-webkit-scrollbar { display: none; }
+  .strahl::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 2px; background: var(--linie); pointer-events: none; }
+  .mini {
+    position: relative; flex: 0 0 auto; width: 92px; height: 138px; border-radius: 9px; background: var(--papier);
+    color: var(--tinte); display: flex; flex-direction: column; padding: 5px; box-shadow: 0 4px 14px rgba(0,0,0,.35);
+    scroll-snap-align: center;
+  }
+  .mini img, .mini .ohne { width: 100%; height: 62px; object-fit: cover; border-radius: 5px; background: rgba(31,58,104,.12); display: block; }
+  .mini .t { font-size: 10.5px; line-height: 1.2; font-weight: 600; text-align: center; margin-top: 5px; flex: 1; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; }
+  .mini .j { font-size: 17px; font-weight: 700; text-align: center; letter-spacing: .01em; }
+  .mini.anker { background: #e9dfc9; box-shadow: inset 0 0 0 2px rgba(31,58,104,.4), 0 4px 14px rgba(0,0,0,.35); justify-content: center; }
+  .mini.anker .t { flex: 0; font-size: 16px; -webkit-line-clamp: 2; margin: 0 0 6px; }
+  .mini.neu-da { animation: rein .45s ease; }
+  .mini.richtig { box-shadow: 0 0 0 3px var(--gruen), 0 4px 14px rgba(0,0,0,.35); }
+  .mini.falsch { box-shadow: 0 0 0 3px var(--rot), 0 4px 14px rgba(0,0,0,.35); opacity: .9; }
+  @keyframes rein { from { transform: translateY(-30px) scale(.8); opacity: 0; } }
+
+  .luecke {
+    flex: 0 0 auto; width: 34px; height: 120px; margin: 0 2px; border-radius: 10px; border: 0; background: none;
+    display: flex; align-items: center; justify-content: center; position: relative; z-index: 1;
+    transition: width .22s ease, background .2s;
+  }
+  .luecke::after {
+    content: "+"; width: 26px; height: 26px; border-radius: 50%; background: var(--filz); color: var(--leise);
+    box-shadow: inset 0 0 0 1.5px var(--linie); display: flex; align-items: center; justify-content: center; font-size: 18px; line-height: 1;
+  }
+  .luecke.an { width: 92px; background: rgba(244,237,224,.1); box-shadow: inset 0 0 0 2px var(--papier); }
+  .luecke.an::after { content: "hier"; width: auto; height: auto; padding: 4px 10px; border-radius: 999px; background: var(--papier); color: var(--tinte); font-size: 13px; font-weight: 600; box-shadow: none; }
+  .strahl.ziehen .luecke::after { background: #1d3329; }
+
+  /* Die neue Karte */
+  .tisch { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 6px 18px 10px; min-height: 0; gap: 12px; }
+  .gross {
+    width: min(74vw, 290px, 44vh); aspect-ratio: 1 / 1.42; perspective: 1200px; position: relative; touch-action: none;
+  }
+  .gross.offen { width: min(52vw, 220px, 30vh); transition: width .4s ease; }
+  .gross.offen .hinten .j { font-size: clamp(36px, 11vw, 52px); }
+  .gross.offen .hinten .t { font-size: 15px; }
+  .tisch:has(.offen) { justify-content: flex-start; overflow-y: auto; }
+  .gross .innen { position: absolute; inset: 0; transition: transform .6s cubic-bezier(.3,.7,.2,1); transform-style: preserve-3d; }
+  .gross.dreh .innen { transform: rotateY(180deg); }
+  .seite {
+    position: absolute; inset: 0; border-radius: 16px; background: var(--papier); color: var(--tinte);
+    backface-visibility: hidden; -webkit-backface-visibility: hidden; padding: 10px; display: flex; flex-direction: column;
+    box-shadow: 0 14px 40px rgba(0,0,0,.45);
+  }
+  .seite.hinten { transform: rotateY(180deg); align-items: center; justify-content: center; text-align: center; padding: 18px; }
+  .seite img, .seite .ohne { width: 100%; flex: 1; min-height: 0; object-fit: cover; border-radius: 10px; background: rgba(31,58,104,.12); display: block; pointer-events: none; }
+  .seite .t { font-size: clamp(15px, 4.6vw, 19px); line-height: 1.2; font-weight: 600; text-align: center; margin: 10px 4px 4px; }
+  .seite .f { font-size: 12px; text-align: center; text-transform: uppercase; letter-spacing: .08em; opacity: .55; }
+  .hinten .j { font-size: clamp(44px, 15vw, 64px); font-weight: 700; line-height: 1; letter-spacing: -.01em; }
+  .hinten .t { margin-top: 12px; }
+  .hinten .marke { margin-top: 14px; font-weight: 700; font-size: 15px; padding: 6px 14px; border-radius: 999px; color: #fff; }
+  .hinten.ok .marke { background: var(--gruen); }
+  .hinten.nein .marke { background: var(--rot); }
+  .gross.fliegt { transition: transform .25s ease; }
+  .gross.zieht { transition: none; z-index: 5; }
+  .gross.wackel { animation: wackel .5s ease; }
+  @keyframes wackel { 20%,60% { transform: translateX(-8px); } 40%,80% { transform: translateX(8px); } }
+
+  .sagt { text-align: center; font-size: 15px; color: var(--leise); min-height: 21px; padding: 0 10px; }
+  .sagt b { color: var(--hell); font-weight: 600; }
+  .text { text-align: center; font-size: 15px; line-height: 1.45; max-width: 520px; color: var(--hell); margin: 0; }
+  .quelle { text-align: center; font-size: 11px; color: var(--leise); max-width: 520px; margin: -4px 0 0; }
+  .unten { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 0 18px 14px; }
+  .unten .knopf { width: min(100%, 420px); }
+  .unten .reihe { display: flex; gap: 6px; }
+
+  .ende { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 24px; gap: 14px; }
+  .ende h2 { font-size: 34px; font-weight: 300; margin: 0; }
+  .ende p { margin: 0; color: var(--leise); max-width: 420px; }
+
+  .laden { flex: 1; display: flex; align-items: center; justify-content: center; color: var(--leise); padding: 24px; text-align: center; }
+  .toast {
+    position: fixed; left: 50%; bottom: calc(env(safe-area-inset-bottom) + 90px); transform: translateX(-50%);
+    background: var(--papier); color: var(--tinte); padding: 10px 16px; border-radius: 999px; font-size: 14px; font-weight: 600;
+    box-shadow: 0 8px 24px rgba(0,0,0,.4); display: flex; gap: 12px; align-items: center; z-index: 20;
+  }
+  .toast[hidden] { display: none; }
+  .toast button { background: none; border: 0; color: var(--tinte); text-decoration: underline; font-weight: 700; padding: 0; }
+
+  @media (min-width: 760px) {
+    .mini { width: 112px; height: 166px; }
+    .mini img, .mini .ohne { height: 78px; }
+    .mini .t { font-size: 12px; }
+    .luecke { height: 146px; }
+    .luecke.an { width: 112px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .gross .innen, .luecke, .gross.fliegt { transition: none; }
+    .mini.neu-da, .gross.wackel { animation: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Schaukasten</h1>
+  <div class="stand" id="stand"></div>
+</header>
+<main id="main"><div class="laden">Karten werden geladen …</div></main>
+<div id="toast" class="toast" hidden></div>
+
+<script>
+"use strict";
+// Zeitstrahl-Spiel. Karten und Bilder kommen aus diesem Repo (karten.json, bilder.json, bilder/).
+// Spielstand, Ankerkarten und aussortierte Karten liegen nur auf diesem Gerät (localStorage).
+
+const SPEICHER = "schaukasten.v1";
+const BILDER_CACHE = "schaukasten-bilder";
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const summ = ms => { try { navigator.vibrate && navigator.vibrate(ms); } catch (e) {} };
+
+let KARTEN = new Map();   // id → Karte
+let FAECHER = [];
+let S = lade("spiel", null);          // laufendes Spiel
+let E = Object.assign({ modus: "gemeinsam", ziel: 10, faecher: [], namen: ["", ""], anker: [] }, lade("einstellungen", {}));
+let geloescht = lade("geloescht", []);
+let ansicht = S ? "spiel" : "start";
+
+function lade(k, std) { try { const v = JSON.parse(localStorage.getItem(SPEICHER + "." + k)); return v ?? std; } catch (e) { return std; } }
+function merke(k, v) { try { localStorage.setItem(SPEICHER + "." + k, JSON.stringify(v)); } catch (e) {} }
+function sichern() { merke("spiel", S); merke("einstellungen", E); merke("geloescht", geloescht); }
+
+function jahrText(k) {
+  const j = k.jahr < 0 ? `${-k.jahr} v. Chr.` : String(k.jahr);
+  return k.ungefaehr ? "um " + j : j;
+}
+function hash(s) { let h = 0; for (const c of String(s)) h = (h * 31 + c.codePointAt(0)) | 0; return (h >>> 0).toString(36); }
+function karte(x) { return x && x.anker ? x : KARTEN.get(x && x.id || x); }
+function bildUrl(k) { return k && k.bild ? k.bild : ""; }
+
+// ------------------------------------------------------------------ Daten
+
+async function holeJson(url) {
+  const r = await fetch(url, { cache: "no-cache" });
+  if (!r.ok) throw new Error(url + ": " + r.status);
+  return r.json();
+}
+
+async function start() {
+  try {
+    const [k, b] = await Promise.all([holeJson("karten.json"), holeJson("bilder.json").catch(() => ({}))]);
+    for (const x of k.karten) {
+      const bi = b[x.id];
+      KARTEN.set(x.id, Object.assign({}, x, {
+        // ?q= wechselt mit der Bildquelle → ein ausgetauschtes Bild wird neu geladen
+        bild: bi ? `bilder/${x.id}.webp?q=${hash(bi.quelle)}` : "",
+        urheber: bi ? bi.urheber : ""
+      }));
+    }
+    FAECHER = [...new Set(k.karten.map(x => x.fach))];
+  } catch (e) {
+    $("#main").innerHTML = `<div class="laden">Die Karten lassen sich gerade nicht laden.<br>Ist das Handy online?</div>`;
+    return;
+  }
+  // Spielstand mit Karten, die es nicht mehr gibt → aufräumen
+  if (S) {
+    S.stapel = S.stapel.filter(id => KARTEN.has(id));
+    for (const p of S.spieler) p.reihe = p.reihe.filter(x => x.anker || KARTEN.has(x.id));
+    if (S.neu && !KARTEN.has(S.neu)) S.neu = S.stapel.shift() || null;
+  }
+  zeige();
+  vorladen();
+}
+
+/** Alle Bilder einmal in den Speicher legen → Spiel klappt danach auch offline. */
+async function vorladen() {
+  if (!("caches" in window) || (navigator.connection && navigator.connection.saveData)) return;
+  try {
+    const c = await caches.open(BILDER_CACHE);
+    const soll = new Set([...KARTEN.values()].map(bildUrl).filter(Boolean).map(u => new URL(u, location.href).href));
+    for (const req of await c.keys()) if (!soll.has(req.url)) await c.delete(req);
+    for (const u of soll) {
+      if (await c.match(u)) continue;
+      try { const r = await fetch(u); if (r.ok) await c.put(u, r); } catch (e) { return; }
+    }
+  } catch (e) {}
+}
+
+// ------------------------------------------------------------------ Regeln
+
+function mische(a) {
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
+function sortiere(r) { r.sort((a, b) => karte(a).jahr - karte(b).jahr); }
+function punkte(p) { return p.reihe.filter(x => !x.anker).length; }
+
+function neuesSpiel() {
+  const faecher = E.faecher.length ? E.faecher : FAECHER;
+  const stapel = mische([...KARTEN.values()].filter(k => faecher.includes(k.fach) && !geloescht.includes(k.id)).map(k => k.id));
+  const anker = E.anker.filter(a => a.titel.trim() && Number.isInteger(a.jahr))
+    .map((a, i) => ({ anker: true, id: "anker" + i, titel: a.titel.trim(), jahr: a.jahr }));
+  const namen = E.modus === "gegeneinander" ? E.namen.map(n => n.trim()).filter(Boolean) : ["Wir"];
+  if (E.modus === "gegeneinander" && namen.length < 2) return melde("Für „Gegeneinander“ braucht es mindestens zwei Namen.");
+  if (stapel.length < namen.length * 2 + 2) return melde("Zu wenige Karten in den gewählten Fächern.");
+  S = {
+    modus: E.modus, ziel: E.ziel, stapel, amZug: 0, phase: "einordnen", luecke: -1, ergebnis: null, sieger: "", versuche: 0,
+    spieler: namen.map(name => {
+      const r = [...anker.map(a => Object.assign({}, a)), { id: stapel.shift() }];
+      sortiere(r);
+      return { name, reihe: r, fehler: 0 };
+    })
+  };
+  S.neu = S.stapel.shift();
+  ansicht = "spiel";
+  sichern();
+  zeige();
+}
+
+function lege(i) {
+  if (!S || S.phase !== "einordnen") return;
+  const p = S.spieler[S.amZug], k = karte(S.neu), r = p.reihe;
+  const links = r[i - 1] && karte(r[i - 1]), rechts = r[i] && karte(r[i]);
+  const richtig = (!links || links.jahr <= k.jahr) && (!rechts || k.jahr <= rechts.jahr);
+  let richtigAn = r.findIndex(x => karte(x).jahr > k.jahr);
+  if (richtigAn < 0) richtigAn = r.length;
+  S.versuche++;
+  if (richtig) r.splice(i, 0, { id: k.id }); else p.fehler++;
+  S.ergebnis = { richtig, an: i, richtigAn };
+  S.phase = "aufgedeckt";
+  S.luecke = -1;
+  if (richtig && punkte(p) >= S.ziel) S.sieger = p.name;
+  sichern();
+  summ(richtig ? [30, 80, 30] : [160]);
+  zeige(true);
+}
+
+function weiter() {
+  if (!S) return;
+  if (S.sieger) { S.phase = "ende"; sichern(); return zeige(); }
+  if (S.modus === "gegeneinander") S.amZug = (S.amZug + 1) % S.spieler.length;
+  S.neu = S.stapel.shift() || null;
+  S.ergebnis = null;
+  S.phase = S.neu ? "einordnen" : "ende";
+  sichern();
+  zeige();
+}
+
+function aussortieren() {
+  if (!S || S.phase !== "einordnen") return;
+  const id = S.neu;
+  geloescht.push(id);
+  S.neu = S.stapel.shift() || null;
+  if (!S.neu) S.phase = "ende";
+  S.luecke = -1;
+  sichern();
+  zeige();
+  const k = KARTEN.get(id);
+  toast(`„${k.titel}“ aussortiert`, "Rückgängig", () => {
+    geloescht = geloescht.filter(x => x !== id);
+    if (S) { if (S.neu) S.stapel.unshift(S.neu); S.neu = id; S.phase = "einordnen"; }
+    sichern(); zeige();
+  });
+}
+
+// ------------------------------------------------------------------ Anzeige
+
+function zeige(aufdecken) {
+  const kopf = $("#stand");
+  if (ansicht === "start" || !S) { kopf.innerHTML = S ? `<button class="zu" aria-label="Zurück zum Spiel" onclick="ansicht='spiel';zeige()">→</button>` : ""; return zeigeStart(); }
+  kopf.innerHTML = standText() + `<button class="zu" aria-label="Spiel beenden" onclick="ansicht='start';zeige()">×</button>`;
+  if (S.phase === "ende") return zeigeEnde();
+  zeigeSpiel(aufdecken);
+}
+
+function standText() {
+  if (S.modus === "gemeinsam") {
+    const p = S.spieler[0];
+    return `<b>${punkte(p)}</b> von ${S.ziel}${p.fehler ? ` · ${p.fehler} daneben` : ""}`;
+  }
+  return S.spieler.map((p, i) => i === S.amZug ? `<b>${esc(p.name)} ${punkte(p)}</b>` : `${esc(p.name)} ${punkte(p)}`).join(" · ");
+}
+
+function miniHtml(x, extra = "") {
+  const k = karte(x);
+  if (k.anker) return `<div class="mini anker ${extra}"><div class="t">${esc(k.titel)}</div><div class="j">${esc(jahrText(k))}</div></div>`;
+  const b = bildUrl(k);
+  return `<div class="mini ${extra}" data-id="${esc(k.id)}">${b ? `<img src="${esc(b)}" alt="" loading="lazy" decoding="async">` : `<div class="ohne"></div>`}<div class="t">${esc(k.titel)}</div><div class="j">${esc(jahrText(k))}</div></div>`;
+}
+
+function zeigeSpiel(aufdecken) {
+  const p = S.spieler[S.amZug], k = karte(S.neu), r = p.reihe;
+  const offen = S.phase === "aufgedeckt";
+  const e = S.ergebnis;
+
+  let strahl = "";
+  for (let i = 0; i <= r.length; i++) {
+    if (!offen) strahl += `<button class="luecke ${S.luecke === i ? "an" : ""}" data-i="${i}" aria-label="${lueckeText(i)}"></button>`;
+    if (i < r.length) {
+      let extra = "";
+      if (offen && e.richtig && i === e.an) extra = "richtig neu-da";
+      strahl += miniHtml(r[i], extra);
+    }
+  }
+
+  const b = bildUrl(k);
+  let sagt;
+  if (offen) {
+    sagt = e.richtig ? `<b>Richtig!</b>` : `<b>Daneben.</b> Gehört ${lueckeText(e.richtigAn, r)}.`;
+  } else if (S.luecke >= 0) {
+    sagt = `Legen ${lueckeText(S.luecke)}?`;
+  } else {
+    sagt = S.modus === "gegeneinander" ? `<b>${esc(p.name)}</b> ist dran. Wohin gehört die Karte?` : `Wohin gehört die Karte? Lücke antippen oder Karte hochziehen.`;
+  }
+
+  $("#main").innerHTML = `
+    <div class="strahl-wrap">
+      ${S.modus === "gegeneinander" ? `<div class="strahl-wer">Zeitstrahl von ${esc(p.name)}</div>` : ""}
+      <div class="strahl" id="strahl">${strahl}</div>
+    </div>
+    <div class="tisch">
+      <div class="gross ${offen ? "offen" : ""} ${offen && !aufdecken ? "dreh" : ""}" id="gross" aria-live="polite">
+        <div class="innen">
+          <div class="seite vorne">
+            ${b ? `<img src="${esc(b)}" alt="">` : `<div class="ohne"></div>`}
+            <div class="t">${esc(k.titel)}</div>
+            <div class="f">${esc(k.fach)}</div>
+          </div>
+          <div class="seite hinten ${offen ? (e.richtig ? "ok" : "nein") : ""}">
+            <div class="j">${esc(jahrText(k))}</div>
+            <div class="t">${esc(k.titel)}</div>
+            ${offen ? `<div class="marke">${e.richtig ? "Richtig" : "Daneben"}</div>` : ""}
+          </div>
+        </div>
+      </div>
+      <div class="sagt">${sagt}</div>
+      ${offen ? `<p class="text">${esc(k.text)}</p>${k.urheber ? `<p class="quelle">Bild: ${esc(k.urheber)}</p>` : ""}` : ""}
+    </div>
+    <div class="unten">
+      ${offen
+        ? `<button class="knopf" id="weiter">${S.sieger ? "Zum Ergebnis" : S.modus === "gegeneinander" ? `Weiter: ${esc(S.spieler[(S.amZug + 1) % S.spieler.length].name)}` : "Nächste Karte"}</button>`
+        : `<button class="knopf" id="legen" ${S.luecke < 0 ? "disabled" : ""}>Hier legen</button>
+           <div class="reihe"><button class="link" id="raus">Karte aussortieren</button></div>`}
+    </div>`;
+
+  const st = $("#strahl");
+  st.querySelectorAll(".luecke").forEach(l => l.onclick = () => waehle(+l.dataset.i));
+  if (offen) {
+    $("#weiter").onclick = weiter;
+    if (aufdecken) requestAnimationFrame(() => requestAnimationFrame(() => {
+      $("#gross").classList.add("dreh");
+      if (!e.richtig) setTimeout(() => $("#gross") && $("#gross").classList.add("wackel"), 600);
+    }));
+    const ziel = st.children[e.richtig ? e.an : Math.min(e.richtigAn, r.length - 1)];
+    if (ziel) ziel.scrollIntoView({ inline: "center", block: "nearest", behavior: aufdecken ? "smooth" : "auto" });
+  } else {
+    $("#legen").onclick = () => S.luecke >= 0 && lege(S.luecke);
+    $("#raus").onclick = aussortieren;
+    const an = st.querySelector(".luecke.an");
+    if (an) an.scrollIntoView({ inline: "center", block: "nearest" });
+    else if (!st.dataset.gerollt) { st.scrollLeft = (st.scrollWidth - st.clientWidth) / 2; }
+    ziehbar($("#gross"), st);
+  }
+}
+
+function lueckeText(i, r = S.spieler[S.amZug].reihe) {
+  const l = r[i - 1] && karte(r[i - 1]), rr = r[i] && karte(r[i]);
+  if (!l && !rr) return "auf den Zeitstrahl";
+  if (!l) return `vor ${jahrText(rr)}`;
+  if (!rr) return `nach ${jahrText(l)}`;
+  return `zwischen ${jahrText(l)} und ${jahrText(rr)}`;
+}
+
+function waehle(i) {
+  if (S.phase !== "einordnen") return;
+  if (S.luecke === i) return lege(i);   // zweites Antippen legt
+  S.luecke = i;
+  summ(8);
+  sichern();
+  zeige();
+}
+
+/** Karte hochziehen und über einer Lücke loslassen = legen. */
+function ziehbar(el, st) {
+  let x0, y0, aktiv = false, ziel = -1;
+  const luecken = () => [...st.querySelectorAll(".luecke")];
+  el.onpointerdown = ev => {
+    x0 = ev.clientX; y0 = ev.clientY; aktiv = true; ziel = -1;
+    el.setPointerCapture(ev.pointerId);
+    el.classList.add("zieht");
+  };
+  el.onpointermove = ev => {
+    if (!aktiv) return;
+    const dx = ev.clientX - x0, dy = ev.clientY - y0;
+    el.style.transform = `translate(${dx}px, ${dy}px) scale(${dy < -40 ? .55 : 1}) rotate(${dx / 30}deg)`;
+    // über dem Zeitstrahl? → nächstgelegene Lücke markieren, am Rand mitrollen
+    const sr = st.getBoundingClientRect();
+    let neu = -1;
+    if (ev.clientY < sr.bottom + 20) {
+      let best = 1e9;
+      luecken().forEach((l, i) => { const r = l.getBoundingClientRect(); const d = Math.abs(r.left + r.width / 2 - ev.clientX); if (d < best) { best = d; neu = i; } });
+      if (ev.clientX < sr.left + 40) st.scrollLeft -= 12;
+      if (ev.clientX > sr.right - 40) st.scrollLeft += 12;
+    }
+    if (neu !== ziel) {
+      luecken().forEach((l, i) => l.classList.toggle("an", i === neu));
+      st.classList.toggle("ziehen", neu >= 0);
+      if (neu >= 0) summ(5);
+      ziel = neu;
+    }
+  };
+  const ende = () => {
+    if (!aktiv) return;
+    aktiv = false;
+    el.classList.remove("zieht");
+    if (ziel >= 0) { el.style.transform = ""; return lege(ziel); }
+    el.classList.add("fliegt");
+    el.style.transform = "";
+    setTimeout(() => el.classList.remove("fliegt"), 260);
+    luecken().forEach((l, i) => l.classList.toggle("an", i === S.luecke));
+  };
+  el.onpointerup = ende;
+  el.onpointercancel = ende;
+}
+
+function zeigeEnde() {
+  let titel, text;
+  if (S.sieger && S.modus === "gegeneinander") {
+    titel = `${esc(S.sieger)} gewinnt!`;
+    text = S.spieler.map(p => `${esc(p.name)}: ${punkte(p)} Karten`).join(" · ");
+  } else if (S.sieger) {
+    titel = "Geschafft!";
+    const p = S.spieler[0];
+    text = `${S.ziel} Karten auf dem Zeitstrahl, ${p.fehler === 0 ? "ohne einen Fehler" : p.fehler === 1 ? "mit einem Fehler" : `mit ${p.fehler} Fehlern`}.`;
+  } else {
+    titel = "Keine Karten mehr";
+    text = "Alle Karten aus den gewählten Fächern sind gespielt.";
+  }
+  const r = S.spieler[S.modus === "gegeneinander" ? S.spieler.findIndex(p => p.name === S.sieger) : 0] || S.spieler[0];
+  $("#main").innerHTML = `
+    <div class="ende">
+      <h2>${titel}</h2>
+      <p>${text}</p>
+    </div>
+    <div class="strahl-wrap"><div class="strahl">${r.reihe.map(x => miniHtml(x)).join("")}</div></div>
+    <div class="unten"><button class="knopf" id="nochmal">Noch ein Spiel</button>
+    <button class="link" id="einst">Einstellungen</button></div>`;
+  $("#nochmal").onclick = neuesSpiel;
+  $("#einst").onclick = () => { S = null; ansicht = "start"; sichern(); zeige(); };
+}
+
+function zeigeStart() {
+  const alleF = !E.faecher.length;
+  const anzahl = [...KARTEN.values()].filter(k => (alleF || E.faecher.includes(k.fach)) && !geloescht.includes(k.id)).length;
+  $("#main").innerHTML = `
+    <div class="start">
+      ${S ? `<p class="hinweis" style="margin-top:4px">Ein Spiel läuft noch. <button class="link" onclick="ansicht='spiel';zeige()">Weiterspielen</button></p>` : ""}
+      <h2>Wie spielt ihr?</h2>
+      <div class="wahl">
+        <button data-modus="gemeinsam" aria-pressed="${E.modus === "gemeinsam"}"><b>Gemeinsam</b><span>ein Zeitstrahl für alle</span></button>
+        <button data-modus="gegeneinander" aria-pressed="${E.modus === "gegeneinander"}"><b>Gegeneinander</b><span>Handy reihum weitergeben</span></button>
+      </div>
+      ${E.modus === "gegeneinander" ? `
+        <h2>Wer spielt mit?</h2>
+        <div class="zeilen" id="namen">${E.namen.map((n, i) => `
+          <div class="zeile"><input value="${esc(n)}" data-i="${i}" placeholder="Name ${i + 1}" maxlength="16" autocomplete="off">
+          ${E.namen.length > 2 ? `<button class="weg" data-weg="${i}" aria-label="Entfernen">×</button>` : ""}</div>`).join("")}
+        </div>
+        ${E.namen.length < 4 ? `<button class="link" id="mehr">+ noch jemand</button>` : ""}` : ""}
+      <h2>Wie viele Karten bis zum Ziel?</h2>
+      <div class="chips" id="ziel">${[5, 10, 15, 20].map(z => `<button data-z="${z}" aria-pressed="${E.ziel === z}">${z}</button>`).join("")}</div>
+      <h2>Fächer</h2>
+      <div class="chips" id="faecher">
+        <button data-f="" aria-pressed="${alleF}">Alle</button>
+        ${FAECHER.map(f => `<button data-f="${esc(f)}" aria-pressed="${E.faecher.includes(f)}">${esc(f)}</button>`).join("")}
+      </div>
+      <p class="hinweis">${anzahl} Karten im Spiel${geloescht.length ? ` · ${geloescht.length} aussortiert <button class="link" id="zurueck">alle zurückholen</button>` : ""}</p>
+      <h2>Ankerkarten</h2>
+      <div class="zeilen" id="anker">${E.anker.map((a, i) => `
+        <div class="zeile"><input value="${esc(a.titel)}" data-a="${i}" placeholder="z. B. Oma geboren" maxlength="24" autocomplete="off">
+        <input class="jahr" value="${Number.isInteger(a.jahr) ? a.jahr : ""}" data-aj="${i}" inputmode="numeric" placeholder="Jahr" maxlength="5">
+        <button class="weg" data-aweg="${i}" aria-label="Entfernen">×</button></div>`).join("")}
+      </div>
+      <button class="link" id="ankerneu">+ Ankerkarte</button>
+      <p class="hinweis">Liegen fest auf jedem Zeitstrahl und zählen nicht mit. Bleiben nur auf diesem Gerät.</p>
+      <div class="los"><button class="knopf" id="los">Los geht’s</button></div>
+    </div>`;
+
+  const m = $("#main");
+  m.querySelectorAll("[data-modus]").forEach(b => b.onclick = () => { E.modus = b.dataset.modus; sichern(); zeige(); });
+  m.querySelectorAll("#ziel [data-z]").forEach(b => b.onclick = () => { E.ziel = +b.dataset.z; sichern(); zeige(); });
+  m.querySelectorAll("#faecher [data-f]").forEach(b => b.onclick = () => {
+    const f = b.dataset.f;
+    if (!f) E.faecher = [];
+    else E.faecher = E.faecher.includes(f) ? E.faecher.filter(x => x !== f) : [...E.faecher, f];
+    if (E.faecher.length === FAECHER.length) E.faecher = [];
+    sichern(); zeige();
+  });
+  m.querySelectorAll("#namen input").forEach(i => i.oninput = () => { E.namen[+i.dataset.i] = i.value; sichern(); });
+  m.querySelectorAll("[data-weg]").forEach(b => b.onclick = () => { E.namen.splice(+b.dataset.weg, 1); sichern(); zeige(); });
+  const mehr = $("#mehr"); if (mehr) mehr.onclick = () => { E.namen.push(""); sichern(); zeige(); };
+  m.querySelectorAll("[data-a]").forEach(i => i.oninput = () => { E.anker[+i.dataset.a].titel = i.value; sichern(); });
+  m.querySelectorAll("[data-aj]").forEach(i => i.oninput = () => {
+    const v = parseInt(i.value, 10);
+    E.anker[+i.dataset.aj].jahr = Number.isNaN(v) ? null : v; sichern();
+  });
+  m.querySelectorAll("[data-aweg]").forEach(b => b.onclick = () => { E.anker.splice(+b.dataset.aweg, 1); sichern(); zeige(); });
+  $("#ankerneu").onclick = () => { E.anker.push({ titel: "", jahr: null }); sichern(); zeige(); const l = m.querySelectorAll("[data-a]"); l[l.length - 1].focus(); };
+  const zur = $("#zurueck"); if (zur) zur.onclick = () => { geloescht = []; sichern(); zeige(); };
+  $("#los").onclick = neuesSpiel;
+}
+
+let toastZeit;
+function toast(text, knopf, tun) {
+  const t = $("#toast");
+  t.innerHTML = esc(text) + (knopf ? ` <button>${esc(knopf)}</button>` : "");
+  t.hidden = false;
+  if (knopf) t.querySelector("button").onclick = () => { t.hidden = true; tun(); };
+  clearTimeout(toastZeit);
+  toastZeit = setTimeout(() => t.hidden = true, 5000);
+}
+function melde(text) { toast(text); }
+
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+start();
+</script>
+</body>
+</html>
