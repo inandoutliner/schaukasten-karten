@@ -13,11 +13,32 @@
   "b": 607,
   "h": 420
  },
+ "alhambra": {
+  "quelle": "wiki:Alhambra",
+  "datei": "116_Tafel_6_Grenada_Alhambra_-_Plano_del_Palacio_Arabe.jpg",
+  "urheber": "Constantin Uhde · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 528
+ },
  "allblacks": {
   "quelle": "(Stade de) Colombes, 11-1-25, les Néo-Zélandais (All Blacks) poussant leur cri de guerre (le haka) - btv1b53143381n.jpg",
   "datei": "(Stade de) Colombes, 11-1-25, les Néo-Zélandais (All Blacks) poussant leur cri de guerre (le haka) - btv1b53143381n.jpg",
   "urheber": "Agence Rol. Agence photographique (commanditaire) · Public domain · Wikimedia Commons",
   "b": 577,
+  "h": 420
+ },
+ "alphabet": {
+  "quelle": "wiki:Phönizische Schrift",
+  "datei": "Sarcophagus_with_Phoenician_writing_1.jpg",
+  "urheber": "Emna Mizouni · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 672,
+  "h": 420
+ },
+ "althing": {
+  "quelle": "wiki:Althing",
+  "datei": "Althing_logo.svg",
+  "urheber": "unbekannt · Logo · Wikimedia Commons",
+  "b": 548,
   "h": 420
  },
  "amazonas": {
@@ -69,6 +90,13 @@
   "b": 671,
   "h": 420
  },
+ "atomium": {
+  "quelle": "wiki:Atomium",
+  "datei": "Laeken_Atomium_06.jpg",
+  "urheber": "Zairon · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 435,
+  "h": 420
+ },
  "auswandererhaus": {
   "quelle": "Deutsches Auswandererhaus - Bremerhaven 04.jpg",
   "datei": "Deutsches Auswandererhaus - Bremerhaven 04.jpg",
@@ -90,12 +118,26 @@
   "b": 420,
   "h": 572
  },
+ "bamiyan": {
+  "quelle": "wiki:Buddha-Statuen von Bamiyan",
+  "datei": "Taller_Buddha_of_Bamiyan_before_and_after_destruction.jpg",
+  "urheber": "Buddha Bamiyan 1963.jpg : UNESCO/A Lezine; Original uploa… · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 509,
+  "h": 420
+ },
  "barrierriff": {
   "quelle": "Aerial View of Great Barrier Reef (Ank Kumar) 04.jpg",
   "datei": "Aerial View of Great Barrier Reef (Ank Kumar) 04.jpg",
   "urheber": "Ank Kumar · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 630,
   "h": 420
+ },
+ "basilius": {
+  "quelle": "wiki:Basilius-Kathedrale",
+  "datei": "Saint_Basil's_Cathedral_in_Moscow.jpg",
+  "urheber": "Tsy1980 · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 466
  },
  "bastille": {
   "quelle": "wiki:Sturm auf die Bastille",
@@ -125,6 +167,13 @@
   "b": 420,
   "h": 523
  },
+ "beninbronzen": {
+  "quelle": "wiki:Benin-Bronzen",
+  "datei": "Benin_Bronzes,_British_Museum,_London,_UK_-_20140627-01.jpg",
+  "urheber": "Smuconlaw · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 560
+ },
  "benz": {
   "quelle": "Patent-Motorwagen Nr.1 Benz 2.jpg",
   "datei": "Patent-Motorwagen Nr.1 Benz 2.jpg",
@@ -137,6 +186,13 @@
   "datei": "Mountain gorilla (Gorilla beringei beringei) female eating root.jpg",
   "urheber": "Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 630,
+  "h": 420
+ },
+ "bigben": {
+  "quelle": "wiki:Big Ben",
+  "datei": "Big_Ben_2001-06-27.jpg",
+  "urheber": "DS Pugh · CC BY-SA 2.0 · Wikimedia Commons",
+  "b": 560,
   "h": 420
  },
  "bilbao": {
@@ -244,6 +300,13 @@
   "b": 574,
   "h": 420
  },
+ "buenavista": {
+  "quelle": "wiki:Buena Vista Social Club",
+  "datei": "ZMF_2015_Buena_Vista_Social_Club_Orchestra_IMGP9357.jpg",
+  "urheber": "Ice Boy Tell · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 672,
+  "h": 420
+ },
  "buergerpark": {
   "quelle": "Miet-Ruderboote im Bürgerpark Bremen (2014).jpg",
   "datei": "Miet-Ruderboote im Bürgerpark Bremen (2014).jpg",
@@ -307,12 +370,26 @@
   "b": 627,
   "h": 420
  },
+ "chopin": {
+  "quelle": "wiki:Frédéric Chopin",
+  "datei": "Frédéric_Chopin_by_Bisson,_1849.png",
+  "urheber": "Louis-Auguste Bisson · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 581
+ },
  "christchurch": {
   "quelle": "Cardboard Cathedral, Christchurch, New Zealand.jpg",
   "datei": "Cardboard Cathedral, Christchurch, New Zealand.jpg",
   "urheber": "Michal Klajban · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 568,
   "h": 420
+ },
+ "cntower": {
+  "quelle": "wiki:CN Tower",
+  "datei": "Toronto_-_ON_-_CN_Tower_(Bremner_Blvd).jpg",
+  "urheber": "Wladyslaw · FAL · Wikimedia Commons",
+  "b": 420,
+  "h": 672
  },
  "cocacola": {
   "quelle": "Coca-Cola 1915 Contour bottle.jpg",
@@ -376,6 +453,20 @@
   "urheber": "Jerome Walker, Dennis Myts · Public domain · Wikimedia Commons",
   "b": 336,
   "h": 359
+ },
+ "donauwalzer": {
+  "quelle": "wiki:An der schönen blauen Donau",
+  "datei": "Donauwalzer_Spina_01.jpg",
+  "urheber": "Johann Strauss · Public domain · Wikimedia Commons",
+  "b": 567,
+  "h": 420
+ },
+ "dschingis": {
+  "quelle": "wiki:Dschingis Khan",
+  "datei": "YuanEmperorAlbumGenghisPortrait.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 534
  },
  "eames": {
   "quelle": "Eameslounch.jpg",
@@ -503,6 +594,13 @@
   "b": 630,
   "h": 420
  },
+ "frida": {
+  "quelle": "wiki:Frida Kahlo",
+  "datei": "Guillermo_Kahlo,_Frida_Kahlo,_1932.jpg",
+  "urheber": "Guillermo Kahlo · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 605
+ },
  "gagarin": {
   "quelle": "Yuri Gagarin (cropped 01).jpg",
   "datei": "Yuri Gagarin (cropped 01).jpg",
@@ -523,6 +621,13 @@
   "urheber": "Evan-Amos · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 672
+ },
+ "ghana": {
+  "quelle": "wiki:Kwame Nkrumah",
+  "datei": "Kwame_Nkrumah_-_The_National_Archives_UK_-_CO_1069-50-1.jpg",
+  "urheber": "The National Archives UK - Flickr account · OGL v1.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 575
  },
  "giotto": {
   "quelle": "wiki:Cappella degli Scrovegni",
@@ -552,6 +657,13 @@
   "b": 552,
   "h": 420
  },
+ "gotthard": {
+  "quelle": "wiki:Gotthardbahn",
+  "datei": "SBB_Re_6-6_Re_4-4_Gurtnellen.jpg",
+  "urheber": "Kabelleger / David Gubler ( https://www.bahnbilder.ch ) · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
  "grammophon": {
   "quelle": "VictorVPhonograph.jpg",
   "datei": "VictorVPhonograph.jpg",
@@ -565,6 +677,13 @@
   "urheber": "Mgimelfarb · CC0 · Wikimedia Commons",
   "b": 489,
   "h": 306
+ },
+ "grosssimbabwe": {
+  "quelle": "wiki:Great Zimbabwe",
+  "datei": "Great-Zimbabwe-2.jpg",
+  "urheber": "Image taken by Jan Derk in 1997 in Zimbabwe . · Public domain · Wikimedia Commons",
+  "b": 651,
+  "h": 420
  },
  "gutenberg": {
   "quelle": "Gutenberg Bible, New York Public Library, USA. Pic 01.jpg",
@@ -592,6 +711,13 @@
   "datei": "Hagia Sophia Mars 2013.jpg",
   "urheber": "Arild Vågen · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 629,
+  "h": 420
+ },
+ "haiti": {
+  "quelle": "wiki:Haitianische Revolution",
+  "datei": "Combat_et_prise_de_la_Crête-à-Pierrot_-_Auguste_Raffet.jpg",
+  "urheber": "Auguste Raffet / Ernest Hébert · Public domain · Wikimedia Commons",
+  "b": 568,
   "h": 420
  },
  "hangeul": {
@@ -655,6 +781,13 @@
   "datei": "Edmund Hillary and Tenzing Norgay.jpg",
   "urheber": "Jamling Tenzing Norgay · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 672,
+  "h": 420
+ },
+ "hoba": {
+  "quelle": "wiki:Hoba (Meteorit)",
+  "datei": "Hoba_Meteorite_sire.jpg",
+  "urheber": "Eugen Zibiso · CC BY 2.0 · Wikimedia Commons",
+  "b": 580,
   "h": 420
  },
  "hochbahn": {
@@ -755,6 +888,27 @@
   "b": 420,
   "h": 672
  },
+ "karlsbruecke": {
+  "quelle": "wiki:Karlsbrücke",
+  "datei": "Puente_Carlos,_Praga,_República_Checa,_2022-07-02,_DD_234-236_HDR.jpg",
+  "urheber": "Diego Delso · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 660,
+  "h": 413
+ },
+ "karthago": {
+  "quelle": "wiki:Karthago",
+  "datei": "Karthago_Antoninus-Pius-Thermen.JPG",
+  "urheber": "Die Autorenschaft wurde nicht in einer maschinell lesbare… · Public domain · Wikimedia Commons",
+  "b": 560,
+  "h": 420
+ },
+ "keilschrift": {
+  "quelle": "wiki:Keilschrift",
+  "datei": "Cuneiform_script2.jpg",
+  "urheber": "Public domain · Wikimedia Commons",
+  "b": 385,
+  "h": 616
+ },
  "kilimandscharo": {
   "quelle": "Mt. Kilimanjaro 12.2006.jpg",
   "datei": "Mt. Kilimanjaro 12.2006.jpg",
@@ -846,6 +1000,20 @@
   "b": 420,
   "h": 421
  },
+ "laetoli": {
+  "quelle": "wiki:Laetoli",
+  "datei": "Laetoli.jpg",
+  "urheber": "Guston Sondin-Klausner · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 288,
+  "h": 191
+ },
+ "lalibela": {
+  "quelle": "wiki:Felsenkirchen von Lalibela",
+  "datei": "Bet_Giyorgis_church_Lalibela_01.jpg",
+  "urheber": "Giustino · CC BY 2.0 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
+ },
  "lanseauxmeadows": {
   "quelle": "2022-08-27 01 Silhouette sculpture of Norsemen above L'Anse aux Meadows, NFL CAN.jpg",
   "datei": "2022-08-27 01 Silhouette sculpture of Norsemen above L'Anse aux Meadows, NFL CAN.jpg",
@@ -887,6 +1055,20 @@
   "urheber": "Andrew from Cleveland, Ohio, USA · CC BY-SA 2.0 · Wikimedia Commons",
   "b": 420,
   "h": 632
+ },
+ "lumiere": {
+  "quelle": "wiki:Auguste und Louis Lumière",
+  "datei": "Fratelli_Lumiere.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 565
+ },
+ "maathai": {
+  "quelle": "wiki:Wangari Maathai",
+  "datei": "Wangari_Maathai_in_2001.jpg",
+  "urheber": "Kingkongphoto & www.celebrity-photos.com from Laurel Mary… · CC BY-SA 2.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 671
  },
  "machupicchu": {
   "quelle": "80 - Machu Picchu - Juin 2009 - edit.jpg",
@@ -930,6 +1112,13 @@
   "b": 670,
   "h": 420
  },
+ "marimekko": {
+  "quelle": "wiki:Marimekko",
+  "datei": "11-07-29-helsinki-by-RalfR-054.jpg",
+  "urheber": "Ralf Roletschek ( talk ) – Fahrradtechnik auf fahrradmont… · FAL · Wikimedia Commons",
+  "b": 632,
+  "h": 420
+ },
  "mauerchina": {
   "quelle": "Great Wall of China July 2006.JPG",
   "datei": "Great Wall of China July 2006.JPG",
@@ -942,6 +1131,13 @@
   "datei": "West and East Germans at the Brandenburg Gate in 1989.jpg",
   "urheber": "Unknown photographer, Reproduction by Lear 21 in der Wiki… · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 557,
+  "h": 420
+ },
+ "meroe": {
+  "quelle": "wiki:Meroe",
+  "datei": "Sudan_Meroe_Pyramids_30sep2005_2.jpg",
+  "urheber": "Fabrizio Demartis · CC BY-SA 2.0 · Wikimedia Commons",
+  "b": 672,
   "h": 420
  },
  "michel": {
@@ -1021,10 +1217,24 @@
   "b": 630,
   "h": 420
  },
+ "nazca": {
+  "quelle": "wiki:Nazca-Linien",
+  "datei": "Nazca-lineas-perro-c01.jpg",
+  "urheber": "CC BY-SA 2.5 es · Wikimedia Commons",
+  "b": 488,
+  "h": 420
+ },
  "neandertaler": {
   "quelle": "Neandertal 1 Calvarium.jpg",
   "datei": "Neandertal 1 Calvarium.jpg",
   "urheber": "Johann Carl Fuhlrott, Lithographie von Henry & Cohen, Bonn · Public domain · Wikimedia Commons",
+  "b": 671,
+  "h": 420
+ },
+ "neuguinea": {
+  "quelle": "wiki:Neuguinea",
+  "datei": "Karte_Neuguinea.png",
+  "urheber": "Lencer · Public domain · Wikimedia Commons",
   "b": 671,
   "h": 420
  },
@@ -1041,6 +1251,20 @@
   "urheber": "Godfrey Kneller · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 557
+ },
+ "nilquelle": {
+  "quelle": "wiki:John Hanning Speke",
+  "datei": "John_Hanning_Speke_(1827-64)_RMG_F8616_(cropped).jpg",
+  "urheber": "S. Hollyer; Southwell Brothers · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 594
+ },
+ "nobelpreis": {
+  "quelle": "wiki:Nobelpreis",
+  "datei": "AlfredNobel_adjusted.jpg",
+  "urheber": "Gösta Florman (1831–1900) / The Royal Library · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 564
  },
  "nofretete": {
   "quelle": "Nofretete Neues Museum.jpg",
@@ -1140,6 +1364,13 @@
   "b": 420,
   "h": 598
  },
+ "parthenon": {
+  "quelle": "wiki:Parthenon",
+  "datei": "Parthenon_(30276156187).jpg",
+  "urheber": "Phanatic · CC BY-SA 2.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
  "penicillin": {
   "quelle": "Penicillium notatum.jpg",
   "datei": "Penicillium notatum.jpg",
@@ -1175,6 +1406,13 @@
   "b": 630,
   "h": 420
  },
+ "petronas": {
+  "quelle": "wiki:Petronas Towers",
+  "datei": "The_Twins_SE_Asia_2019_(49171985716)_(4to3-1).jpg",
+  "urheber": "James Kerwin from Tbilisi · CC BY 2.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 560
+ },
  "phonograph": {
   "quelle": "Edison and phonograph edit2.jpg",
   "datei": "Edison and phonograph edit2.jpg",
@@ -1203,6 +1441,13 @@
   "b": 500,
   "h": 387
  },
+ "potosi": {
+  "quelle": "wiki:Cerro Rico",
+  "datei": "Cerro_ricco.jpg",
+  "urheber": "Mhwater in der Wikipedia auf Niederländisch · Public domain · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
  "prohibition": {
   "quelle": "5 Prohibition Disposal(9) (cropped).jpg",
   "datei": "5 Prohibition Disposal(9) (cropped).jpg",
@@ -1230,6 +1475,13 @@
   "urheber": "Fotografie: Ot / Bearbeitung (beschnitten, Farbe und Hell… · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 420,
   "h": 634
+ },
+ "reggae": {
+  "quelle": "wiki:Bob Marley",
+  "datei": "Bob-Marley-in-Concert_Zurich_05-30-80.jpg",
+  "urheber": "Ueli Frey · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 507,
+  "h": 420
  },
  "rickmer": {
   "quelle": "Neustadt, Rickmer Rickmers, WPAhoi, Hamburg (P1080253-Pano).jpg",
@@ -1273,6 +1525,13 @@
   "b": 630,
   "h": 420
  },
+ "schnabeltier": {
+  "quelle": "wiki:Schnabeltier",
+  "datei": "Platypus.jpg",
+  "urheber": "Stefan Kraft · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
  "schrei": {
   "quelle": "Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway.jpg",
   "datei": "Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway.jpg",
@@ -1285,6 +1544,20 @@
   "datei": "Black hole - Messier 87 crop max res.jpg",
   "urheber": "Event Horizon Telescope , uploader cropped and converted … · CC BY 4.0 · Wikimedia Commons",
   "b": 420,
+  "h": 420
+ },
+ "shinkansen": {
+  "quelle": "wiki:Shinkansen",
+  "datei": "JR_East_Shinkansen_lineup_at_Niigata_Depot_200910.jpg",
+  "urheber": "DAMASA · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
+ "sigiriya": {
+  "quelle": "wiki:Sigiriya",
+  "datei": "Sigiriya_01.jpg",
+  "urheber": "Bernard Gagnon · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 562,
   "h": 420
  },
  "sixtina": {
@@ -1441,12 +1714,26 @@
   "b": 560,
   "h": 420
  },
+ "tesla": {
+  "quelle": "wiki:Nikola Tesla",
+  "datei": "Tesla_circa_1890.jpeg",
+  "urheber": "Napoleon Sarony · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 563
+ },
  "thonet14": {
   "quelle": "Thonet-modell 4KJ.jpg",
   "datei": "Thonet-modell 4KJ.jpg",
   "urheber": "Kozma János · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 231,
   "h": 369
+ },
+ "tikal": {
+  "quelle": "wiki:Tikal",
+  "datei": "Tikalas.jpg",
+  "urheber": "Shark in der Wikipedia auf Litauisch · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 672,
+  "h": 420
  },
  "timbuktu": {
   "quelle": "Djinguereber Mosque, Timbuktu.jpg",
@@ -1482,6 +1769,13 @@
   "urheber": "Ebru Sargın L. · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 630,
   "h": 420
+ },
+ "tulpen": {
+  "quelle": "wiki:Tulpenmanie",
+  "datei": "Tooneel_van_Flora_Handel_der_Floristen_in_Amsterdam_1637_(Tulip_mania).png",
+  "urheber": "Unknown, 1637 · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 544
  },
  "tunguska": {
   "quelle": "Тунгус метеорит Топи Тунгуски до14сент1930 ВС1931.JPG",
@@ -1574,6 +1868,13 @@
   "b": 420,
   "h": 672
  },
+ "verbotenestadt": {
+  "quelle": "wiki:Verbotene Stadt",
+  "datei": "Meridian_Gate_(Forbidden_City)_2015_December_(morning).jpg",
+  "urheber": "Morio · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
  "vespa": {
   "quelle": "Vespa LXV 125ie.jpg",
   "datei": "Vespa LXV 125ie.jpg",
@@ -1622,6 +1923,13 @@
   "urheber": "Caspar David Friedrich · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 530
+ },
+ "wasserpuppen": {
+  "quelle": "wiki:Wasserpuppentheater",
+  "datei": "Thang_Long_Water_Puppet_Theatre2.JPG",
+  "urheber": "Gryffindor · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
  },
  "wassily": {
   "quelle": "Bauhaus Chair Breuer.png",
@@ -1706,6 +2014,13 @@
   "urheber": "Don Hitchcock · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 420,
   "h": 667
+ },
+ "wm1930": {
+  "quelle": "wiki:Fußball-Weltmeisterschaft 1930",
+  "datei": "Uruguay_1930_World_Cup.jpg",
+  "urheber": "Guillermo Laborde (1886–1940) · Public domain · Wikimedia Commons",
+  "b": 400,
+  "h": 606
  },
  "woodstock": {
   "quelle": "Woodstock redmond stage.JPG",
