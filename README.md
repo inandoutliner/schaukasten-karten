@@ -18,6 +18,7 @@ Die Box-App lädt `karten.json` von hier, so wie die Musiktruhe ihre Listen aus 
 | `wiki` | Titel des deutschen Wikipedia-Artikels; Quelle für Jahr und Bilder |
 | `bild` | Dateiname auf Wikimedia Commons (von Hand ausgesucht); leer → Hauptbild des Artikels |
 | `text` | zwei Sätze für Kinder, selbst geschrieben (kein Wikipedia-Text) |
+| `lat`, `lon`, `ort` | optional: wo es war (Grad, Norden/Osten positiv) und Ortsname – macht die Karte zur Weltkarten-Karte |
 
 Gleiches Jahr zählt beim Einordnen in beide Richtungen als richtig.
 
@@ -44,6 +45,13 @@ Die Bilder liegen fertig vorbereitet im Repo: `bilder/<id>.webp` (kürzere Seite
 - Nur belegte Jahre; Quelle ist der Wikipedia-Artikel in `wiki`.
 - **Titel = was in genau diesem Jahr passiert ist**, als kurzer Satz mit Verb: wer tut was? („Der Bremer Bürgerpark wird angelegt“, nicht „Der Bremer Bürgerpark“; „Das Hubble-Teleskop fliegt ins All“, nicht „Das Hubble-Teleskop“). Probe: Passt die Frage „Was ist 1866 passiert?“ – und beantwortet der Titel sie? Höchstens 46 Zeichen, sonst passt er nicht auf die kleine Karte.
 - Bilder nur von Wikimedia Commons. Urheber und Lizenz stehen gesammelt unter „Bildnachweise“ auf der Startseite der Web-App, nicht im Spiel.
+
+## Weltkarte (zweites Spiel, nur mit Fernseher)
+
+Karten mit `lat`/`lon` lassen sich statt auf dem Zeitstrahl auf der Weltkarte suchen: Erdteil antippen, die Karte zoomt hinein, Pin setzen, „Hier ist es“. Am Fernseher wandert der Pin live mit, beim Aufdecken erscheinen der echte Ort und die Entfernung. Wertung: bis 300 km ★★★, bis 1000 km ★★, bis 2500 km ★.
+
+- Umrisse: `welt.json` (vereinfacht aus [johan/world.geo.json](https://github.com/johan/world.geo.json), Unlicense, nach Natural Earth), dazu die Erdteil-Ausschnitte zum Hineinzoomen.
+- Erst 50 Testkarten haben einen Ort. Weitere: `lat`, `lon`, `ort` ergänzen.
 
 ## Vorgemerkt
 
