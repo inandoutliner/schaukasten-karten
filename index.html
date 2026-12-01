@@ -198,12 +198,7 @@
   .welt-kopf .wo .sagt { text-align: left; padding: 0; font-size: 22px; margin-top: 4px; }
   .karte-welt { flex: 1; min-height: 0; margin: 0 10px; border-radius: 14px; overflow: hidden; background: #0b1511;
     box-shadow: inset 0 0 0 1.5px var(--linie); position: relative; touch-action: none; }
-  .karte-welt svg { width: 100%; height: 100%; display: block; }
-  .karte-welt .land { fill: var(--papier); stroke: #0e1a15; stroke-width: .08; }
-  .karte-welt .gitter { stroke: rgba(255,255,255,.07); stroke-width: .15; fill: none; }
-  .karte-welt .pin { fill: var(--rot); stroke: #fff; }
-  .karte-welt .echt { fill: var(--gruen); stroke: #fff; }
-  .karte-welt .strecke { stroke: #fff; stroke-dasharray: 1 .8; fill: none; }
+  .karte-welt canvas { width: 100%; height: 100%; display: block; touch-action: none; }
   .karte-welt .tipp { position: absolute; left: 0; right: 0; bottom: 10px; text-align: center; font-size: 20px; pointer-events: none; text-shadow: 0 1px 6px #000; }
   .sterne { color: #f5c542; letter-spacing: .08em; font-family: var(--druck); -webkit-text-stroke: 0; }
 
@@ -658,7 +653,7 @@ function zeigeStart() {
       ${TV ? `<h2 class="hand">Was spielt ihr?</h2>
       <div class="wahl">
         <button data-art="zeit" aria-pressed="${E.art !== "welt"}"><b>Zeitstrahl</b><span>Wann war das?</span></button>
-        <button data-art="welt" aria-pressed="${E.art === "welt"}"><b>Weltkarte</b><span>Wo war das?</span></button>
+        <button data-art="welt" aria-pressed="${E.art === "welt"}"><b>Weltkarte</b><span>In welchem Land war das?</span></button>
       </div>` : ""}
       <h2 class="hand">Wie spielt ihr?</h2>
       <div class="wahl">
@@ -674,7 +669,7 @@ function zeigeStart() {
         ${E.namen.length < 4 ? `<button class="link" id="mehr">+ noch jemand</button>` : ""}` : ""}
       <h2 class="hand">${TV && E.art === "welt" ? "Wie viele Karten pro Spieler?" : "Wie viele Karten bis zum Ziel?"}</h2>
       <div class="chips" id="ziel">${[5, 10, 15, 20].map(z => `<button data-z="${z}" aria-pressed="${E.ziel === z}">${z}</button>`).join("")}</div>
-      ${TV && E.art === "welt" ? `<p class="hinweis">${B && B.weltKarten ? B.weltKarten : "Alle"} Karten mit Ort im Spiel. Erdteil antippen, dann den Pin setzen.</p><div hidden>` : ""}
+      ${TV && E.art === "welt" ? `<p class="hinweis">${B && B.weltKarten ? B.weltKarten : "Alle"} Karten mit Ort im Spiel. Globus drehen und zoomen, dann das Land antippen.</p><div hidden>` : ""}
       <h2 class="hand">Fächer</h2>
       <div class="chips" id="faecher">
         <button data-f="" aria-pressed="${alleF}">Alle</button>
@@ -721,76 +716,119 @@ function zeigeStart() {
   $("#los").onclick = neuesSpiel;
 }
 
-// ------------------------------------------------------------------ Weltkarte (nur mit Fernseher)
-// Karten mit Ort (lat/lon) auf der Weltkarte finden: Erdteil antippen → hineinzoomen → Pin setzen → „Hier ist es“.
-// Spielstand und Wertung liegen auf der Box. Umrisse: welt.json (vereinfacht, gemeinfrei, nach Natural Earth).
+// ------------------------------------------------------------------ Weltkarte: Globus (nur mit Fernseher)
+// Karten mit Ort und Land: Globus mit einem Finger drehen (beide Richtungen), mit zwei Fingern zoomen,
+// Land antippen, „Das ist es“. Spielstand und Wertung liegen auf der Box; der Fernseher dreht mit.
+// Länder: globus.json (vereinfacht, gemeinfrei, nach Natural Earth).
 
-let WELT = null;                 // welt.json
-let wSicht = null;               // gezoomter Ausschnitt {w,s,e,n} in Grad, null = ganze Welt
-let wPin = null;                 // {lat, lon}
-let wKarte = "";                 // Karte, zu der Ausschnitt und Pin gehören
-let wGesendet = 0;
-const GANZ = { w: -180, s: -90, e: 180, n: 90 };
+let GLOBUS = null;                       // {laender:[{code,name,mitte,flaechen,box}]}
+const START_BLICK = { lon: 15, lat: 25, zoom: 1 };
+let gBlick = Object.assign({}, START_BLICK);
+let gWahl = null;                         // gewähltes Land (code)
+let gKarte = "";                          // Karte, zu der Blick und Wahl gehören
+let gGesendet = 0, gZiel = null, gAnim = 0;
 
-async function ladeWelt() {
-  if (!WELT) { try { WELT = await holeJson("welt.json"); } catch (e) {} }
-  return WELT;
-}
-
-function landPfad() {
-  if (landPfad.d) return landPfad.d;
-  let d = "";
-  for (const p of WELT.land) {
-    d += "M" + (p[0] + 180).toFixed(1) + " " + (90 - p[1]).toFixed(1);
-    for (let i = 2; i < p.length; i += 2) d += "L" + (p[i] + 180).toFixed(1) + " " + (90 - p[i + 1]).toFixed(1);
-    d += "Z";
+async function ladeGlobus() {
+  if (!GLOBUS) {
+    try {
+      GLOBUS = await holeJson("globus.json");
+      for (const l of GLOBUS.laender) {
+        let w = 180, s = 90, e = -180, n = -90;
+        for (const f of l.flaechen) for (let i = 0; i < f.length; i += 2) {
+          w = Math.min(w, f[i]); e = Math.max(e, f[i]); s = Math.min(s, f[i + 1]); n = Math.max(n, f[i + 1]);
+        }
+        l.box = [w, s, e, n];
+      }
+    } catch (e) { GLOBUS = null; }
   }
-  return (landPfad.d = d);
+  return GLOBUS;
 }
+function landName(code) { const l = GLOBUS && GLOBUS.laender.find(x => x.code === code); return l ? l.name : code || ""; }
 
-/** Ausschnitt in Grad → viewBox, passend zum Seitenverhältnis der Fläche (nichts wird verzerrt). */
-function weltBox(sicht, el) {
-  const r = el.getBoundingClientRect(), A = r.width / Math.max(r.height, 1);
-  let w = sicht.e - sicht.w, h = sicht.n - sicht.s;
-  const cx = sicht.w + 180 + w / 2, cy = 90 - sicht.n + h / 2;
-  if (w / h < A) w = h * A; else h = w / A;
-  return [cx - w / 2, cy - h / 2, w, h];
-}
-
-function zeichneWelt(svg, vb, pin, echt) {
-  const r = vb[2] / 70;
-  let g = "";
-  for (let x = 0; x <= 360; x += 30) g += `M${x} 0V180`;
-  for (let y = 0; y <= 180; y += 30) g += `M0 ${y}H360`;
-  let o = `<path class="gitter" d="${g}"/><path class="land" d="${landPfad()}"/>`;
-  const xy = q => [(q.lon + 180).toFixed(2), (90 - q.lat).toFixed(2)];
-  if (pin && echt) o += `<path class="strecke" stroke-width="${(r / 4).toFixed(3)}" d="M${xy(pin).join(" ")}L${xy(echt).join(" ")}"/>`;
-  if (echt) o += `<circle class="echt" cx="${xy(echt)[0]}" cy="${xy(echt)[1]}" r="${r.toFixed(3)}" stroke-width="${(r / 4).toFixed(3)}"/>`;
-  if (pin) o += `<circle class="pin" cx="${xy(pin)[0]}" cy="${xy(pin)[1]}" r="${r.toFixed(3)}" stroke-width="${(r / 4).toFixed(3)}"/>`;
-  svg.setAttribute("viewBox", vb.map(v => v.toFixed(3)).join(" "));
-  svg.innerHTML = o;
-}
-
-/** Ausschnitt weich wechseln. */
-function zoomeWelt(svg, von, nach, pin, echt, fertig) {
-  const t0 = performance.now(), dauer = 380;
-  const schritt = t => {
-    const f = Math.min(1, (t - t0) / dauer), e = 1 - Math.pow(1 - f, 3);
-    zeichneWelt(svg, von.map((v, i) => v + (nach[i] - v) * e), pin, echt);
-    if (f < 1) requestAnimationFrame(schritt); else if (fertig) fertig();
+/** Orthografische Projektion: [x, y, sichtbar] in Einheiten des Globusradius (Rückseite an den Rand gedrückt). */
+function projektor(blick) {
+  const rad = Math.PI / 180, l0 = blick.lon * rad, p0 = blick.lat * rad, sp0 = Math.sin(p0), cp0 = Math.cos(p0);
+  return (lon, lat) => {
+    const l = lon * rad - l0, p = lat * rad, cp = Math.cos(p), sp = Math.sin(p), cl = Math.cos(l);
+    let x = cp * Math.sin(l), y = cp0 * sp - sp0 * cp * cl;
+    const sichtbar = sp0 * sp + cp0 * cp * cl >= 0;
+    if (!sichtbar) { const n = Math.hypot(x, y) || 1; x /= n; y /= n; }
+    return [x, y, sichtbar];
   };
-  requestAnimationFrame(schritt);
 }
 
-function sendePin(sofort) {
+/** Bildschirmpunkt → {lon, lat} (oder null neben dem Globus). */
+function zurueckRechnen(blick, x, y) {
+  const rho = Math.hypot(x, y);
+  if (rho > 1) return null;
+  const rad = Math.PI / 180, p0 = blick.lat * rad, c = Math.asin(rho), sc = Math.sin(c), cc = Math.cos(c);
+  if (rho < 1e-9) return { lon: blick.lon, lat: blick.lat };
+  const lat = Math.asin(cc * Math.sin(p0) + y * sc * Math.cos(p0) / rho) / rad;
+  let lon = blick.lon + Math.atan2(x * sc, rho * Math.cos(p0) * cc - y * Math.sin(p0) * sc) / rad;
+  lon = ((lon + 540) % 360) - 180;
+  return { lon, lat };
+}
+
+function landAn(lon, lat) {
+  for (const l of GLOBUS.laender) {
+    const b = l.box;
+    if (lon < b[0] || lon > b[2] || lat < b[1] || lat > b[3]) continue;
+    for (const f of l.flaechen) {
+      let drin = false;
+      for (let i = 0, j = f.length - 2; i < f.length; j = i, i += 2) {
+        const xi = f[i], yi = f[i + 1], xj = f[j], yj = f[j + 1];
+        if ((yi > lat) !== (yj > lat) && lon < (xj - xi) * (lat - yi) / (yj - yi) + xi) drin = !drin;
+      }
+      if (drin) return l.code;
+    }
+  }
+  return null;
+}
+
+/** Globus zeichnen. farben: {code: Farbe}; punkt: {lon, lat} (echter Ort). */
+function zeichneGlobus(cv, blick, farben, punkt) {
+  const dpr = window.devicePixelRatio || 1, w = cv.clientWidth, h = cv.clientHeight;
+  if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(h * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); }
+  const c = cv.getContext("2d");
+  c.setTransform(dpr, 0, 0, dpr, 0, 0);
+  c.clearRect(0, 0, w, h);
+  const R = Math.min(w, h) / 2 * 0.92 * blick.zoom, cx = w / 2, cy = h / 2;
+  const pr = projektor(blick);
+  c.beginPath(); c.arc(cx, cy, R, 0, Math.PI * 2);
+  c.fillStyle = "#17362d"; c.fill();
+  c.lineWidth = 1; c.strokeStyle = "rgba(255,255,255,.25)"; c.stroke();
+  c.lineJoin = "round";
+  for (const l of GLOBUS.laender) {
+    c.beginPath();
+    let irgendwas = false;
+    for (const f of l.flaechen) {
+      let sichtbar = false;
+      const pts = [];
+      for (let i = 0; i < f.length; i += 2) { const q = pr(f[i], f[i + 1]); pts.push(q); if (q[2]) sichtbar = true; }
+      if (!sichtbar) continue;
+      irgendwas = true;
+      pts.forEach((q, i) => { const x = cx + q[0] * R, y = cy - q[1] * R; i ? c.lineTo(x, y) : c.moveTo(x, y); });
+      c.closePath();
+    }
+    if (!irgendwas) continue;
+    c.fillStyle = (farben && farben[l.code]) || "#f4ede0";
+    c.fill();
+    c.strokeStyle = "rgba(14,26,21,.55)"; c.lineWidth = .6; c.stroke();
+  }
+  if (punkt) {
+    const q = pr(punkt.lon, punkt.lat);
+    if (q[2]) {
+      c.beginPath(); c.arc(cx + q[0] * R, cy - q[1] * R, 7, 0, Math.PI * 2);
+      c.fillStyle = "#2e8b57"; c.fill(); c.lineWidth = 2.5; c.strokeStyle = "#fff"; c.stroke();
+    }
+  }
+}
+
+function sendeBlick(sofort) {
   const jetzt = Date.now();
-  if (!sofort && jetzt - wGesendet < 140) return;
-  wGesendet = jetzt;
-  const q = new URLSearchParams();
-  if (wPin) { q.set("lat", wPin.lat.toFixed(3)); q.set("lon", wPin.lon.toFixed(3)); }
-  const v = wSicht || GANZ;
-  q.set("w", v.w); q.set("s", v.s); q.set("e", v.e); q.set("n", v.n);
-  frageBox("/schaukasten/pin?" + q, true);
+  if (!sofort && jetzt - gGesendet < 120) return;
+  gGesendet = jetzt;
+  frageBox(`/schaukasten/blick?lon=${gBlick.lon.toFixed(2)}&lat=${gBlick.lat.toFixed(2)}&zoom=${gBlick.zoom.toFixed(2)}`, true);
 }
 
 function standWelt(b) {
@@ -798,10 +836,24 @@ function standWelt(b) {
   return b.spieler.map((p, i) => `<span class="${i === b.amZug ? "" : "nicht"}">${esc(p.name)} <span class="sterne">★</span>${p.punkte}</span>`).join("&ensp;");
 }
 
+/** Blick weich zu einem Ziel drehen (Aufdecken). */
+function dreheZu(cv, ziel, farben, punkt) {
+  cancelAnimationFrame(gAnim);
+  const von = Object.assign({}, gBlick), t0 = performance.now(), dauer = 900;
+  let dl = ((ziel.lon - von.lon + 540) % 360) - 180;
+  const schritt = t => {
+    const f = Math.min(1, (t - t0) / dauer), e = f < .5 ? 4 * f * f * f : 1 - Math.pow(-2 * f + 2, 3) / 2;
+    gBlick = { lon: von.lon + dl * e, lat: von.lat + (ziel.lat - von.lat) * e, zoom: von.zoom + (ziel.zoom - von.zoom) * e };
+    zeichneGlobus(cv, gBlick, farben, punkt);
+    if (f < 1) gAnim = requestAnimationFrame(schritt);
+  };
+  gAnim = requestAnimationFrame(schritt);
+}
+
 async function zeigeWelt(aufdecken) {
   const b = B;
   if (!b) return;
-  if (!(await ladeWelt())) { $("#main").innerHTML = `<div class="laden">Die Weltkarte lässt sich gerade nicht laden.</div>`; return; }
+  if (!(await ladeGlobus())) { $("#main").innerHTML = `<div class="laden">Der Globus lässt sich gerade nicht laden.</div>`; return; }
   $("#stand").innerHTML = standWelt(b) + `<button class="zu" aria-label="Spiel beenden" onclick="ansicht='start';zeige()">×</button>`;
   if (b.phase === "ende" && (!b.ergebnis || zumEnde)) return zeigeWeltEnde(b);
   const k = b.neu;
@@ -809,38 +861,37 @@ async function zeigeWelt(aufdecken) {
   const kk = KARTEN.get(k.id) || k;
   const offen = b.phase !== "einordnen";
   const e = offen ? b.ergebnis : null;
-  if (wKarte !== k.id) { wKarte = k.id; wSicht = null; wPin = null; }
+  if (gKarte !== k.id) { gKarte = k.id; gWahl = null; gBlick = Object.assign({}, START_BLICK); }
   const bild = bildUrl(kk);
   let sagt;
-  if (e) sagt = `${e.km < 1 ? "Genau getroffen!" : `<span class="zahl">${Math.round(e.km).toLocaleString("de-DE")}</span> km daneben`} <span class="sterne">${"★".repeat(e.sterne)}${"☆".repeat(3 - e.sterne)}</span>`;
-  else sagt = b.modus === "gegeneinander" ? `${esc(b.spieler[b.amZug].name)}: Wo war das?` : "Wo war das?";
-  const tipp = offen ? "" : !wSicht ? "Tippe auf den Erdteil" : !wPin ? "Tippe, wo es war" : "";
+  if (e) {
+    const st = `<span class="sterne">${"★".repeat(e.sterne)}${"☆".repeat(3 - e.sterne)}</span>`;
+    sagt = e.wahl === e.land ? `Richtig: ${esc(e.landName)}! ${st}` : `Das war ${esc(e.landName)} ${st}`;
+  } else {
+    sagt = b.modus === "gegeneinander" ? `${esc(b.spieler[b.amZug].name)}: In welchem Land war das?` : "In welchem Land war das?";
+  }
   $("#main").innerHTML = `
     <div class="welt-kopf">
       <div class="mini">${bild ? `<img src="${esc(bild)}" alt="">` : `<div class="ohne"></div>`}<div class="t">${esc(kk.titel)}</div></div>
       <div class="wo"><div class="t">${esc(kk.titel)}</div>
         <div class="sagt hand">${sagt}</div>
-        ${e && k.ort ? `<div class="hinweis">${esc(k.ort)}</div>` : ""}</div>
+        ${e ? `<div class="hinweis">${esc(k.ort || "")}${e.wahl !== e.land ? ` · du hattest ${esc(e.wahlName)}${e.km > 0 ? `, <span class="zahl">${Math.round(e.km).toLocaleString("de-DE")}</span> km entfernt` : ""}` : ""}</div>` : ""}</div>
     </div>
-    <div class="karte-welt" id="kw"><svg id="welt" preserveAspectRatio="xMidYMid meet"></svg>${tipp ? `<div class="tipp hand">${tipp}</div>` : ""}</div>
+    <div class="karte-welt" id="kw"><canvas id="globus"></canvas>${offen ? "" : `<div class="tipp hand" id="tipp">${gWahl ? esc(landName(gWahl)) : "Drehen, zoomen, Land antippen"}</div>`}</div>
     ${e ? `<p class="text" style="padding:8px 18px 0;margin:0 auto">${esc(k.text || kk.text || "")}</p>` : ""}
     <div class="unten" style="padding-top:8px">
       ${offen
         ? `<button class="knopf" id="weiter">${b.phase === "ende" ? "Zum Ergebnis" : b.modus === "gegeneinander" ? `Weiter: ${esc(b.spieler[(b.amZug + 1) % b.spieler.length].name)}` : "Nächste Karte"}</button>`
-        : `<div class="reihe-knoepfe"><button class="pfeil" id="ganz" aria-label="Ganze Welt" style="font-size:13px">Welt</button>
-           <button class="knopf" id="legen" ${wPin ? "" : "disabled"}>Hier ist es</button></div>
+        : `<div class="reihe-knoepfe"><button class="pfeil" id="ganz" aria-label="Ganze Erde" style="font-size:12px;line-height:1.1">Ganze<br>Erde</button>
+           <button class="knopf" id="legen" ${gWahl ? "" : "disabled"}>${gWahl ? `Das ist es: ${esc(landName(gWahl))}` : "Land antippen"}</button></div>
            <button class="link" id="raus">Karte aussortieren</button>`}
     </div>`;
 
-  const svg = $("#welt"), kw = $("#kw");
+  const cv = $("#globus");
   if (e) {
-    const pin = { lat: e.pinLat, lon: e.pinLon }, echt = { lat: e.lat, lon: e.lon };
-    const pad = 12, sicht = {
-      w: Math.max(-180, Math.min(pin.lon, echt.lon) - pad), e: Math.min(180, Math.max(pin.lon, echt.lon) + pad),
-      s: Math.max(-90, Math.min(pin.lat, echt.lat) - pad), n: Math.min(90, Math.max(pin.lat, echt.lat) + pad)
-    };
-    const ziel = weltBox(sicht, kw);
-    if (aufdecken) zoomeWelt(svg, weltBox(wSicht || GANZ, kw), ziel, pin, echt); else zeichneWelt(svg, ziel, pin, echt);
+    const farben = {}; farben[e.land] = "#2e8b57"; if (e.wahl && e.wahl !== e.land) farben[e.wahl] = "#c0392b";
+    const ziel = { lon: e.lon, lat: Math.max(-60, Math.min(60, e.lat)), zoom: Math.max(1.6, gBlick.zoom) };
+    if (aufdecken) dreheZu(cv, ziel, farben, { lon: e.lon, lat: e.lat }); else { gBlick = ziel; zeichneGlobus(cv, gBlick, farben, { lon: e.lon, lat: e.lat }); }
     $("#weiter").onclick = () => {
       if (b.phase === "ende") { zumEnde = true; return zeigeWelt(); }
       frageBox("/schaukasten/weiter");
@@ -848,55 +899,72 @@ async function zeigeWelt(aufdecken) {
     return;
   }
 
-  let vb = weltBox(wSicht || GANZ, kw);
-  zeichneWelt(svg, vb, wPin, null);
-  const punkt = ev => {
-    const pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY;
-    const q = pt.matrixTransform(svg.getScreenCTM().inverse());
-    return { lon: Math.max(-180, Math.min(180, q.x - 180)), lat: Math.max(-90, Math.min(90, 90 - q.y)) };
+  const farben = () => gWahl ? { [gWahl]: "#c0392b" } : {};
+  const male = () => zeichneGlobus(cv, gBlick, farben(), null);
+  male();
+  // Finger: einer dreht, zwei zoomen, kurzes Tippen wählt ein Land
+  const finger = new Map();
+  let start = null, abstand0 = 0, zoom0 = 1, bewegt = false;
+  const R = () => Math.min(cv.clientWidth, cv.clientHeight) / 2 * 0.92 * gBlick.zoom;
+  cv.onpointerdown = ev => {
+    cv.setPointerCapture(ev.pointerId);
+    finger.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+    ziehtGerade = true;
+    if (finger.size === 1) { start = { x: ev.clientX, y: ev.clientY, t: Date.now() }; bewegt = false; }
+    if (finger.size === 2) { const [a, c] = [...finger.values()]; abstand0 = Math.hypot(a.x - c.x, a.y - c.y); zoom0 = gBlick.zoom; bewegt = true; }
   };
-  let zieht = false;
-  const setze = ev => {
-    wPin = punkt(ev);
-    zeichneWelt(svg, vb, wPin, null);
-    const t = kw.querySelector(".tipp"); if (t) t.remove();
-    $("#legen").disabled = false;
-    sendePin(false);
-  };
-  svg.onpointerdown = ev => {
-    if (!wSicht) {
-      const g = punkt(ev);
-      const t = WELT.erdteile.filter(x => g.lon >= x.w && g.lon <= x.e && g.lat >= x.s && g.lat <= x.n)
-        .sort((a, c) => (a.e - a.w) * (a.n - a.s) - (c.e - c.w) * (c.n - c.s))[0]
-        || { w: g.lon - 30, e: g.lon + 30, s: g.lat - 20, n: g.lat + 20 };
-      wSicht = t;
-      summ(8);
-      sendePin(true);
-      const nach = weltBox(t, kw);
-      return zoomeWelt(svg, vb, nach, wPin, null, () => zeigeWelt());
+  cv.onpointermove = ev => {
+    const alt = finger.get(ev.pointerId);
+    if (!alt) return;
+    const neu = { x: ev.clientX, y: ev.clientY };
+    finger.set(ev.pointerId, neu);
+    if (finger.size === 2) {
+      const [a, c] = [...finger.values()];
+      const d = Math.hypot(a.x - c.x, a.y - c.y);
+      gBlick.zoom = Math.max(1, Math.min(14, zoom0 * d / Math.max(abstand0, 1)));
+    } else if (finger.size === 1) {
+      if (start && Math.hypot(neu.x - start.x, neu.y - start.y) > 8) bewegt = true;
+      if (!bewegt) return;
+      const grad = 180 / Math.PI / R();
+      gBlick.lon = ((gBlick.lon - (neu.x - alt.x) * grad + 540) % 360) - 180;
+      gBlick.lat = Math.max(-85, Math.min(85, gBlick.lat + (neu.y - alt.y) * grad));
     }
-    zieht = true; ziehtGerade = true;
-    svg.setPointerCapture(ev.pointerId);
-    setze(ev);
+    male();
+    sendeBlick(false);
   };
-  svg.onpointermove = ev => { if (zieht) setze(ev); };
-  svg.onpointerup = svg.onpointercancel = () => {
-    if (!zieht) return;
-    zieht = false; ziehtGerade = false;
-    summ(8);
-    sendePin(true);
+  const los = ev => {
+    if (!finger.has(ev.pointerId)) return;
+    finger.delete(ev.pointerId);
+    if (finger.size) return;
+    ziehtGerade = false;
+    if (!bewegt && start && Date.now() - start.t < 600) {
+      const r = cv.getBoundingClientRect();
+      // Kleine Inseln und Küsten: auch knapp daneben tippen zählt (erst genau, dann im Kreis bis 24 px)
+      const tippe = (dx, dy) => {
+        const g = zurueckRechnen(gBlick, (ev.clientX + dx - r.left - r.width / 2) / R(), (r.top + r.height / 2 - ev.clientY - dy) / R());
+        return g && (g.lat < -85 ? "ATA" : landAn(g.lon, g.lat));
+      };
+      let code = tippe(0, 0);
+      for (const rr of [10, 18, 26]) for (let i = 0; !code && i < 12; i++) code = tippe(rr * Math.cos(i * Math.PI / 6), rr * Math.sin(i * Math.PI / 6));
+      if (code) {
+        gWahl = code;
+        summ(8);
+        frageBox("/schaukasten/land?code=" + code, true);
+        male();
+        $("#legen").disabled = false;
+        $("#legen").textContent = "Das ist es: " + landName(code);
+        const t = $("#tipp"); if (t) t.textContent = landName(code);
+      }
+    }
+    sendeBlick(true);
   };
-  $("#ganz").onclick = () => {
-    if (!wSicht) return;
-    const von = vb;
-    wSicht = null;
-    sendePin(true);
-    zoomeWelt(svg, von, weltBox(GANZ, kw), wPin, null, () => zeigeWelt());
-  };
+  cv.onpointerup = cv.onpointercancel = los;
+  cv.onwheel = ev => { ev.preventDefault(); gBlick.zoom = Math.max(1, Math.min(14, gBlick.zoom * Math.exp(-ev.deltaY / 400))); male(); sendeBlick(false); };
+  $("#ganz").onclick = () => { gBlick.zoom = 1; male(); sendeBlick(true); };
   $("#legen").onclick = async () => {
-    if (!wPin) return;
+    if (!gWahl) return;
     summ("plopp");
-    const n = await frageBox(`/schaukasten/setze?lat=${wPin.lat.toFixed(3)}&lon=${wPin.lon.toFixed(3)}`, true);
+    const n = await frageBox("/schaukasten/setze?land=" + gWahl, true);
     if (!n) return melde("Der Fernseher antwortet gerade nicht.");
     summ(n.ergebnis && n.ergebnis.sterne >= 2 ? [30, 80, 30] : [160]);
     uebernimm(n, true);
@@ -944,6 +1012,9 @@ function uebernimm(b, aufdecken) {
     S = null;
     if (ansicht === "spiel" || !vorher) ansicht = "welt";
     const aufdeckenW = aufdecken !== undefined ? aufdecken : !!(vorher && vorher.phase === "einordnen" && b.phase !== "einordnen");
+    // Beim Abfragen nur neu zeichnen, wenn sich etwas geändert hat (sonst springt der Globus unter dem Finger)
+    const sig = x => x ? [x.phase, x.neu && x.neu.id, x.amZug, x.runde, JSON.stringify(x.spieler.map(p => p.punkte))].join("|") : "";
+    if (aufdecken === undefined && ansicht === "welt" && vorher && vorher.art === "welt" && sig(vorher) === sig(b)) return;
     return zeige(ansicht === "welt" && aufdeckenW);
   }
   if (ansicht === "welt") ansicht = "spiel";
