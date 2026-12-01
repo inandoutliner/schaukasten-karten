@@ -6,11 +6,25 @@
   "b": 560,
   "h": 420
  },
+ "alaska": {
+  "quelle": "Heinrich Berann NPS Panorama of Denali without labels.jpg",
+  "datei": "Heinrich Berann NPS Panorama of Denali without labels.jpg",
+  "urheber": "Heinrich C. Berann · Public domain · Wikimedia Commons",
+  "b": 607,
+  "h": 420
+ },
  "allblacks": {
   "quelle": "(Stade de) Colombes, 11-1-25, les Néo-Zélandais (All Blacks) poussant leur cri de guerre (le haka) - btv1b53143381n.jpg",
   "datei": "(Stade de) Colombes, 11-1-25, les Néo-Zélandais (All Blacks) poussant leur cri de guerre (le haka) - btv1b53143381n.jpg",
   "urheber": "Agence Rol. Agence photographique (commanditaire) · Public domain · Wikimedia Commons",
   "b": 577,
+  "h": 420
+ },
+ "amazonas": {
+  "quelle": "Negro-Amazon confluence and Manaus (Brazil) from space (cropped).jpg",
+  "datei": "Negro-Amazon confluence and Manaus (Brazil) from space (cropped).jpg",
+  "urheber": "European Space Agency · CC BY-SA 2.0 · Wikimedia Commons",
+  "b": 555,
   "h": 420
  },
  "americascup": {
@@ -27,11 +41,32 @@
   "b": 420,
   "h": 531
  },
+ "angelfalls": {
+  "quelle": "Salto del Angel-Canaima-Venezuela18.JPG",
+  "datei": "Salto del Angel-Canaima-Venezuela18.JPG",
+  "urheber": "Diego Delso · CC BY 3.0 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
+ },
+ "angkorwat": {
+  "quelle": "Angkor Wat with its reflection (cropped).jpg",
+  "datei": "Angkor Wat with its reflection (cropped).jpg",
+  "urheber": "Satdeep Gill · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 672,
+  "h": 420
+ },
  "ansgar": {
   "quelle": "Trostbrücke (Hamburg-Altstadt).Skulptur 'St. Ansgar'.1.12071.ajb.jpg",
   "datei": "Trostbrücke (Hamburg-Altstadt).Skulptur 'St. Ansgar'.1.12071.ajb.jpg",
   "urheber": "Ajepbah · CC BY-SA 3.0 de · Wikimedia Commons",
   "b": 525,
+  "h": 420
+ },
+ "argentinosaurus": {
+  "quelle": "Argentinosaurus in Fernbank Museum of Natural History.jpg",
+  "datei": "Argentinosaurus in Fernbank Museum of Natural History.jpg",
+  "urheber": "Jeremy Thompson · CC BY 2.0 · Wikimedia Commons",
+  "b": 671,
   "h": 420
  },
  "auswandererhaus": {
@@ -54,6 +89,13 @@
   "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 572
+ },
+ "barrierriff": {
+  "quelle": "Aerial View of Great Barrier Reef (Ank Kumar) 04.jpg",
+  "datei": "Aerial View of Great Barrier Reef (Ank Kumar) 04.jpg",
+  "urheber": "Ank Kumar · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
  },
  "bastille": {
   "quelle": "wiki:Sturm auf die Bastille",
@@ -90,6 +132,13 @@
   "b": 623,
   "h": 420
  },
+ "berggorilla": {
+  "quelle": "Mountain gorilla (Gorilla beringei beringei) female eating root.jpg",
+  "datei": "Mountain gorilla (Gorilla beringei beringei) female eating root.jpg",
+  "urheber": "Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
  "bilbao": {
   "quelle": "wiki:Guggenheim-Museum Bilbao",
   "datei": "Guggenheim-bilbao-jan05.jpg",
@@ -117,6 +166,13 @@
   "urheber": "Unbekannt · PD-Schöpfungshöhe · Wikimedia Commons",
   "b": 420,
   "h": 420
+ },
+ "borobudur": {
+  "quelle": "Borobudur-Nothwest-view.jpg",
+  "datei": "Borobudur-Nothwest-view.jpg",
+  "urheber": "Gunawan Kartapranata · Public domain · Wikimedia Commons",
+  "b": 604,
+  "h": 378
  },
  "botticelli": {
   "quelle": "wiki:Die Geburt der Venus (Botticelli)",
@@ -244,6 +300,13 @@
   "b": 420,
   "h": 588
  },
+ "chimborazo": {
+  "quelle": "Vicuña - Chimborazo, Ecuador.jpg",
+  "datei": "Vicuña - Chimborazo, Ecuador.jpg",
+  "urheber": "Dabit100 / David Torres Costales Riobamba · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 627,
+  "h": 420
+ },
  "christchurch": {
   "quelle": "Cardboard Cathedral, Christchurch, New Zealand.jpg",
   "datei": "Cardboard Cathedral, Christchurch, New Zealand.jpg",
@@ -272,6 +335,13 @@
   "b": 553,
   "h": 420
  },
+ "cristo": {
+  "quelle": "Christ the Redeemer-(Corcovado) side view.jpg",
+  "datei": "Christ the Redeemer-(Corcovado) side view.jpg",
+  "urheber": "Mucio Scorzelli · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 632,
+  "h": 420
+ },
  "curie": {
   "quelle": "Marie Curie c. 1920s.jpg",
   "datei": "Marie Curie c. 1920s.jpg",
@@ -292,6 +362,13 @@
   "urheber": "John Collier · Public domain · Wikimedia Commons",
   "b": 672,
   "h": 420
+ },
+ "dinoeier": {
+  "quelle": "Resized pan-flaming-cropped2.jpg",
+  "datei": "Resized pan-flaming-cropped2.jpg",
+  "urheber": "Zoharby · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 268,
+  "h": 168
  },
  "dna": {
   "quelle": "DNA double helix 45.PNG",
@@ -348,6 +425,13 @@
   "urheber": "Google · Apache License 2.0 · Wikimedia Commons",
   "b": 240,
   "h": 240
+ },
+ "endurance": {
+  "quelle": "Shackleton expedition.jpg",
+  "datei": "Shackleton expedition.jpg",
+  "urheber": "Frank Hurley · Public domain · Wikimedia Commons",
+  "b": 269,
+  "h": 170
  },
  "eratosthenes": {
   "quelle": "Mappa di Eratostene.png",
@@ -475,6 +559,13 @@
   "b": 420,
   "h": 540
  },
+ "grandcanyon": {
+  "quelle": "Grand Canyon South Rim at Sunset.jpg",
+  "datei": "Grand Canyon South Rim at Sunset.jpg",
+  "urheber": "Mgimelfarb · CC0 · Wikimedia Commons",
+  "b": 489,
+  "h": 306
+ },
  "gutenberg": {
   "quelle": "Gutenberg Bible, New York Public Library, USA. Pic 01.jpg",
   "datei": "Gutenberg Bible, New York Public Library, USA. Pic 01.jpg",
@@ -496,6 +587,20 @@
   "b": 630,
   "h": 420
  },
+ "hagiasophia": {
+  "quelle": "Hagia Sophia Mars 2013.jpg",
+  "datei": "Hagia Sophia Mars 2013.jpg",
+  "urheber": "Arild Vågen · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 629,
+  "h": 420
+ },
+ "hangeul": {
+  "quelle": "Hunminjeongum.jpg",
+  "datei": "Hunminjeongum.jpg",
+  "urheber": "Sejong the Great of Joseon · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 476
+ },
  "hanse": {
   "quelle": "C. 1400 Northern Europe Hanseatic League.jpg",
   "datei": "C. 1400 Northern Europe Hanseatic League.jpg",
@@ -510,6 +615,13 @@
   "b": 672,
   "h": 420
  },
+ "hawaii": {
+  "quelle": "Na Pali coast Kauai 2.jpg",
+  "datei": "Na Pali coast Kauai 2.jpg",
+  "urheber": "Der ursprünglich hochladende Benutzer war Aion in der Wik… · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 250,
+  "h": 176
+ },
  "helvetica": {
   "quelle": "Helvetica Exemple.svg",
   "datei": "Helvetica Exemple.svg",
@@ -522,6 +634,13 @@
   "datei": "Garden and Hobbit Holes --Hobbiton Movie Set, Matamata, New Zealand 2016 (50797357806).jpg",
   "urheber": "Joe Ross from Lansing, Michigan · CC BY-SA 2.0 · Wikimedia Commons",
   "b": 634,
+  "h": 420
+ },
+ "herztransplantation": {
+  "quelle": "Groote Schuur Hospital.jpg",
+  "datei": "Groote Schuur Hospital.jpg",
+  "urheber": "Danie van der Merwe Kameraposition 33° 56′ 27,9″ S, 18° 2… · CC BY 2.0 · Wikimedia Commons",
+  "b": 627,
   "h": 420
  },
  "hhrathaus": {
@@ -559,6 +678,13 @@
   "b": 630,
   "h": 420
  },
+ "ibnbattuta": {
+  "quelle": "Tangier Medina (39929539205).jpg",
+  "datei": "Tangier Medina (39929539205).jpg",
+  "urheber": "Travel4Brews · CC BY 2.0 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
+ },
  "iloveny": {
   "quelle": "I Love New York.svg",
   "datei": "I Love New York.svg",
@@ -594,6 +720,13 @@
   "b": 536,
   "h": 335
  },
+ "k2": {
+  "quelle": "K2 2006b.jpg",
+  "datei": "K2 2006b.jpg",
+  "urheber": "Svy123 · CC BY 3.0 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
+ },
  "kaffeehag": {
   "quelle": "Ehemaliges Kaffee Hag Werk I in Bremen-Industriehäfen (2023).jpg",
   "datei": "Ehemaliges Kaffee Hag Werk I in Bremen-Industriehäfen (2023).jpg",
@@ -608,12 +741,26 @@
   "b": 656,
   "h": 420
  },
+ "kap": {
+  "quelle": "Cape Town (ZA), Cape Peninsula National Park, Cape of Good Hope, Südspitze -- 2024 -- 3359.jpg",
+  "datei": "Cape Town (ZA), Cape Peninsula National Park, Cape of Good Hope, Südspitze -- 2024 -- 3359.jpg",
+  "urheber": "Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 630
+ },
  "karlkaiser": {
   "quelle": "Dürer karl der grosse.jpg",
   "datei": "Dürer karl der grosse.jpg",
   "urheber": "Albrecht Dürer · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 672
+ },
+ "kilimandscharo": {
+  "quelle": "Mt. Kilimanjaro 12.2006.jpg",
+  "datei": "Mt. Kilimanjaro 12.2006.jpg",
+  "urheber": "CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
  },
  "kiwifrucht": {
   "quelle": "wiki:Kiwifrucht",
@@ -634,6 +781,13 @@
   "datei": "Klimahaus Bremerhaven 01.jpg",
   "urheber": "H. Zell · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 646,
+  "h": 420
+ },
+ "klondike": {
+  "quelle": "Klondike Gold Rush Chilkoot Trail (27632490993).jpg",
+  "datei": "Klondike Gold Rush Chilkoot Trail (27632490993).jpg",
+  "urheber": "Forest Service Alaska Region, USDA · Public domain · Wikimedia Commons",
+  "b": 570,
   "h": 420
  },
  "koehlbrand": {
@@ -664,6 +818,13 @@
   "b": 420,
   "h": 557
  },
+ "krakatau": {
+  "quelle": "Anak krakatau sebelum tsunami.jpg",
+  "datei": "Anak krakatau sebelum tsunami.jpg",
+  "urheber": "Adhari Arief · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 591,
+  "h": 420
+ },
  "kuehlschiff": {
   "quelle": "SS Dunedin loading 1882.JPG",
   "datei": "SS Dunedin loading 1882.JPG",
@@ -685,6 +846,13 @@
   "b": 420,
   "h": 421
  },
+ "lanseauxmeadows": {
+  "quelle": "2022-08-27 01 Silhouette sculpture of Norsemen above L'Anse aux Meadows, NFL CAN.jpg",
+  "datei": "2022-08-27 01 Silhouette sculpture of Norsemen above L'Anse aux Meadows, NFL CAN.jpg",
+  "urheber": "Gordon Leggett · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 544,
+  "h": 340
+ },
  "lascaux": {
   "quelle": "Lascaux2.jpg",
   "datei": "Lascaux2.jpg",
@@ -699,11 +867,32 @@
   "b": 632,
   "h": 420
  },
+ "lissabon": {
+  "quelle": "Earthquake at Lisbon.jpg",
+  "datei": "Earthquake at Lisbon.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 634,
+  "h": 420
+ },
  "liveaid": {
   "quelle": "wiki:Live Aid",
   "datei": "Live_Aid_at_JFK_Stadium,_Philadelphia,_PA.jpg",
   "urheber": "Squelle · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 523,
+  "h": 420
+ },
+ "lucy": {
+  "quelle": "Lucy Skeleton.jpg",
+  "datei": "Lucy Skeleton.jpg",
+  "urheber": "Andrew from Cleveland, Ohio, USA · CC BY-SA 2.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 632
+ },
+ "machupicchu": {
+  "quelle": "80 - Machu Picchu - Juin 2009 - edit.jpg",
+  "datei": "80 - Machu Picchu - Juin 2009 - edit.jpg",
+  "urheber": "Martin St-Amant ( S23678 ) · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 430,
   "h": 420
  },
  "macintosh": {
@@ -712,6 +901,13 @@
   "urheber": "w:User:Grm wnr · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 420,
   "h": 492
+ },
+ "magellanstrasse": {
+  "quelle": "Magellan Strait 01.jpg",
+  "datei": "Magellan Strait 01.jpg",
+  "urheber": "Valmin · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
  },
  "mandela": {
   "quelle": "wiki:Nelson Mandela",
@@ -732,6 +928,13 @@
   "datei": "Marco_Polo_traveling.JPG",
   "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
   "b": 670,
+  "h": 420
+ },
+ "mauerchina": {
+  "quelle": "Great Wall of China July 2006.JPG",
+  "datei": "Great Wall of China July 2006.JPG",
+  "urheber": "Velatrix · CC0 · Wikimedia Commons",
+  "b": 562,
   "h": 420
  },
  "mauerfall": {
@@ -783,6 +986,13 @@
   "b": 560,
   "h": 420
  },
+ "mountrushmore": {
+  "quelle": "Dean Franklin - 06.04.03 Mount Rushmore Monument (by-sa).jpg",
+  "datei": "Dean Franklin - 06.04.03 Mount Rushmore Monument (by-sa).jpg",
+  "urheber": "Dean Franklin · Public domain · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
  "mp3": {
   "quelle": "S1 mp3 player example.jpg",
   "datei": "S1 mp3 player example.jpg",
@@ -797,6 +1007,13 @@
   "b": 501,
   "h": 420
  },
+ "nansen": {
+  "quelle": "Naajaat panorama 2007-08-09 2 cropped USM downsampled edit.jpg",
+  "datei": "Naajaat panorama 2007-08-09 2 cropped USM downsampled edit.jpg",
+  "urheber": "Naajaat_panorama_2007-08-09_2_cropped_USM_downsampled.jpg… · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 331,
+  "h": 207
+ },
  "napier": {
   "quelle": "Napier, Part II- Art Deco - Napier9507.jpg",
   "datei": "Napier, Part II- Art Deco - Napier9507.jpg",
@@ -809,6 +1026,13 @@
   "datei": "Neandertal 1 Calvarium.jpg",
   "urheber": "Johann Carl Fuhlrott, Lithographie von Henry & Cohen, Bonn · Public domain · Wikimedia Commons",
   "b": 671,
+  "h": 420
+ },
+ "newgrange": {
+  "quelle": "Outer wall at Newgrange Passage Tomb - geograph.org.uk - 1932491.jpg",
+  "datei": "Outer wall at Newgrange Passage Tomb - geograph.org.uk - 1932491.jpg",
+  "urheber": "John M · CC BY-SA 2.0 · Wikimedia Commons",
+  "b": 560,
   "h": 420
  },
  "newton": {
@@ -853,6 +1077,13 @@
   "b": 560,
   "h": 420
  },
+ "okapi": {
+  "quelle": "Okapi (Okapia johnstoni) 2009-04-04 02.jpg",
+  "datei": "Okapi (Okapia johnstoni) 2009-04-04 02.jpg",
+  "urheber": "derekkeats · CC BY-SA 2.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
  "olympia": {
   "quelle": "Greek vase with runners at the panathenaic games 530 bC.jpg",
   "datei": "Greek vase with runners at the panathenaic games 530 bC.jpg",
@@ -867,12 +1098,33 @@
   "b": 672,
   "h": 420
  },
+ "operasydney": {
+  "quelle": "Sydney Opera House and Harbour Bridge Dusk (3) 2019-06-21.jpg",
+  "datei": "Sydney Opera House and Harbour Bridge Dusk (3) 2019-06-21.jpg",
+  "urheber": "Benh LIEU SONG ( Flickr ) · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 606,
+  "h": 379
+ },
  "orfeo": {
   "quelle": "wiki:L’Orfeo",
   "datei": "Frontispiece_of_L'Orfeo.jpg",
   "urheber": "Claudio Monteverdi (1567–1643) · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 554
+ },
+ "osterinsel": {
+  "quelle": "Ahu Tongariki cropped.jpg",
+  "datei": "Ahu Tongariki cropped.jpg",
+  "urheber": "Rivi · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 632,
+  "h": 420
+ },
+ "panamakanal": {
+  "quelle": "Panama Canal Miraflores Locks.jpg",
+  "datei": "Panama Canal Miraflores Locks.jpg",
+  "urheber": "User:Stan Shebs · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 624,
+  "h": 420
  },
  "pantheon": {
   "quelle": "wiki:Pantheon (Rom)",
@@ -902,12 +1154,26 @@
   "b": 420,
   "h": 497
  },
+ "persepolis": {
+  "quelle": "Persépolis, Irán, 2016-09-24, DD 56.jpg",
+  "datei": "Persépolis, Irán, 2016-09-24, DD 56.jpg",
+  "urheber": "Diego Delso · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 672,
+  "h": 420
+ },
  "pest": {
   "quelle": "wiki:Schwarzer Tod",
   "datei": "Pestilence_spreading_1347-1351_europe.png",
   "urheber": "Roger_Zenner · CC BY-SA 2.0 de · Wikimedia Commons",
   "b": 420,
   "h": 455
+ },
+ "petra": {
+  "quelle": "Al-Khazneh (The Treasury) 2, Petra, Jordan.jpg",
+  "datei": "Al-Khazneh (The Treasury) 2, Petra, Jordan.jpg",
+  "urheber": "Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
  },
  "phonograph": {
   "quelle": "Edison and phonograph edit2.jpg",
@@ -1119,6 +1385,20 @@
   "b": 587,
   "h": 420
  },
+ "suezkanal": {
+  "quelle": "Aerial view of city of Suez and Suez Canal.jpg",
+  "datei": "Aerial view of city of Suez and Suez Canal.jpg",
+  "urheber": "Baycrest · CC BY-SA 2.5 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
+ "surtsey": {
+  "quelle": "Surtsey eruption 1963.jpg",
+  "datei": "Surtsey eruption 1963.jpg",
+  "urheber": "Howell Williams, NOAA · Public domain · Wikimedia Commons",
+  "b": 633,
+  "h": 420
+ },
  "tajmahal": {
   "quelle": "Taj Mahal, Agra, India edit3.jpg",
   "datei": "Taj Mahal, Agra, India edit3.jpg",
@@ -1139,6 +1419,13 @@
   "urheber": "Jacob Gerritsz. Cuyp · Public domain · Wikimedia Commons",
   "b": 282,
   "h": 232
+ },
+ "tenochtitlan": {
+  "quelle": "Templo Mayor, Tenochtitlan - Tzompantli.jpg",
+  "datei": "Templo Mayor, Tenochtitlan - Tzompantli.jpg",
+  "urheber": "Juan Carlos Fonseca Mata · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
  },
  "tepapa": {
   "quelle": "Museum of New Zealand Te Papa Tongarewa.jpg",
@@ -1161,6 +1448,13 @@
   "b": 231,
   "h": 369
  },
+ "timbuktu": {
+  "quelle": "Djinguereber Mosque, Timbuktu.jpg",
+  "datei": "Djinguereber Mosque, Timbuktu.jpg",
+  "urheber": "upyernoz · CC BY 2.0 · Wikimedia Commons",
+  "b": 651,
+  "h": 420
+ },
  "titanic": {
   "quelle": "RMS Titanic 3.jpg",
   "datei": "RMS Titanic 3.jpg",
@@ -1175,11 +1469,32 @@
   "b": 630,
   "h": 420
  },
+ "transsib": {
+  "quelle": "The iron bridge on stone pillars. Ural. Trans-Siberian Railroad.jpg",
+  "datei": "The iron bridge on stone pillars. Ural. Trans-Siberian Railroad.jpg",
+  "urheber": "Sergei Michailowitsch Prokudin-Gorski · Public domain · Wikimedia Commons",
+  "b": 492,
+  "h": 420
+ },
  "troja": {
   "quelle": "Walls of Ancient Troy.jpg",
   "datei": "Walls of Ancient Troy.jpg",
   "urheber": "Ebru Sargın L. · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 630,
+  "h": 420
+ },
+ "tunguska": {
+  "quelle": "Тунгус метеорит Топи Тунгуски до14сент1930 ВС1931.JPG",
+  "datei": "Тунгус метеорит Топи Тунгуски до14сент1930 ВС1931.JPG",
+  "urheber": "Не указан в перво источнике, неизвестен. · Public domain · Wikimedia Commons",
+  "b": 664,
+  "h": 420
+ },
+ "turkana": {
+  "quelle": "LakeTurkanaSouthIsland.jpg",
+  "datei": "LakeTurkanaSouthIsland.jpg",
+  "urheber": "User:Doron · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 672,
   "h": 420
  },
  "tutanchamun": {
@@ -1194,6 +1509,20 @@
   "datei": "Harry Beck's tube map at Finchley central tube station - geograph.org.uk - 6206154.jpg",
   "urheber": "Mike Quinn · CC BY-SA 2.0 · Wikimedia Commons",
   "b": 560,
+  "h": 420
+ },
+ "ulughbeg": {
+  "quelle": "Registan Samarkand Uzbekistan.JPG",
+  "datei": "Registan Samarkand Uzbekistan.JPG",
+  "urheber": "Stomac · CC BY-SA 2.0 fr · Wikimedia Commons",
+  "b": 672,
+  "h": 420
+ },
+ "uluru": {
+  "quelle": "Petermann Ranges (AU), Uluru-Kata Tjuta National Park, Uluru, Kuniya Walk -- 2019 -- 3674.jpg",
+  "datei": "Petermann Ranges (AU), Uluru-Kata Tjuta National Park, Uluru, Kuniya Walk -- 2019 -- 3674.jpg",
+  "urheber": "Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 630,
   "h": 420
  },
  "unibremen": {
@@ -1231,6 +1560,13 @@
   "b": 420,
   "h": 514
  },
+ "vascodagama": {
+  "quelle": "Vasco da Gama, circa 1460-1524 RMG BHC2702.tiff",
+  "datei": "Vasco da Gama, circa 1460-1524 RMG BHC2702.tiff",
+  "urheber": "António Manuel da Fonseca · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 519
+ },
  "venusmilo": {
   "quelle": "Vénus de Milo - Musée du Louvre AGER LL 299 ; N 527 ; Ma 399.jpg",
   "datei": "Vénus de Milo - Musée du Louvre AGER LL 299 ; N 527 ; Ma 399.jpg",
@@ -1243,6 +1579,13 @@
   "datei": "Vespa LXV 125ie.jpg",
   "urheber": "Fred PO · CC BY-SA 2.0 · Wikimedia Commons",
   "b": 632,
+  "h": 420
+ },
+ "victoriafaelle": {
+  "quelle": "Cataratas Victoria, Zambia-Zimbabue, 2018-07-27, DD 05.jpg",
+  "datei": "Cataratas Victoria, Zambia-Zimbabue, 2018-07-27, DD 05.jpg",
+  "urheber": "Diego Delso · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 671,
   "h": 420
  },
  "vivaldi": {
@@ -1382,6 +1725,13 @@
   "quelle": "2025-Miniatur-Wunderland Hamburg-8 Knuffingen Airport.jpg",
   "datei": "2025-Miniatur-Wunderland Hamburg-8 Knuffingen Airport.jpg",
   "urheber": "Miniatur Wunderland Hamburg GmbH, Kehrwieder 2, Block D, … · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
+ "yellowstone": {
+  "quelle": "Yellowstone National Park (WY, USA), Old Faithful Geyser -- 2022 -- 2595.jpg",
+  "datei": "Yellowstone National Park (WY, USA), Old Faithful Geyser -- 2022 -- 2595.jpg",
+  "urheber": "Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 630,
   "h": 420
  },
