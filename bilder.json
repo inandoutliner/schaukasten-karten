@@ -48,6 +48,20 @@
   "b": 420,
   "h": 545
  },
+ "ballon": {
+  "quelle": "wiki:Montgolfière",
+  "datei": "1783_balloonj.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 572
+ },
+ "bastille": {
+  "quelle": "wiki:Sturm auf die Bastille",
+  "datei": "Prise_de_la_Bastille.jpg",
+  "urheber": "Jean-Pierre Houël · Public domain · Wikimedia Commons",
+  "b": 552,
+  "h": 420
+ },
  "bauhaus": {
   "quelle": "Dessau Bauhaus-Gebäude asv2024-06 img1.jpg",
   "datei": "Dessau Bauhaus-Gebäude asv2024-06 img1.jpg",
@@ -76,6 +90,13 @@
   "b": 623,
   "h": 420
  },
+ "bilbao": {
+  "quelle": "wiki:Guggenheim-Museum Bilbao",
+  "datei": "Guggenheim-bilbao-jan05.jpg",
+  "urheber": "Photograph taken by User:MykReeve . · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 671,
+  "h": 420
+ },
  "blauerreiter": {
   "quelle": "Franz Marc Blaues Pferd 1911.jpg",
   "datei": "Franz Marc Blaues Pferd 1911.jpg",
@@ -97,6 +118,13 @@
   "b": 420,
   "h": 420
  },
+ "botticelli": {
+  "quelle": "wiki:Die Geburt der Venus (Botticelli)",
+  "datei": "Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+  "urheber": "Sandro Botticelli · Public domain · Wikimedia Commons",
+  "b": 669,
+  "h": 420
+ },
  "brand": {
   "quelle": "Pincerno - Der Brand 1842 - Börse und Rathaus.jpg",
   "datei": "Pincerno - Der Brand 1842 - Börse und Rathaus.jpg",
@@ -116,6 +144,13 @@
   "datei": "Grosses Panorma von Bremen - 1729 - Kupferstich von Friedrich Bernhard Werner.jpg",
   "urheber": "Friedrich Bernhard Werner · Public domain · Wikimedia Commons",
   "b": 672,
+  "h": 420
+ },
+ "bremenhanse": {
+  "quelle": "Hansekogge Bremerhaven uf.jpg",
+  "datei": "Hansekogge Bremerhaven uf.jpg",
+  "urheber": "Uwe H. Friese · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 627,
   "h": 420
  },
  "bremerdom": {
@@ -146,6 +181,13 @@
   "b": 422,
   "h": 420
  },
+ "bruegel": {
+  "quelle": "Pieter Bruegel the Elder - The Tower of Babel (Vienna) - Google Art Project - edited.jpg",
+  "datei": "Pieter Bruegel the Elder - The Tower of Babel (Vienna) - Google Art Project - edited.jpg",
+  "urheber": "Pieter Bruegel der Ältere · Public domain · Wikimedia Commons",
+  "b": 574,
+  "h": 420
+ },
  "buergerpark": {
   "quelle": "Miet-Ruderboote im Bürgerpark Bremen (2014).jpg",
   "datei": "Miet-Ruderboote im Bürgerpark Bremen (2014).jpg",
@@ -159,6 +201,27 @@
   "urheber": "Wineglass2000 · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 420,
   "h": 560
+ },
+ "burjkhalifa": {
+  "quelle": "wiki:Burj Khalifa",
+  "datei": "Burj_Khalifa.jpg",
+  "urheber": "Joi · CC-by 2.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 632
+ },
+ "caesar": {
+  "quelle": "wiki:Gaius Iulius Caesar",
+  "datei": "Retrato_de_Julio_César_(26724093101)_(cropped).jpg",
+  "urheber": "Ángel M. Felicísimo from Mérida, España · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 570
+ },
+ "cailun": {
+  "quelle": "wiki:Cai Lun",
+  "datei": "Cai-lun.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 375,
+  "h": 469
  },
  "cd": {
   "quelle": "CD autolev crop new.jpg",
@@ -216,6 +279,13 @@
   "b": 420,
   "h": 571
  },
+ "curiosity": {
+  "quelle": "PIA16239 High-Resolution Self-Portrait by Curiosity Rover Arm Camera.jpg",
+  "datei": "PIA16239 High-Resolution Self-Portrait by Curiosity Rover Arm Camera.jpg",
+  "urheber": "NASA/JPL-Caltech/Malin Space Science Systems Derivative w… · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 584
+ },
  "darwin": {
   "quelle": "Charles Robert Darwin by John Collier banner.jpg",
   "datei": "Charles Robert Darwin by John Collier banner.jpg",
@@ -265,12 +335,47 @@
   "b": 420,
   "h": 528
  },
+ "email": {
+  "quelle": "wiki:Ray Tomlinson",
+  "datei": "Ray_Tomlinson.jpg",
+  "urheber": "Andreu Veà, WiWiW.org · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 559
+ },
+ "emoji": {
+  "quelle": "Noto Color 1f605.png",
+  "datei": "Noto Color 1f605.png",
+  "urheber": "Google · Apache License 2.0 · Wikimedia Commons",
+  "b": 240,
+  "h": 240
+ },
+ "eratosthenes": {
+  "quelle": "Mappa di Eratostene.png",
+  "datei": "Mappa di Eratostene.png",
+  "urheber": "Autor/-in unbekannt Unknown author (Eratosthenes?) · Public domain · Wikimedia Commons",
+  "b": 672,
+  "h": 420
+ },
+ "euro": {
+  "quelle": "Euro coins and banknotes.jpg",
+  "datei": "Euro coins and banknotes.jpg",
+  "urheber": "Avij ( Diskussion · Beiträge ) · Public domain · Wikimedia Commons",
+  "b": 560,
+  "h": 420
+ },
  "feldhase": {
   "quelle": "Albrecht Dürer - Hare, 1502 - Google Art Project.jpg",
   "datei": "Albrecht Dürer - Hare, 1502 - Google Art Project.jpg",
   "urheber": "Albrecht Dürer · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 464
+ },
+ "fernrohr": {
+  "quelle": "wiki:Hans Lipperhey",
+  "datei": "Hans_Lipperhey.jpg",
+  "urheber": "Jacob van Meurs · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 507
  },
  "fernsehturm": {
   "quelle": "Fernsehturm Hamburg.jpg",
@@ -335,11 +440,32 @@
   "b": 420,
   "h": 672
  },
+ "giotto": {
+  "quelle": "wiki:Cappella degli Scrovegni",
+  "datei": "La_Cappella_degli_Scrovegni.JPG",
+  "urheber": "Andrea Piroddi · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 566,
+  "h": 420
+ },
+ "goldengate": {
+  "quelle": "wiki:Golden Gate Bridge",
+  "datei": "Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+  "urheber": "Frank Schulenburg · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 672,
+  "h": 420
+ },
  "goldrausch": {
   "quelle": "Old Arrowtown Otago NZ FZ200 (14123916507).jpg",
   "datei": "Old Arrowtown Otago NZ FZ200 (14123916507).jpg",
   "urheber": "Bernard Spragg. NZ from Christchurch, New Zealand · CC0 · Wikimedia Commons",
   "b": 672,
+  "h": 420
+ },
+ "google": {
+  "quelle": "wiki:Google LLC",
+  "datei": "Schmidt-Brin-Page-20080520.jpg",
+  "urheber": "Joi Ito from Inbamura, Japan · CC BY 2.0 · Wikimedia Commons",
+  "b": 552,
   "h": 420
  },
  "grammophon": {
@@ -375,6 +501,13 @@
   "datei": "C. 1400 Northern Europe Hanseatic League.jpg",
   "urheber": "Gustav Droysen · Public domain · Wikimedia Commons",
   "b": 632,
+  "h": 420
+ },
+ "hastings": {
+  "quelle": "wiki:Schlacht bei Hastings",
+  "datei": "Bayeux_Tapestry_scene55_William_Hastings_battlefield.jpg",
+  "urheber": "Myrabella · Public domain · Wikimedia Commons",
+  "b": 672,
   "h": 420
  },
  "helvetica": {
@@ -419,6 +552,13 @@
   "b": 630,
   "h": 420
  },
+ "hubble": {
+  "quelle": "wiki:Hubble-Weltraumteleskop",
+  "datei": "Hubble_01_Cropped.jpg",
+  "urheber": "NASA/JSC · Public domain · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
  "iloveny": {
   "quelle": "I Love New York.svg",
   "datei": "I Love New York.svg",
@@ -440,6 +580,13 @@
   "b": 559,
   "h": 420
  },
+ "ipod": {
+  "quelle": "wiki:iPod",
+  "datei": "IPod_family.png",
+  "urheber": "Kyro · CC BY 3.0 · Wikimedia Commons",
+  "b": 672,
+  "h": 420
+ },
  "jazz": {
   "quelle": "ODJBcard.JPG",
   "datei": "ODJBcard.JPG",
@@ -453,6 +600,34 @@
   "urheber": "JoachimKohler-HB · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 420,
   "h": 420
+ },
+ "kanaltunnel": {
+  "quelle": "wiki:Eurotunnel",
+  "datei": "TGV_TMST_3011-2_-_Sortie_Tunnel_sous_la_Manche_à_Coquelles.jpg",
+  "urheber": "Billy69150 (voir les conditions d'utilisation / see licen… · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 656,
+  "h": 420
+ },
+ "karlkaiser": {
+  "quelle": "Dürer karl der grosse.jpg",
+  "datei": "Dürer karl der grosse.jpg",
+  "urheber": "Albrecht Dürer · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 672
+ },
+ "kiwifrucht": {
+  "quelle": "wiki:Kiwifrucht",
+  "datei": "Kiwi_aka.jpg",
+  "urheber": "André Karwath aka Aka · CC BY-SA 2.5 · Wikimedia Commons",
+  "b": 563,
+  "h": 420
+ },
+ "klavier": {
+  "quelle": "wiki:Bartolomeo Cristofori",
+  "datei": "Bartolomeo_Cristofori.jpg",
+  "urheber": "Unbekannter Maler · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 581
  },
  "klimahaus": {
   "quelle": "Klimahaus Bremerhaven 01.jpg",
@@ -481,6 +656,13 @@
   "urheber": "John Vanderlyn · Public domain · Wikimedia Commons",
   "b": 639,
   "h": 420
+ },
+ "kopernikus": {
+  "quelle": "wiki:Nikolaus Kopernikus",
+  "datei": "Kopernikus,_Nikolaus_-_Reußner_1578_Portrait1.jpg",
+  "urheber": "Christoph Murer, Tobias Stimmer · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 557
  },
  "kuehlschiff": {
   "quelle": "SS Dunedin loading 1882.JPG",
@@ -517,11 +699,39 @@
   "b": 632,
   "h": 420
  },
+ "liveaid": {
+  "quelle": "wiki:Live Aid",
+  "datei": "Live_Aid_at_JFK_Stadium,_Philadelphia,_PA.jpg",
+  "urheber": "Squelle · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 523,
+  "h": 420
+ },
+ "macintosh": {
+  "quelle": "wiki:Macintosh 128K",
+  "datei": "Macintosh_128k_transparency.png",
+  "urheber": "w:User:Grm wnr · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 492
+ },
+ "mandela": {
+  "quelle": "wiki:Nelson Mandela",
+  "datei": "Nelson_Mandela_1994_(2).jpg",
+  "urheber": "Kingkongphoto & www.celebrity-photos.com from Laurel · CC BY-SA 2.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 543
+ },
  "maori": {
   "quelle": "Te Paranihi - Māori waka taua (war canoe) from the Otago Museum 01.jpg",
   "datei": "Te Paranihi - Māori waka taua (war canoe) from the Otago Museum 01.jpg",
   "urheber": "Obsidian Soul · CC0 · Wikimedia Commons",
   "b": 672,
+  "h": 420
+ },
+ "marcopolo": {
+  "quelle": "wiki:Marco Polo",
+  "datei": "Marco_Polo_traveling.JPG",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 670,
   "h": 420
  },
  "mauerfall": {
@@ -537,6 +747,13 @@
   "urheber": "Thomas Wolf , www.foto-tw.de · CC BY-SA 3.0 de · Wikimedia Commons",
   "b": 420,
   "h": 672
+ },
+ "moa": {
+  "quelle": "Moa Heinrich Harder.jpg",
+  "datei": "Moa Heinrich Harder.jpg",
+  "urheber": "Heinrich Harder (1858-1935) · Public domain · Wikimedia Commons",
+  "b": 654,
+  "h": 412
  },
  "monalisa": {
   "quelle": "Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg",
@@ -587,6 +804,13 @@
   "b": 630,
   "h": 420
  },
+ "neandertaler": {
+  "quelle": "Neandertal 1 Calvarium.jpg",
+  "datei": "Neandertal 1 Calvarium.jpg",
+  "urheber": "Johann Carl Fuhlrott, Lithographie von Henry & Cohen, Bonn · Public domain · Wikimedia Commons",
+  "b": 671,
+  "h": 420
+ },
  "newton": {
   "quelle": "Portrait of Sir Isaac Newton, 1689 (brightened) (cropped).jpg",
   "datei": "Portrait of Sir Isaac Newton, 1689 (brightened) (cropped).jpg",
@@ -600,6 +824,20 @@
   "urheber": "Philip Pikart · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 420,
   "h": 615
+ },
+ "notenlinien": {
+  "quelle": "wiki:Guido von Arezzo",
+  "datei": "Statue_of_Guido_of_Arezzo.jpg",
+  "urheber": "Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 672
+ },
+ "notredame": {
+  "quelle": "wiki:Notre-Dame de Paris",
+  "datei": "Cathédrale_Notre-Dame_de_Paris,_20_March_2014.jpg",
+  "urheber": "DXR · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 531
  },
  "nussknacker": {
   "quelle": "Nutcracker statue.jpg",
@@ -615,11 +853,32 @@
   "b": 560,
   "h": 420
  },
+ "olympia": {
+  "quelle": "Greek vase with runners at the panathenaic games 530 bC.jpg",
+  "datei": "Greek vase with runners at the panathenaic games 530 bC.jpg",
+  "urheber": "Die Autorenschaft wurde nicht in einer maschinell lesbare… · CC BY 2.5 · Wikimedia Commons",
+  "b": 574,
+  "h": 420
+ },
  "olympia72": {
   "quelle": "Blick vom Olympiaberg auf das Olympiastadion.jpg",
   "datei": "Blick vom Olympiaberg auf das Olympiastadion.jpg",
   "urheber": "Amrei-Marie · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 672,
+  "h": 420
+ },
+ "orfeo": {
+  "quelle": "wiki:L’Orfeo",
+  "datei": "Frontispiece_of_L'Orfeo.jpg",
+  "urheber": "Claudio Monteverdi (1567–1643) · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 554
+ },
+ "pantheon": {
+  "quelle": "wiki:Pantheon (Rom)",
+  "datei": "Pantheon_Rom_1_cropped.jpg",
+  "urheber": "Rabax63 · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 569,
   "h": 420
  },
  "panton": {
@@ -643,6 +902,13 @@
   "b": 420,
   "h": 497
  },
+ "pest": {
+  "quelle": "wiki:Schwarzer Tod",
+  "datei": "Pestilence_spreading_1347-1351_europe.png",
+  "urheber": "Roger_Zenner · CC BY-SA 2.0 de · Wikimedia Commons",
+  "b": 420,
+  "h": 455
+ },
  "phonograph": {
   "quelle": "Edison and phonograph edit2.jpg",
   "datei": "Edison and phonograph edit2.jpg",
@@ -664,6 +930,13 @@
   "b": 622,
   "h": 420
  },
+ "postit": {
+  "quelle": "wiki:Post-it",
+  "datei": "Post-It.jpg",
+  "urheber": "Pavel Krok · CC BY-SA 2.5 · Wikimedia Commons",
+  "b": 500,
+  "h": 387
+ },
  "prohibition": {
   "quelle": "5 Prohibition Disposal(9) (cropped).jpg",
   "datei": "5 Prohibition Disposal(9) (cropped).jpg",
@@ -671,12 +944,26 @@
   "b": 542,
   "h": 420
  },
+ "qin": {
+  "quelle": "wiki:Qin Shihuangdi",
+  "datei": "Jingkeciqinwang.png",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 508,
+  "h": 318
+ },
  "radio": {
   "quelle": "Westend Haus des Rundfunks Mikrofon.jpg",
   "datei": "Westend Haus des Rundfunks Mikrofon.jpg",
   "urheber": "Fridolin freudenfett · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 420,
   "h": 548
+ },
+ "rainbowwarrior": {
+  "quelle": "Rainbow Warrior1985a II.jpg",
+  "datei": "Rainbow Warrior1985a II.jpg",
+  "urheber": "Fotografie: Ot / Bearbeitung (beschnitten, Farbe und Hell… · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 634
  },
  "rickmer": {
   "quelle": "Neustadt, Rickmer Rickmers, WPAhoi, Hamburg (P1080253-Pano).jpg",
@@ -726,6 +1013,13 @@
   "urheber": "Edvard Munch · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 521
+ },
+ "schwarzesloch": {
+  "quelle": "Black hole - Messier 87 crop max res.jpg",
+  "datei": "Black hole - Messier 87 crop max res.jpg",
+  "urheber": "Event Horizon Telescope , uploader cropped and converted … · CC BY 4.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 420
  },
  "sixtina": {
   "quelle": "The Creation of Adam perspective fix.jpg",
@@ -796,6 +1090,13 @@
   "urheber": "Soenke Rahn · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 420,
   "h": 560
+ },
+ "stonehenge": {
+  "quelle": "wiki:Stonehenge",
+  "datei": "Stonehenge,_Salisbury_retouched.jpg",
+  "urheber": "Operarius · CC BY 3.0 · Wikimedia Commons",
+  "b": 616,
+  "h": 420
  },
  "stratocaster": {
   "quelle": "Fender Highway 1 Stratocaster.jpg",
@@ -895,6 +1196,13 @@
   "b": 560,
   "h": 420
  },
+ "unibremen": {
+  "quelle": "Bremen Fallturm 2006 by-RaBoe.jpg",
+  "datei": "Bremen Fallturm 2006 by-RaBoe.jpg",
+  "urheber": "Ra Boe · CC BY-SA 2.5 · Wikimedia Commons",
+  "b": 420,
+  "h": 654
+ },
  "unihh": {
   "quelle": "2013-06-08 Projekt Heißluftballon DSCF0778.jpg",
   "datei": "2013-06-08 Projekt Heißluftballon DSCF0778.jpg",
@@ -908,6 +1216,13 @@
   "urheber": "CuttyP in der Wikipedia auf Deutsch · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 576,
   "h": 360
+ },
+ "usa1776": {
+  "quelle": "wiki:Unabhängigkeitserklärung der Vereinigten Staaten",
+  "datei": "National_Archives_Declaration.jpg",
+  "urheber": "Thomas Jefferson · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 515
  },
  "usmhaller": {
   "quelle": "USM Haller.jpg",
@@ -937,6 +1252,13 @@
   "b": 420,
   "h": 523
  },
+ "voyager": {
+  "quelle": "Voyager.jpg",
+  "datei": "Voyager.jpg",
+  "urheber": "NASA/JPL-Caltech · Public domain · Wikimedia Commons",
+  "b": 537,
+  "h": 420
+ },
  "waitangi": {
   "quelle": "Reconstruction of the Signing of the Treaty of Waitangi, Marcus King (16044258961).jpg",
   "datei": "Reconstruction of the Signing of the Treaty of Waitangi, Marcus King (16044258961).jpg",
@@ -963,6 +1285,20 @@
   "datei": "Bauhaus Chair Breuer.png",
   "urheber": "Die Autorenschaft wurde nicht in einer maschinell lesbare… · Public domain · Wikimedia Commons",
   "b": 448,
+  "h": 420
+ },
+ "watt": {
+  "quelle": "wiki:James Watt",
+  "datei": "James_Watt_by_Henry_Howard.jpg",
+  "urheber": "Henry Howard · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 535
+ },
+ "website": {
+  "quelle": "The world’s first web server, exhibited at CERN in Geneva. DSC03299.jpg",
+  "datei": "The world’s first web server, exhibited at CERN in Geneva. DSC03299.jpg",
+  "urheber": "Peter Arnold · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 672,
   "h": 420
  },
  "welle": {
@@ -1013,6 +1349,20 @@
   "urheber": "JoachimKohler-HB · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 672,
   "h": 420
+ },
+ "werder92": {
+  "quelle": "2012-08-08-fotoflug-bremen zweiter flug 0398.JPG",
+  "datei": "2012-08-08-fotoflug-bremen zweiter flug 0398.JPG",
+  "urheber": "Bin im Garten · CC BY 4.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
+ "willendorf": {
+  "quelle": "wiki:Venus von Willendorf",
+  "datei": "Willendorf-Venus-1468.jpg",
+  "urheber": "Don Hitchcock · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 667
  },
  "woodstock": {
   "quelle": "Woodstock redmond stage.JPG",
