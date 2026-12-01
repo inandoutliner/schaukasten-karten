@@ -104,6 +104,13 @@
   "b": 618,
   "h": 420
  },
+ "ayutthaya": {
+  "quelle": "Templo Mahathat, Ayutthaya, Tailandia, 2013-08-23, DD 06.jpg",
+  "datei": "Templo Mahathat, Ayutthaya, Tailandia, 2013-08-23, DD 06.jpg",
+  "urheber": "Diego Delso · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
  "bach": {
   "quelle": "Johann Sebastian Bach.jpg",
   "datei": "Johann Sebastian Bach.jpg",
@@ -447,6 +454,13 @@
   "b": 268,
   "h": 168
  },
+ "dmanissi": {
+  "quelle": "Dmanisi skull 1.8 MYA front.jpg",
+  "datei": "Dmanisi skull 1.8 MYA front.jpg",
+  "urheber": "Jonathan Cardy · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 525
+ },
  "dna": {
   "quelle": "DNA double helix 45.PNG",
   "datei": "DNA double helix 45.PNG",
@@ -494,6 +508,13 @@
   "datei": "Alter Elbtunnel (St. Pauli).jpg",
   "urheber": "JoachimKohler-HB · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 560,
+  "h": 420
+ },
+ "eldorado": {
+  "quelle": "Muisca Raft Gold Museum BOG 03 2018 8514.jpg",
+  "datei": "Muisca Raft Gold Museum BOG 03 2018 8514.jpg",
+  "urheber": "Mariordo (Mario Roberto Durán Ortiz) · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 630,
   "h": 420
  },
  "elvis": {
@@ -1020,6 +1041,13 @@
   "urheber": "Gordon Leggett · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 544,
   "h": 340
+ },
+ "lapulapu": {
+  "quelle": "Mactan Shrine in Lapu-Lapu City.JPG",
+  "datei": "Mactan Shrine in Lapu-Lapu City.JPG",
+  "urheber": "Badz Patanag · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
  },
  "lascaux": {
   "quelle": "Lascaux2.jpg",
@@ -1677,6 +1705,13 @@
   "datei": "Taj Mahal, Agra, India edit3.jpg",
   "urheber": "Taj_Mahal,_Agra,_India_edit2.jpg : Yann ; edited by King … · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 607,
+  "h": 420
+ },
+ "tango": {
+  "quelle": "Tango Porteño.jpg",
+  "datei": "Tango Porteño.jpg",
+  "urheber": "Manticora87 · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 633,
   "h": 420
  },
  "tarawera": {
