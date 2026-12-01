@@ -54,7 +54,7 @@ Wertung: richtiges Land ★★★, sonst Abstand vom echten Ort zur Grenze des g
 
 - Länder: `globus.json` (178 Länder, vereinfacht aus [johan/world.geo.json](https://github.com/johan/world.geo.json), Unlicense, nach Natural Earth; deutsche Namen). Sehr kleine Inseln fehlen dort – solche Karten zählen fürs Land, zu dem sie gehören (Hawaii → USA, Osterinsel → Chile).
 - `welt.json` ist die ältere Plattkarte (Version 11) und wird nicht mehr gebraucht.
-- 102 Karten haben einen Ort, 50 davon eigens für den Globus über alle Erdteile verteilt.
+- 152 Karten haben einen Ort, 100 davon eigens für den Globus über alle Erdteile verteilt.
 
 ## Vorgemerkt
 
