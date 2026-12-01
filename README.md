@@ -40,6 +40,7 @@ Die Bilder liegen fertig vorbereitet im Repo: `bilder/<id>.webp` (kürzere Seite
 
 - Öffentliches Repo: keine Namen, Geburtsjahre oder Fotos aus der Familie. Persönliche Ankerkarten werden nur lokal in der App eingetragen.
 - Nur belegte Jahre; Quelle ist der Wikipedia-Artikel in `wiki`.
+- **Titel = was in genau diesem Jahr passiert ist**, als kurzer Satz mit Verb: wer tut was? („Der Bremer Bürgerpark wird angelegt“, nicht „Der Bremer Bürgerpark“; „Das Hubble-Teleskop fliegt ins All“, nicht „Das Hubble-Teleskop“). Probe: Passt die Frage „Was ist 1866 passiert?“ – und beantwortet der Titel sie? Höchstens 46 Zeichen, sonst passt er nicht auf die kleine Karte.
 - Bilder nur von Wikimedia Commons. Urheber und Lizenz stehen gesammelt unter „Bildnachweise“ auf der Startseite der Web-App, nicht im Spiel.
 
 ## Vorgemerkt

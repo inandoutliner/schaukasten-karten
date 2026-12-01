@@ -17,6 +17,7 @@ REPO = Path(__file__).resolve().parent.parent
 FAECHER = {"Weltgeschichte", "Bauen & Erfinden", "Hamburg", "Neuseeland", "Kunst", "Design",
            "Musik", "Entdeckungen", "Bremen"}
 TEXT_MAX = 230
+TITEL_MAX = 46   # mehr passt nicht auf die kleine Karte im Zeitstrahl
 
 
 def main():
@@ -42,6 +43,8 @@ def main():
             hinweise.append(f"{kid}: neues Fach „{k['fach']}“ (bei Absicht oben in FAECHER ergänzen)")
         if len(k.get("text", "")) > TEXT_MAX:
             hinweise.append(f"{kid}: Text hat {len(k['text'])} Zeichen (passt am Fernseher knapp)")
+        if len(k.get("titel", "")) > TITEL_MAX:
+            hinweise.append(f"{kid}: Titel hat {len(k['titel'])} Zeichen (höchstens {TITEL_MAX})")
         if re.search(r"\b1[0-9]{3}\b|\b20[0-9]{2}\b", k.get("titel", "")):
             hinweise.append(f"{kid}: Titel verrät das Jahr")
         if kid not in liste or not (REPO / "bilder" / f"{kid}.webp").exists():
