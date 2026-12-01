@@ -213,18 +213,35 @@ const SPEICHER = "schaukasten.v1";
 const BILDER_CACHE = "schaukasten-bilder";
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const summ = ms => { try { navigator.vibrate && navigator.vibrate(ms); } catch (e) {} };
+// Fühlen: in der RC App über die App (iPhone kennt kein vibrate), sonst übers Handy
+const summ = ms => {
+  try {
+    const app = window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.summ;
+    if (app) app.postMessage(Array.isArray(ms) ? (ms.length > 1 ? "richtig" : "falsch") : "tick");
+    else if (navigator.vibrate) navigator.vibrate(ms);
+  } catch (e) {}
+};
 
 let KARTEN = new Map();   // id → Karte
 let FAECHER = [];
 let S = lade("spiel", null);          // laufendes Spiel
 let E = Object.assign({ modus: "gemeinsam", ziel: 10, faecher: [], namen: ["", ""], anker: [] }, lade("einstellungen", {}));
 let geloescht = lade("geloescht", []);
+let verlauf = lade("verlauf", {});     // id → [Minuten seit 1970, wie oft falsch gelegt (netto)]
 let ansicht = S ? "spiel" : "start";
+
+// Fernseh-Betriebsart: Läuft die Seite in der RC App, führt die Box das Spiel (Fernseher zeigt an),
+// das Handy legt nur die Karten. Die App reicht Anfragen an die Box weiter (http im WLAN).
+const BRUECKE = window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.box;
+const TV = !!BRUECKE;
+let B = null;                 // letzter Spielstand der Box
+let zumEnde = false;          // nach dem letzten Aufdecken „Zum Ergebnis“ getippt
+let ziehtGerade = false;
+if (TV) { S = null; ansicht = "start"; }
 
 function lade(k, std) { try { const v = JSON.parse(localStorage.getItem(SPEICHER + "." + k)); return v ?? std; } catch (e) { return std; } }
 function merke(k, v) { try { localStorage.setItem(SPEICHER + "." + k, JSON.stringify(v)); } catch (e) {} }
-function sichern() { merke("spiel", S); merke("einstellungen", E); merke("geloescht", geloescht); }
+function sichern() { if (!TV) merke("spiel", S); merke("einstellungen", E); merke("geloescht", geloescht); merke("verlauf", verlauf); }
 
 function jahrText(k) {
   const j = k.jahr < 0 ? `${-k.jahr} v. Chr.` : String(k.jahr);
@@ -288,12 +305,28 @@ function mische(a) {
   for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
   return a;
 }
+/** Etwa 4 von 5 Karten noch nie gespielt, dazwischen Wiederholungen:
+ *  zuerst die falsch gelegten, dann die, die am längsten her sind. (Gleich wie auf der Box.) */
+function mischeNachVerlauf(ids) {
+  const frisch = [], falsch = [], alt = [];
+  for (const id of ids) { const v = verlauf[id]; (!v ? frisch : v[1] > 0 ? falsch : alt).push(id); }
+  mische(frisch); mische(falsch); mische(alt);
+  alt.sort((a, b) => verlauf[a][0] - verlauf[b][0]);
+  const wieder = [...falsch, ...alt], l = [];
+  while (frisch.length || wieder.length) l.push((!frisch.length || (wieder.length && Math.random() < .2) ? wieder : frisch).shift());
+  return l;
+}
+function merkeGespielt(id, ok) {
+  const v = verlauf[id] || [0, 0];
+  verlauf[id] = [Math.floor(Date.now() / 60000), ok ? Math.max(0, v[1] - 1) : v[1] + 1];
+}
 function sortiere(r) { r.sort((a, b) => karte(a).jahr - karte(b).jahr); }
 function punkte(p) { return p.reihe.filter(x => !x.anker).length; }
 
 function neuesSpiel() {
   const faecher = E.faecher.length ? E.faecher : FAECHER;
-  const stapel = mische([...KARTEN.values()].filter(k => faecher.includes(k.fach) && !geloescht.includes(k.id)).map(k => k.id));
+  if (TV) return neuesSpielTV(faecher);
+  const stapel = mischeNachVerlauf([...KARTEN.values()].filter(k => faecher.includes(k.fach) && !geloescht.includes(k.id)).map(k => k.id));
   const anker = E.anker.filter(a => a.titel.trim() && Number.isInteger(a.jahr))
     .map((a, i) => ({ anker: true, id: "anker" + i, titel: a.titel.trim(), jahr: a.jahr }));
   const namen = E.modus === "gegeneinander" ? E.namen.map(n => n.trim()).filter(Boolean) : ["Wir"];
@@ -302,7 +335,9 @@ function neuesSpiel() {
   S = {
     modus: E.modus, ziel: E.ziel, stapel, amZug: 0, phase: "einordnen", luecke: -1, ergebnis: null, sieger: "", versuche: 0,
     spieler: namen.map(name => {
-      const r = [...anker.map(a => Object.assign({}, a)), { id: stapel.shift() }];
+      const start = stapel.shift();
+      if (!verlauf[start]) merkeGespielt(start, true);
+      const r = [...anker.map(a => Object.assign({}, a)), { id: start }];
       sortiere(r);
       return { name, reihe: r, fehler: 0 };
     })
@@ -315,6 +350,7 @@ function neuesSpiel() {
 
 function lege(i) {
   if (!S || S.phase !== "einordnen") return;
+  if (TV) return legeTV(i);
   const p = S.spieler[S.amZug], k = karte(S.neu), r = p.reihe;
   const links = r[i - 1] && karte(r[i - 1]), rechts = r[i] && karte(r[i]);
   const richtig = (!links || links.jahr <= k.jahr) && (!rechts || k.jahr <= rechts.jahr);
@@ -322,6 +358,7 @@ function lege(i) {
   if (richtigAn < 0) richtigAn = r.length;
   S.versuche++;
   if (richtig) r.splice(i, 0, { id: k.id }); else p.fehler++;
+  merkeGespielt(k.id, richtig);
   S.ergebnis = { richtig, an: i, richtigAn };
   S.phase = "aufgedeckt";
   S.luecke = -1;
@@ -333,6 +370,10 @@ function lege(i) {
 
 function weiter() {
   if (!S) return;
+  if (TV) {
+    if (B && B.phase === "ende") { zumEnde = true; return uebernimm(B, false); }
+    return frageBox("/schaukasten/weiter");
+  }
   if (S.sieger) { S.phase = "ende"; sichern(); return zeige(); }
   if (S.modus === "gegeneinander") S.amZug = (S.amZug + 1) % S.spieler.length;
   S.neu = S.stapel.shift() || null;
@@ -344,6 +385,11 @@ function weiter() {
 
 function aussortieren() {
   if (!S || S.phase !== "einordnen") return;
+  if (TV) {
+    const k = KARTEN.get(S.neu);
+    frageBox("/schaukasten/loesche");
+    return toast(`„${k ? k.titel : "Karte"}“ aussortiert`, "Rückgängig", () => frageBox("/schaukasten/zurueck"));
+  }
   const id = S.neu;
   geloescht.push(id);
   S.neu = S.stapel.shift() || null;
@@ -471,6 +517,7 @@ function waehle(i) {
   if (S.phase !== "einordnen") return;
   if (S.luecke === i) return lege(i);   // zweites Antippen legt
   S.luecke = i;
+  if (TV) frageBox("/schaukasten/zeige?i=" + i, true);   // Karte schwebt am Fernseher über der Lücke
   summ(8);
   sichern();
   zeige();
@@ -481,7 +528,7 @@ function ziehbar(el, st) {
   let x0, y0, aktiv = false, ziel = -1;
   const luecken = () => [...st.querySelectorAll(".luecke")];
   el.onpointerdown = ev => {
-    x0 = ev.clientX; y0 = ev.clientY; aktiv = true; ziel = -1;
+    x0 = ev.clientX; y0 = ev.clientY; aktiv = true; ziel = -1; ziehtGerade = true;
     el.setPointerCapture(ev.pointerId);
     el.classList.add("zieht");
   };
@@ -503,11 +550,13 @@ function ziehbar(el, st) {
       st.classList.toggle("ziehen", neu >= 0);
       if (neu >= 0) summ(5);
       ziel = neu;
+      if (TV) frageBox("/schaukasten/zeige?i=" + neu, true);
     }
   };
   const ende = () => {
     if (!aktiv) return;
     aktiv = false;
+    ziehtGerade = false;
     el.classList.remove("zieht");
     if (ziel >= 0) { el.style.transform = ""; return lege(ziel); }
     el.classList.add("fliegt");
@@ -538,18 +587,23 @@ function zeigeEnde() {
       <h2 class="hand">${titel}</h2>
       <p>${text}</p>
     </div>
-    <div class="strahl-wrap"><div class="strahl">${r.reihe.map(x => miniHtml(x)).join("")}</div></div>
+    <div class="strahl-wrap"><div class="strahl">${r.reihe.filter(x => karte(x)).map(x => miniHtml(x)).join("")}</div></div>
     <div class="unten"><button class="knopf" id="nochmal">Noch ein Spiel</button>
     <button class="link" id="einst">Einstellungen</button></div>`;
   $("#nochmal").onclick = neuesSpiel;
-  $("#einst").onclick = () => { S = null; ansicht = "start"; sichern(); zeige(); };
+  $("#einst").onclick = () => { if (!TV) S = null; ansicht = "start"; sichern(); zeige(); };
 }
 
 function zeigeStart() {
   const alleF = !E.faecher.length;
-  const anzahl = [...KARTEN.values()].filter(k => (alleF || E.faecher.includes(k.fach)) && !geloescht.includes(k.id)).length;
+  const weg = TV ? [] : geloescht;
+  const imSpiel = [...KARTEN.values()].filter(k => (alleF || E.faecher.includes(k.fach)) && !weg.includes(k.id));
+  const anzahl = imSpiel.length;
+  const nie = TV ? (B && B.frisch) : imSpiel.filter(k => !verlauf[k.id]).length;
+  const raus = TV ? (B && B.geloescht) || 0 : geloescht.length;
   $("#main").innerHTML = `
     <div class="start">
+      ${TV ? `<p class="hinweis" style="margin-top:4px">${B ? "Gespielt wird am Fernseher." : "Der Fernseher antwortet gerade nicht."}</p>` : ""}
       ${S ? `<p class="hinweis" style="margin-top:4px">Ein Spiel läuft noch. <button class="link" onclick="ansicht='spiel';zeige()">Weiterspielen</button></p>` : ""}
       <h2 class="hand">Wie spielt ihr?</h2>
       <div class="wahl">
@@ -570,7 +624,7 @@ function zeigeStart() {
         <button data-f="" aria-pressed="${alleF}">Alle</button>
         ${FAECHER.map(f => `<button data-f="${esc(f)}" aria-pressed="${E.faecher.includes(f)}">${esc(f)}</button>`).join("")}
       </div>
-      <p class="hinweis">${anzahl} Karten im Spiel${geloescht.length ? ` · ${geloescht.length} aussortiert <button class="link" id="zurueck">alle zurückholen</button>` : ""}</p>
+      <p class="hinweis">${anzahl} Karten im Spiel${nie != null ? `, ${nie} davon noch nie gespielt` : ""}${raus ? ` · ${raus} aussortiert <button class="link" id="zurueck">${TV ? "letzte zurückholen" : "alle zurückholen"}</button>` : ""}</p>
       <h2 class="hand">Ankerkarten</h2>
       <div class="zeilen" id="anker">${E.anker.map((a, i) => `
         <div class="zeile"><input value="${esc(a.titel)}" data-a="${i}" placeholder="z. B. Oma geboren" maxlength="24" autocomplete="off">
@@ -605,8 +659,78 @@ function zeigeStart() {
   });
   m.querySelectorAll("[data-aweg]").forEach(b => b.onclick = () => { E.anker.splice(+b.dataset.aweg, 1); sichern(); zeige(); });
   $("#ankerneu").onclick = () => { E.anker.push({ titel: "", jahr: null }); sichern(); zeige(); const l = m.querySelectorAll("[data-a]"); l[l.length - 1].focus(); };
-  const zur = $("#zurueck"); if (zur) zur.onclick = () => { geloescht = []; sichern(); zeige(); };
+  const zur = $("#zurueck"); if (zur) zur.onclick = () => { if (TV) return frageBox("/schaukasten/zurueck"); geloescht = []; sichern(); zeige(); };
   $("#los").onclick = neuesSpiel;
+}
+
+// ------------------------------------------------------------------ Fernseher (Box)
+
+async function frageBox(pfad, still) {
+  let b = null;
+  try { const t = await BRUECKE.postMessage(pfad); b = t ? JSON.parse(t) : null; } catch (e) {}
+  if (!b || !b.phase) { if (!still) melde("Der Fernseher antwortet gerade nicht."); return null; }
+  if (!still) uebernimm(b);
+  return b;
+}
+
+/** Spielstand der Box in die Form bringen, die die Anzeige kennt. */
+function uebernimm(b, aufdecken) {
+  const vorher = B;
+  B = b;
+  // Karten, die die Box kennt, die Seite aber (noch) nicht
+  for (const k of [...(b.reihe || []), ...(b.neu ? [b.neu] : [])]) {
+    if (!k.anker && !KARTEN.has(k.id)) KARTEN.set(k.id, Object.assign({}, k));
+    if (!k.anker && k.jahr != null) Object.assign(KARTEN.get(k.id), { jahr: k.jahr, ungefaehr: k.ungefaehr, text: k.text || KARTEN.get(k.id).text });
+  }
+  if (b.phase === "start" || !b.spieler || !b.spieler.length) { S = null; if (ansicht === "spiel") ansicht = "start"; return zeige(); }
+  if (b.phase !== "ende") zumEnde = false;
+  const offen = b.phase === "aufgedeckt" || (b.phase === "ende" && b.ergebnis && !zumEnde);
+  const reihe = b.reihe.map(k => k.anker ? { anker: true, id: k.id, titel: k.titel, jahr: k.jahr } : { id: k.id });
+  S = {
+    modus: b.modus, ziel: b.ziel, amZug: b.amZug, stapel: [], versuche: 0,
+    phase: offen ? "aufgedeckt" : b.phase === "ende" ? "ende" : "einordnen",
+    neu: b.neu ? b.neu.id : null, luecke: b.vorschau, ergebnis: b.ergebnis || null,
+    sieger: b.modus === "gemeinsam" ? (b.spieler[0].punkte >= b.ziel ? b.spieler[0].name : "") : (b.phase === "ende" ? b.sieger : ""),
+    spieler: b.spieler.map((p, i) => ({
+      name: p.name, fehler: p.fehler,
+      reihe: i === b.amZug ? reihe : Array.from({ length: p.punkte }, () => ({ id: "" }))
+    }))
+  };
+  if (S.phase === "aufgedeckt" && !b.neu) S.phase = "ende";
+  if (aufdecken === undefined) aufdecken = !!(vorher && vorher.phase === "einordnen" && offen);
+  if (!vorher && b.phase !== "ende") ansicht = "spiel";   // App geöffnet, Spiel läuft schon → gleich hinein
+  zeige(ansicht === "spiel" && aufdecken);
+}
+
+async function neuesSpielTV(faecher) {
+  const namen = E.modus === "gegeneinander" ? E.namen.map(n => n.trim().replace(/[|:]/g, "")).filter(Boolean) : [];
+  if (E.modus === "gegeneinander" && namen.length < 2) return melde("Für „Gegeneinander“ braucht es mindestens zwei Namen.");
+  const anker = E.anker.filter(a => a.titel.trim() && Number.isInteger(a.jahr)).map(a => a.titel.trim().replace(/[|:]/g, "") + ":" + a.jahr).join("|");
+  const q = new URLSearchParams({ modus: E.modus, spieler: namen.join("|"), anker, ziel: E.ziel, faecher: E.faecher.length ? faecher.join("|") : "" });
+  const b = await frageBox("/schaukasten/neu?" + q.toString().replace(/\+/g, "%20"), true);
+  if (!b) return melde("Der Fernseher antwortet gerade nicht.");
+  zumEnde = false;
+  ansicht = "spiel";
+  uebernimm(b, false);
+}
+
+async function legeTV(i) {
+  const b = await frageBox("/schaukasten/lege?i=" + i, true);
+  if (!b) return melde("Der Fernseher antwortet gerade nicht.");
+  summ(b.ergebnis && b.ergebnis.richtig ? [30, 80, 30] : [160]);
+  uebernimm(b, true);
+}
+
+/** Alle knapp 1 s nachsehen, was die Box macht (andere Handys, Fernbedienung am Fernseher). */
+async function beobachte() {
+  if (!document.hidden && !ziehtGerade) {
+    const b = await frageBox("/schaukasten", true);
+    if (b && (!B || b.stand !== B.stand)) {
+      const startTippen = ansicht === "start" && document.activeElement && document.activeElement.tagName === "INPUT";
+      if (startTippen) B = b; else uebernimm(b);
+    } else if (!b && B) { B = null; if (ansicht === "start") zeige(); }
+  }
+  setTimeout(beobachte, 900);
 }
 
 let toastZeit;
@@ -620,8 +744,8 @@ function toast(text, knopf, tun) {
 }
 function melde(text) { toast(text); }
 
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
-start();
+if ("serviceWorker" in navigator && !TV) navigator.serviceWorker.register("sw.js").catch(() => {});
+start().then(() => { if (TV) beobachte(); });
 </script>
 </body>
 </html>

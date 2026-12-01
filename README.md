@@ -35,6 +35,8 @@ Die Bilder liegen fertig vorbereitet im Repo: `bilder/<id>.webp` (kürzere Seite
 - `index.html` (Spiel, alles in einer Datei), `sw.js` (Offline-Speicher), `manifest.webmanifest`, Icons.
 - Schriften wie auf dem Fernseher: Handschrift für Ansagen, „Kartendruck“ (aus Jost, SIL Open Font License) für Karten und Text (`schrift/`).
 - Die Spielregeln entsprechen der Box: gleiches Jahr zählt in beide Richtungen, Ankerkarten zählen nicht mit.
+- **Mischen:** Etwa 4 von 5 Karten sind noch nie gespielt worden, dazwischen Wiederholungen: zuerst die falsch gelegten, dann die, die am längsten her sind. Der Verlauf liegt nur auf dem Gerät (am Fernseher auf der Box).
+- **Fernseh-Betriebsart:** In der RC App (Fernbedienung) führt die Box das Spiel und der Fernseher zeigt an; die Seite schickt nur Spielzüge. Die App reicht sie über `window.webkit.messageHandlers.box` an die Box weiter. Im normalen Browser spielt man nur auf dem Handy.
 
 ## Regeln
 
