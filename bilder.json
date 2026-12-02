@@ -90,6 +90,13 @@
   "b": 525,
   "h": 420
  },
+ "arecibo": {
+  "quelle": "Arecibo Observatory Aerial View.jpg",
+  "datei": "Arecibo Observatory Aerial View.jpg",
+  "urheber": "H. Schweiker/WIYN and NOAO/AURA/NSF · CC BY 4.0 · Wikimedia Commons",
+  "b": 530,
+  "h": 420
+ },
  "argentinosaurus": {
   "quelle": "Argentinosaurus in Fernbank Museum of Natural History.jpg",
   "datei": "Argentinosaurus in Fernbank Museum of Natural History.jpg",
@@ -420,10 +427,10 @@
   "h": 420
  },
  "choirokoitia": {
-  "quelle": "wiki:Choirokoitia",
-  "datei": "Khirokitia_near_Larnaca_01-2017_img7.jpg",
+  "quelle": "Khirokitia near Larnaca 01-2017 img2.jpg",
+  "datei": "Khirokitia near Larnaca 01-2017 img2.jpg",
   "urheber": "A.Savin · FAL · Wikimedia Commons",
-  "b": 560,
+  "b": 630,
   "h": 420
  },
  "chopin": {
@@ -497,11 +504,18 @@
   "h": 584
  },
  "dakar": {
-  "quelle": "wiki:Rallye Dakar",
-  "datei": "Logo_Rallye_Dakar.svg",
-  "urheber": "unbekannt · Logo · Wikimedia Commons",
+  "quelle": "JanDeRooy1979.jpg",
+  "datei": "JanDeRooy1979.jpg",
+  "urheber": "Eddi Laumanns aka RX-Guru · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 420,
-  "h": 546
+  "h": 630
+ },
+ "darvaza": {
+  "quelle": "The Door to Hell.jpg",
+  "datei": "The Door to Hell.jpg",
+  "urheber": "flydime · CC BY-SA 2.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
  },
  "darwin": {
   "quelle": "Charles Robert Darwin by John Collier banner.jpg",
@@ -622,6 +636,13 @@
   "b": 672,
   "h": 420
  },
+ "erdoel": {
+  "quelle": "1903 Baku Oil Wells.jpg",
+  "datei": "1903 Baku Oil Wells.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 652,
+  "h": 420
+ },
  "euro": {
   "quelle": "Euro coins and banknotes.jpg",
   "datei": "Euro coins and banknotes.jpg",
@@ -651,17 +672,17 @@
   "h": 672
  },
  "fespaco": {
-  "quelle": "wiki:FESPACO",
-  "datei": "FespacoLogo.png",
-  "urheber": "unbekannt · Logo · Wikimedia Commons",
-  "b": 405,
-  "h": 480
+  "quelle": "L'art au sein du fespaco.jpg",
+  "datei": "L'art au sein du fespaco.jpg",
+  "urheber": "ZIZIEN Rachiratou Nathalie · CC0 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
  },
  "fidschirugby": {
-  "quelle": "wiki:Fidschi",
-  "datei": "Flag_of_Fiji.svg",
-  "urheber": "Tessa Mackenzie · Public domain · Wikimedia Commons",
-  "b": 672,
+  "quelle": "WG Kaohsiung - Fiji vs. Portugal - Rugby Sevens.jpg",
+  "datei": "WG Kaohsiung - Fiji vs. Portugal - Rugby Sevens.jpg",
+  "urheber": "CT Snow from Hsinchu, Taiwan · CC BY 2.0 · Wikimedia Commons",
+  "b": 632,
   "h": 420
  },
  "fingertier": {
@@ -881,6 +902,13 @@
   "b": 250,
   "h": 176
  },
+ "hegra": {
+  "quelle": "Qasr al-Farid, Hegra (Madain Salih), 1st cent. CE, Saudi Arabia (24).jpg",
+  "datei": "Qasr al-Farid, Hegra (Madain Salih), 1st cent. CE, Saudi Arabia (24).jpg",
+  "urheber": "Richard Mortel · CC BY 2.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
  "helvetica": {
   "quelle": "Helvetica Exemple.svg",
   "datei": "Helvetica Exemple.svg",
@@ -1005,6 +1033,13 @@
   "datei": "Ehemaliges Kaffee Hag Werk I in Bremen-Industriehäfen (2023).jpg",
   "urheber": "JoachimKohler-HB · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 420,
+  "h": 420
+ },
+ "kaieteur": {
+  "quelle": "Kaieteur Falls Guyana (2) 2007.jpg",
+  "datei": "Kaieteur Falls Guyana (2) 2007.jpg",
+  "urheber": "Bill Cameron · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 672,
   "h": 420
  },
  "kanaltunnel": {
@@ -1169,10 +1204,10 @@
   "h": 420
  },
  "larimar": {
-  "quelle": "wiki:Larimar",
-  "datei": "Pectolite-112882.jpg",
-  "urheber": "Robert M. Lavinsky · CC BY-SA 3.0 · Wikimedia Commons",
-  "b": 469,
+  "quelle": "Larimar - Variety of Pektolite.jpg",
+  "datei": "Larimar - Variety of Pektolite.jpg",
+  "urheber": "Ra'ike (see also: de:Benutzer:Ra'ike ) · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 672,
   "h": 420
  },
  "lascaux": {
@@ -1190,11 +1225,11 @@
   "h": 420
  },
  "lepenskivir": {
-  "quelle": "wiki:Lepenski Vir",
-  "datei": "Lepenski_Vir_(2).JPG",
-  "urheber": "Myself · CC BY 3.0 · Wikimedia Commons",
-  "b": 632,
-  "h": 420
+  "quelle": "Lepenski Vir Head.JPG",
+  "datei": "Lepenski Vir Head.JPG",
+  "urheber": "Mazbln · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 560
  },
  "leptis": {
   "quelle": "wiki:Leptis Magna",
@@ -1540,10 +1575,10 @@
   "h": 420
  },
  "palme": {
-  "quelle": "wiki:Palm Jumeirah",
-  "datei": "Dubai_Bauprojekte_(crop).png",
-  "urheber": "Lencer · CC BY-SA 3.0 · Wikimedia Commons",
-  "b": 433,
+  "quelle": "Palm Jumeirah on 8 May 2008 Pict 1.jpg",
+  "datei": "Palm Jumeirah on 8 May 2008 Pict 1.jpg",
+  "urheber": "Imre Solt · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 619,
   "h": 420
  },
  "palmyra": {
@@ -1686,6 +1721,13 @@
   "b": 420,
   "h": 634
  },
+ "reduktion": {
+  "quelle": "Jesuit Ruins of Trinidad - Flickr - GregTheBusker.jpg",
+  "datei": "Jesuit Ruins of Trinidad - Flickr - GregTheBusker.jpg",
+  "urheber": "Greg Schechter from San Francisco, USA · CC BY 2.0 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
+ },
  "reggae": {
   "quelle": "wiki:Bob Marley",
   "datei": "Bob-Marley-in-Concert_Zurich_05-30-80.jpg",
@@ -1694,11 +1736,11 @@
   "h": 420
  },
  "richat": {
-  "quelle": "wiki:Richat-Struktur",
-  "datei": "Mauritania_location_map.svg",
-  "urheber": "Eric Gaba ( Sting - fr:Sting ) · CC BY-SA 3.0 · Wikimedia Commons",
-  "b": 420,
-  "h": 453
+  "quelle": "Richat Structure ISS030-E-12516.jpg",
+  "datei": "Richat Structure ISS030-E-12516.jpg",
+  "urheber": "NASA · Public domain · Wikimedia Commons",
+  "b": 632,
+  "h": 420
  },
  "rickmer": {
   "quelle": "Neustadt, Rickmer Rickmers, WPAhoi, Hamburg (P1080253-Pano).jpg",
@@ -1743,11 +1785,11 @@
   "h": 420
  },
  "schengen": {
-  "quelle": "wiki:Schengener Abkommen",
-  "datei": "Schengenzone.svg",
-  "urheber": "CrazyPhunk · Public domain · Wikimedia Commons",
+  "quelle": "Schengen 1.JPG",
+  "datei": "Schengen 1.JPG",
+  "urheber": "Corradox · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 420,
-  "h": 449
+  "h": 560
  },
  "schnabeltier": {
   "quelle": "wiki:Schnabeltier",
@@ -1974,10 +2016,17 @@
   "h": 232
  },
  "tassili": {
-  "quelle": "wiki:Tassili n’Ajjer",
-  "datei": "Karte_des_Tassili_n'Ajjer_und_Umgebung.jpg",
-  "urheber": "Heribertus2 · CC BY-SA 4.0 · Wikimedia Commons",
-  "b": 441,
+  "quelle": "Dance scene with cattle.jpg",
+  "datei": "Dance scene with cattle.jpg",
+  "urheber": "IssamBarhoumi · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 630
+ },
+ "tenere": {
+  "quelle": "Arbre-du-tenere-1961.jpg",
+  "datei": "Arbre-du-tenere-1961.jpg",
+  "urheber": "Michel Mazeau · CC BY-SA 2.0 · Wikimedia Commons",
+  "b": 560,
   "h": 420
  },
  "tenochtitlan": {
@@ -2370,6 +2419,13 @@
   "datei": "2025-Miniatur-Wunderland Hamburg-8 Knuffingen Airport.jpg",
   "urheber": "Miniatur Wunderland Hamburg GmbH, Kehrwieder 2, Block D, … · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 630,
+  "h": 420
+ },
+ "yamoussoukro": {
+  "quelle": "Basilique notre Dame de la Paix de Yamoussoukro 9.jpg",
+  "datei": "Basilique notre Dame de la Paix de Yamoussoukro 9.jpg",
+  "urheber": "Didierwiki · CC0 · Wikimedia Commons",
+  "b": 672,
   "h": 420
  },
  "yellowstone": {
