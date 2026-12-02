@@ -6,6 +6,13 @@
   "b": 560,
   "h": 420
  },
+ "abomey": {
+  "quelle": "wiki:Königspaläste von Abomey",
+  "datei": "Abomey-Palais_du_roi_Glèlè_(3).jpg",
+  "urheber": "Ji-Elle · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
  "alaska": {
   "quelle": "Heinrich Berann NPS Panorama of Denali without labels.jpg",
   "datei": "Heinrich Berann NPS Panorama of Denali without labels.jpg",
@@ -90,6 +97,13 @@
   "b": 671,
   "h": 420
  },
+ "ariane": {
+  "quelle": "wiki:Ariane 1",
+  "datei": "Ariane_1_Le_Bourget_FRA_001.jpg",
+  "urheber": "ignis · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 631
+ },
  "atomium": {
   "quelle": "wiki:Atomium",
   "datei": "Laeken_Atomium_06.jpg",
@@ -118,12 +132,26 @@
   "b": 420,
   "h": 545
  },
+ "bagan": {
+  "quelle": "wiki:Bagan",
+  "datei": "Bagan01.jpg",
+  "urheber": "https://www.flickr.com/people/20952281@N06/ · CC BY 2.0 · Wikimedia Commons",
+  "b": 625,
+  "h": 420
+ },
  "ballon": {
   "quelle": "wiki:Montgolfière",
   "datei": "1783_balloonj.jpg",
   "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 572
+ },
+ "baltischerweg": {
+  "quelle": "wiki:Baltischer Weg",
+  "datei": "1989_08_23_Baltijoskelias17e.jpg",
+  "urheber": "Rimantas Lazdynas · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 672,
+  "h": 420
  },
  "bamiyan": {
   "quelle": "wiki:Buddha-Statuen von Bamiyan",
@@ -244,6 +272,13 @@
   "b": 669,
   "h": 420
  },
+ "brancusi": {
+  "quelle": "wiki:Constantin Brâncuși",
+  "datei": "Constantin_Brancusi_c.1905.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 587
+ },
  "brand": {
   "quelle": "Pincerno - Der Brand 1842 - Börse und Rathaus.jpg",
   "datei": "Pincerno - Der Brand 1842 - Börse und Rathaus.jpg",
@@ -356,6 +391,13 @@
   "b": 420,
   "h": 420
  },
+ "ceren": {
+  "quelle": "wiki:Joya de Cerén",
+  "datei": "ES_Joya_Ceren_05_2012_Estructura_9_Area_2_Tamazcal_1478.JPG",
+  "urheber": "Mariordo (Mario Roberto Duran Ortiz) · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
  "cheops": {
   "quelle": "Kheops-Pyramid.jpg",
   "datei": "Kheops-Pyramid.jpg",
@@ -375,6 +417,13 @@
   "datei": "Vicuña - Chimborazo, Ecuador.jpg",
   "urheber": "Dabit100 / David Torres Costales Riobamba · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 627,
+  "h": 420
+ },
+ "choirokoitia": {
+  "quelle": "wiki:Choirokoitia",
+  "datei": "Khirokitia_near_Larnaca_01-2017_img7.jpg",
+  "urheber": "A.Savin · FAL · Wikimedia Commons",
+  "b": 560,
   "h": 420
  },
  "chopin": {
@@ -419,6 +468,13 @@
   "b": 553,
   "h": 420
  },
+ "copan": {
+  "quelle": "wiki:Copán",
+  "datei": "Copan_Stela_H.jpg",
+  "urheber": "Arjuno3 · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 630
+ },
  "cristo": {
   "quelle": "Christ the Redeemer-(Corcovado) side view.jpg",
   "datei": "Christ the Redeemer-(Corcovado) side view.jpg",
@@ -439,6 +495,13 @@
   "urheber": "NASA/JPL-Caltech/Malin Space Science Systems Derivative w… · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 584
+ },
+ "dakar": {
+  "quelle": "wiki:Rallye Dakar",
+  "datei": "Logo_Rallye_Dakar.svg",
+  "urheber": "unbekannt · Logo · Wikimedia Commons",
+  "b": 420,
+  "h": 546
  },
  "darwin": {
   "quelle": "Charles Robert Darwin by John Collier banner.jpg",
@@ -467,6 +530,13 @@
   "urheber": "Jerome Walker, Dennis Myts · Public domain · Wikimedia Commons",
   "b": 336,
   "h": 359
+ },
+ "doha": {
+  "quelle": "wiki:Museum für Islamische Kunst (Doha)",
+  "datei": "Doha_-_towards_the_islamic_art_museum.jpg",
+  "urheber": "Chainwit. · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
  },
  "donauwalzer": {
   "quelle": "wiki:An der schönen blauen Donau",
@@ -580,6 +650,27 @@
   "b": 420,
   "h": 672
  },
+ "fespaco": {
+  "quelle": "wiki:FESPACO",
+  "datei": "FespacoLogo.png",
+  "urheber": "unbekannt · Logo · Wikimedia Commons",
+  "b": 405,
+  "h": 480
+ },
+ "fidschirugby": {
+  "quelle": "wiki:Fidschi",
+  "datei": "Flag_of_Fiji.svg",
+  "urheber": "Tessa Mackenzie · Public domain · Wikimedia Commons",
+  "b": 672,
+  "h": 420
+ },
+ "fingertier": {
+  "quelle": "wiki:Fingertier",
+  "datei": "Wild_aye_aye.jpg",
+  "urheber": "nomis-simon · CC BY 2.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
  "fischmarkt": {
   "quelle": "Hamburg, St.-Pauli-Fischmarkt, Fischauktionshalle -- 2016 -- 3087.jpg",
   "datei": "Hamburg, St.-Pauli-Fischmarkt, Fischauktionshalle -- 2016 -- 3087.jpg",
@@ -643,6 +734,13 @@
   "b": 420,
   "h": 672
  },
+ "ggantija": {
+  "quelle": "wiki:Ġgantija",
+  "datei": "Ggantija_Temples,_Xaghra,_Gozo.jpg",
+  "urheber": "BoneA · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
  "ghana": {
   "quelle": "wiki:Kwame Nkrumah",
   "datei": "Kwame_Nkrumah_-_The_National_Archives_UK_-_CO_1069-50-1.jpg",
@@ -685,6 +783,13 @@
   "b": 630,
   "h": 420
  },
+ "grameen": {
+  "quelle": "wiki:Grameen Bank",
+  "datei": "Grameen_Bank.svg",
+  "urheber": "unbekannt · Logo · Wikimedia Commons",
+  "b": 552,
+  "h": 420
+ },
  "grammophon": {
   "quelle": "VictorVPhonograph.jpg",
   "datei": "VictorVPhonograph.jpg",
@@ -705,6 +810,13 @@
   "urheber": "Image taken by Jan Derk in 1997 in Zimbabwe . · Public domain · Wikimedia Commons",
   "b": 651,
   "h": 420
+ },
+ "grottenolm": {
+  "quelle": "wiki:Grottenolm",
+  "datei": "Proteus_anguinus_Postojnska_Jama_Slovenija.jpg",
+  "urheber": "Boštjan Burger · Public domain · Wikimedia Commons",
+  "b": 532,
+  "h": 333
  },
  "gutenberg": {
   "quelle": "Gutenberg Bible, New York Public Library, USA. Pic 01.jpg",
@@ -865,6 +977,13 @@
   "datei": "IPod_family.png",
   "urheber": "Kyro · CC BY 3.0 · Wikimedia Commons",
   "b": 672,
+  "h": 420
+ },
+ "jaguar": {
+  "quelle": "wiki:Cockscomb Basin Wildlife Sanctuary",
+  "datei": "CB_Upper_Falls.png",
+  "urheber": "Pgbk87 · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 671,
   "h": 420
  },
  "jazz": {
@@ -1049,6 +1168,13 @@
   "b": 630,
   "h": 420
  },
+ "larimar": {
+  "quelle": "wiki:Larimar",
+  "datei": "Pectolite-112882.jpg",
+  "urheber": "Robert M. Lavinsky · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 469,
+  "h": 420
+ },
  "lascaux": {
   "quelle": "Lascaux2.jpg",
   "datei": "Lascaux2.jpg",
@@ -1062,6 +1188,20 @@
   "urheber": "Ralf Roletschek · GFDL 1.2 · Wikimedia Commons",
   "b": 632,
   "h": 420
+ },
+ "lepenskivir": {
+  "quelle": "wiki:Lepenski Vir",
+  "datei": "Lepenski_Vir_(2).JPG",
+  "urheber": "Myself · CC BY 3.0 · Wikimedia Commons",
+  "b": 632,
+  "h": 420
+ },
+ "leptis": {
+  "quelle": "wiki:Leptis Magna",
+  "datei": "Leptis_Magna_Arch_of_Septimius_Severus.jpg",
+  "urheber": "Daviegunn · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 630
  },
  "lissabon": {
   "quelle": "Earthquake at Lisbon.jpg",
@@ -1168,6 +1308,13 @@
   "b": 672,
   "h": 420
  },
+ "mesrop": {
+  "quelle": "wiki:Armenisches Alphabet",
+  "datei": "Armenian_alphabet_002.jpg",
+  "urheber": "Rita Willaert from Belgium · CC BY 2.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
  "michel": {
   "quelle": "Sankt-Michaelis-Kirche Hamburg.jpg",
   "datei": "Sankt-Michaelis-Kirche Hamburg.jpg",
@@ -1222,6 +1369,13 @@
   "datei": "S1 mp3 player example.jpg",
   "urheber": "XAVeRY · Public domain · Wikimedia Commons",
   "b": 560,
+  "h": 420
+ },
+ "mrija": {
+  "quelle": "wiki:Antonow An-225",
+  "datei": "Antonov_An-225_with_Buran_at_Le_Bourget_1989_Manteufel.jpg",
+  "urheber": "Ralf Manteufel · GFDL 1.2 · Wikimedia Commons",
+  "b": 631,
   "h": 420
  },
  "nachtwache": {
@@ -1280,6 +1434,13 @@
   "b": 420,
   "h": 557
  },
+ "ngami": {
+  "quelle": "wiki:Ngamisee",
+  "datei": "Lake_Ngami-1857.jpg",
+  "urheber": "From a drawing made on the spot 1850, by the late Alfred … · Public domain · Wikimedia Commons",
+  "b": 672,
+  "h": 420
+ },
  "nilquelle": {
   "quelle": "wiki:John Hanning Speke",
   "datei": "John_Hanning_Speke_(1827-64)_RMG_F8616_(cropped).jpg",
@@ -1329,6 +1490,13 @@
   "b": 560,
   "h": 420
  },
+ "ohnearmee": {
+  "quelle": "wiki:José Figueres Ferrer",
+  "datei": "José_Figueres_Ferrer_1.png",
+  "urheber": "fototeca.iiccr.ro · Attribution · Wikimedia Commons",
+  "b": 228,
+  "h": 349
+ },
  "okapi": {
   "quelle": "Okapi (Okapia johnstoni) 2009-04-04 02.jpg",
   "datei": "Okapi (Okapia johnstoni) 2009-04-04 02.jpg",
@@ -1369,6 +1537,20 @@
   "datei": "Ahu Tongariki cropped.jpg",
   "urheber": "Rivi · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 632,
+  "h": 420
+ },
+ "palme": {
+  "quelle": "wiki:Palm Jumeirah",
+  "datei": "Dubai_Bauprojekte_(crop).png",
+  "urheber": "Lencer · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 433,
+  "h": 420
+ },
+ "palmyra": {
+  "quelle": "wiki:Palmyra",
+  "datei": "International_Mine_Action_Center_in_Syria_(2016-04-07)_06.jpg",
+  "urheber": "Министерство обороны Российской Федерации · CC BY 4.0 · Wikimedia Commons",
+  "b": 630,
   "h": 420
  },
  "panamakanal": {
@@ -1511,6 +1693,13 @@
   "b": 507,
   "h": 420
  },
+ "richat": {
+  "quelle": "wiki:Richat-Struktur",
+  "datei": "Mauritania_location_map.svg",
+  "urheber": "Eric Gaba ( Sting - fr:Sting ) · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 453
+ },
  "rickmer": {
   "quelle": "Neustadt, Rickmer Rickmers, WPAhoi, Hamburg (P1080253-Pano).jpg",
   "datei": "Neustadt, Rickmer Rickmers, WPAhoi, Hamburg (P1080253-Pano).jpg",
@@ -1553,6 +1742,13 @@
   "b": 630,
   "h": 420
  },
+ "schengen": {
+  "quelle": "wiki:Schengener Abkommen",
+  "datei": "Schengenzone.svg",
+  "urheber": "CrazyPhunk · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 449
+ },
  "schnabeltier": {
   "quelle": "wiki:Schnabeltier",
   "datei": "Platypus.jpg",
@@ -1574,6 +1770,20 @@
   "b": 420,
   "h": 420
  },
+ "schweitzer": {
+  "quelle": "wiki:Albert Schweitzer",
+  "datei": "Bundesarchiv_Bild_183-D0116-0041-019,_Albert_Schweitzer.jpg",
+  "urheber": "Unbekannt Unknown · CC BY-SA 3.0 de · Wikimedia Commons",
+  "b": 420,
+  "h": 623
+ },
+ "shibam": {
+  "quelle": "wiki:Schibam",
+  "datei": "Shibam_details_Wadi_Hadhramaut_Yemen.jpg",
+  "urheber": "Goldzahn · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 672,
+  "h": 420
+ },
  "shinkansen": {
   "quelle": "wiki:Shinkansen",
   "datei": "JR_East_Shinkansen_lineup_at_Niigata_Depot_200910.jpg",
@@ -1588,12 +1798,26 @@
   "b": 562,
   "h": 420
  },
+ "sirleaf": {
+  "quelle": "wiki:Ellen Johnson Sirleaf",
+  "datei": "Ellen_Johnson-Sirleaf_(2022)_(cropped).jpg",
+  "urheber": "PMO Barbados · Public domain · Wikimedia Commons",
+  "b": 309,
+  "h": 411
+ },
  "sixtina": {
   "quelle": "The Creation of Adam perspective fix.jpg",
   "datei": "The Creation of Adam perspective fix.jpg",
   "urheber": "Michelangelo · Public domain · Wikimedia Commons",
   "b": 672,
   "h": 420
+ },
+ "skype": {
+  "quelle": "wiki:Skype",
+  "datei": "Skype_logo_(2019–present).svg",
+  "urheber": "Skype Technologies · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 424
  },
  "skytower": {
   "quelle": "Sky Tower from Mayoral Drive.jpg",
@@ -1643,6 +1867,20 @@
   "urheber": "Wuzur · CC BY 3.0 · Wikimedia Commons",
   "b": 420,
   "h": 672
+ },
+ "starimost": {
+  "quelle": "wiki:Stari most",
+  "datei": "Stari_Most22.jpg",
+  "urheber": "Die Autorenschaft wurde nicht in einer maschinell lesbare… · CC BY-SA 2.5 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
+ },
+ "steelpan": {
+  "quelle": "wiki:Steelpan",
+  "datei": "Aasteeldrum.jpg",
+  "urheber": "Der ursprünglich hochladende Benutzer war Andrewa in der … · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 350,
+  "h": 560
  },
  "stillenacht": {
   "quelle": "Chapel2.jpg",
@@ -1700,6 +1938,13 @@
   "b": 633,
   "h": 420
  },
+ "taipei101": {
+  "quelle": "wiki:Taipei 101",
+  "datei": "Taipei_101_2009_amk-EditMylius.jpg",
+  "urheber": "AngMoKio · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 672
+ },
  "tajmahal": {
   "quelle": "Taj Mahal, Agra, India edit3.jpg",
   "datei": "Taj Mahal, Agra, India edit3.jpg",
@@ -1728,6 +1973,13 @@
   "b": 282,
   "h": 232
  },
+ "tassili": {
+  "quelle": "wiki:Tassili n’Ajjer",
+  "datei": "Karte_des_Tassili_n'Ajjer_und_Umgebung.jpg",
+  "urheber": "Heribertus2 · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 441,
+  "h": 420
+ },
  "tenochtitlan": {
   "quelle": "Templo Mayor, Tenochtitlan - Tzompantli.jpg",
   "datei": "Templo Mayor, Tenochtitlan - Tzompantli.jpg",
@@ -1741,6 +1993,13 @@
   "urheber": "Ulrich Lange, Bochum, Germany · CC BY 3.0 · Wikimedia Commons",
   "b": 672,
   "h": 420
+ },
+ "teresa": {
+  "quelle": "wiki:Mutter Teresa",
+  "datei": "MotherTeresa_094.jpg",
+  "urheber": "Túrelio · CC BY-SA 2.0 de · Wikimedia Commons",
+  "b": 420,
+  "h": 437
  },
  "terrakotta": {
   "quelle": "Terracotta army xian.jpg",
@@ -1762,6 +2021,13 @@
   "urheber": "Kozma János · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 231,
   "h": 369
+ },
+ "tigernest": {
+  "quelle": "wiki:Taktshang",
+  "datei": "Paro_Taktsang,_Bhutan_(edited).jpg",
+  "urheber": "Original: Nina R from Africa Abgeleitetes Werk: Unpetitpr… · CC BY 2.0 · Wikimedia Commons",
+  "b": 641,
+  "h": 420
  },
  "tikal": {
   "quelle": "wiki:Tikal",
@@ -1789,6 +2055,20 @@
   "datei": "Le Ngauruhoe et le Ruapehu vus du sommet du Tongariro.jpg",
   "urheber": "Eusebius · CC BY 3.0 · Wikimedia Commons",
   "b": 630,
+  "h": 420
+ },
+ "tonkruege": {
+  "quelle": "wiki:Ebene der Tonkrüge",
+  "datei": "20171115_Plain_of_Jars_-_archaeological_site_number_1_-_Laos_-_2544_DxO.jpg",
+  "urheber": "Jakub Hałun · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 634,
+  "h": 420
+ },
+ "toumai": {
+  "quelle": "wiki:Sahelanthropus tchadensis",
+  "datei": "Sahelanthropus_tchadensis_-_TM_266-01-060-1.jpg",
+  "urheber": "Didier Descouens · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 498,
   "h": 420
  },
  "transsib": {
@@ -1959,6 +2239,13 @@
   "b": 420,
   "h": 530
  },
+ "warna": {
+  "quelle": "wiki:Gräberfeld von Warna",
+  "datei": "20140611_Varna_08.jpg",
+  "urheber": "Mark Ahsmann · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 560
+ },
  "wasserpuppen": {
   "quelle": "wiki:Wasserpuppentheater",
   "datei": "Thang_Long_Water_Puppet_Theatre2.JPG",
@@ -2027,6 +2314,13 @@
   "datei": "Nao Victoria.jpg",
   "urheber": "Gnsin · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 560,
+  "h": 420
+ },
+ "welwitschia": {
+  "quelle": "wiki:Welwitschie",
+  "datei": "Welwitschia_mirablis-1397_-_Flickr_-_Ragnhild_&_Neil_Crawford.jpg",
+  "urheber": "Ragnhild&Neil Crawford from Sweden · CC BY-SA 2.0 · Wikimedia Commons",
+  "b": 630,
   "h": 420
  },
  "werder": {
