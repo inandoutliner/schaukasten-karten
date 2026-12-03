@@ -498,7 +498,7 @@ function zeigeSpiel(aufdecken) {
         </div>
       </div></div>
       <div class="sagt hand ${offen && e.richtig ? "gross-sagt" : ""}">${sagt.replace(/\d+/g, '<span class="zahl">$&</span>')}</div>
-      ${offen ? `<p class="text">${esc(k.text)}</p>` : ""}
+      ${offen ? `<p class="text">${(() => { const o = k.ort || (KARTEN.get(k.id) || {}).ort; return o ? `<b>${esc(o)}:</b> ` : ""; })()}${esc(k.text)}</p>` : ""}
     </div>
     <div class="unten">
       ${offen
