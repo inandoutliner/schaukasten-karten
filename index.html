@@ -855,7 +855,7 @@ async function zeigeWelt(aufdecken) {
   if (!b) return;
   if (!(await ladeGlobus())) { $("#main").innerHTML = `<div class="laden">Der Globus lässt sich gerade nicht laden.</div>`; return; }
   $("#stand").innerHTML = standWelt(b) + `<button class="zu" aria-label="Spiel beenden" onclick="ansicht='start';zeige()">×</button>`;
-  if (b.phase === "ende" && (!b.ergebnis || zumEnde)) return zeigeWeltEnde(b);
+  if (b.phase === "ende" && (!b.ergebnis || zumEnde || b.weltEnde)) return zeigeWeltEnde(b);
   const k = b.neu;
   if (!k) return;
   const kk = KARTEN.get(k.id) || k;
@@ -893,7 +893,7 @@ async function zeigeWelt(aufdecken) {
     const ziel = { lon: e.lon, lat: Math.max(-60, Math.min(60, e.lat)), zoom: Math.max(1.6, gBlick.zoom) };
     if (aufdecken) dreheZu(cv, ziel, farben, { lon: e.lon, lat: e.lat }); else { gBlick = ziel; zeichneGlobus(cv, gBlick, farben, { lon: e.lon, lat: e.lat }); }
     $("#weiter").onclick = () => {
-      if (b.phase === "ende") { zumEnde = true; return zeigeWelt(); }
+      if (b.phase === "ende") { zumEnde = true; frageBox("/schaukasten/ergebnis"); return zeigeWelt(); }
       frageBox("/schaukasten/weiter");
     };
     return;
