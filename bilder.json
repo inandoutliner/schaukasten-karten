@@ -13,6 +13,20 @@
   "b": 630,
   "h": 420
  },
+ "aether": {
+  "quelle": "wiki:William Thomas Green Morton",
+  "datei": "WilliamMorton.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 570
+ },
+ "agote": {
+  "quelle": "wiki:Luis Agote",
+  "datei": "Luis_Agote.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 566
+ },
  "alaska": {
   "quelle": "Heinrich Berann NPS Panorama of Denali without labels.jpg",
   "datei": "Heinrich Berann NPS Panorama of Denali without labels.jpg",
@@ -69,6 +83,13 @@
   "b": 420,
   "h": 531
  },
+ "amref": {
+  "quelle": "wiki:Amref Health Africa",
+  "datei": "AMREF_Logo1.jpg",
+  "urheber": "Camille JOLIVET · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 220,
+  "h": 155
+ },
  "angelfalls": {
   "quelle": "Salto del Angel-Canaima-Venezuela18.JPG",
   "datei": "Salto del Angel-Canaima-Venezuela18.JPG",
@@ -111,6 +132,20 @@
   "b": 420,
   "h": 631
  },
+ "artemisinin": {
+  "quelle": "wiki:Tu Youyou",
+  "datei": "Tu_Youyou_5012-1-2015.jpg",
+  "urheber": "Bengt Nyman · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 420
+ },
+ "aspirin": {
+  "quelle": "wiki:Felix Hoffmann (Chemiker)",
+  "datei": "F._Hoffmann_ca1894.jpg",
+  "urheber": "Bayer · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 521
+ },
  "atomium": {
   "quelle": "wiki:Atomium",
   "datei": "Laeken_Atomium_06.jpg",
@@ -125,6 +160,13 @@
   "b": 618,
   "h": 420
  },
+ "avicenna": {
+  "quelle": "wiki:Kanon der Medizin",
+  "datei": "Avicenna_canon_1597.jpg",
+  "urheber": "Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 596
+ },
  "ayutthaya": {
   "quelle": "Templo Mahathat, Ayutthaya, Tailandia, 2013-08-23, DD 06.jpg",
   "datei": "Templo Mahathat, Ayutthaya, Tailandia, 2013-08-23, DD 06.jpg",
@@ -138,6 +180,13 @@
   "urheber": "Elias Gottlob Haußmann · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 545
+ },
+ "badianus": {
+  "quelle": "wiki:Libellus de Medicinalibus Indorum Herbis",
+  "datei": "CodexMendoza01.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 612
  },
  "bagan": {
   "quelle": "wiki:Bagan",
@@ -335,6 +384,13 @@
   "b": 560,
   "h": 420
  },
+ "brille": {
+  "quelle": "wiki:Brille",
+  "datei": "Half_rim_glasses.JPG",
+  "urheber": "Victorrocha · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 672,
+  "h": 420
+ },
  "bruecke": {
   "quelle": "Ernst Ludwig Kirchner Brücke bei Wiesen.jpg",
   "datei": "Ernst Ludwig Kirchner Brücke bei Wiesen.jpg",
@@ -405,6 +461,13 @@
   "b": 630,
   "h": 420
  },
+ "chagas": {
+  "quelle": "wiki:Carlos Chagas",
+  "datei": "Carlos_Chagas,_sem_data.tif",
+  "urheber": "Unbekannt Unknown · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 530
+ },
  "cheops": {
   "quelle": "Kheops-Pyramid.jpg",
   "datei": "Kheops-Pyramid.jpg",
@@ -425,6 +488,13 @@
   "urheber": "Dabit100 / David Torres Costales Riobamba · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 627,
   "h": 420
+ },
+ "chinarinde": {
+  "quelle": "wiki:Chinarindenbäume",
+  "datei": "Koeh-179-cropped.jpg",
+  "urheber": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 603
  },
  "choirokoitia": {
   "quelle": "Khirokitia near Larnaca 01-2017 img2.jpg",
@@ -460,6 +530,13 @@
   "urheber": "nagualdesign · CC0 · Wikimedia Commons",
   "b": 420,
   "h": 630
+ },
+ "cochlea": {
+  "quelle": "wiki:Cochleaimplantat",
+  "datei": "Cochlear_implant.jpg",
+  "urheber": "Public domain · Wikimedia Commons",
+  "b": 350,
+  "h": 368
  },
  "container": {
   "quelle": "NYK Virgo (8154929586).jpg",
@@ -559,6 +636,13 @@
   "b": 567,
   "h": 420
  },
+ "donguibogam": {
+  "quelle": "wiki:Donguibogam",
+  "datei": "Donguibogam_(one_page_of_one_book).jpg",
+  "urheber": "Ulrich Lange, Bochum, Germany · CC BY 4.0 · Wikimedia Commons",
+  "b": 620,
+  "h": 420
+ },
  "dschingis": {
   "quelle": "wiki:Dschingis Khan",
   "datei": "YuanEmperorAlbumGenghisPortrait.jpg",
@@ -573,12 +657,33 @@
   "b": 400,
   "h": 285
  },
+ "ebola": {
+  "quelle": "wiki:Ebolavirus",
+  "datei": "Ebola_virus_em.png",
+  "urheber": "CDC/ Dr. Frederick A. Murphy · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 594
+ },
+ "eidhippokrates": {
+  "quelle": "wiki:Eid des Hippokrates",
+  "datei": "HippocraticOath.jpg",
+  "urheber": "manuscript:Autor/-in unbekannt Unknown author scan used i… · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 593
+ },
  "eiffelturm": {
   "quelle": "Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg",
   "datei": "Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg",
   "urheber": "Louis-Emile Durandelle · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 534
+ },
+ "einthoven": {
+  "quelle": "wiki:Willem Einthoven",
+  "datei": "Willem_Einthoven.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 550
  },
  "elbphilharmonie": {
   "quelle": "Elbphilharmonie, Hamburg.jpg",
@@ -643,6 +748,13 @@
   "b": 652,
   "h": 420
  },
+ "erxleben": {
+  "quelle": "wiki:Dorothea Christiane Erxleben",
+  "datei": "Dorothea_Erxleben.jpg",
+  "urheber": "Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 562
+ },
  "euro": {
   "quelle": "Euro coins and banknotes.jpg",
   "datei": "Euro coins and banknotes.jpg",
@@ -692,6 +804,13 @@
   "b": 630,
   "h": 420
  },
+ "finlay": {
+  "quelle": "wiki:Carlos Finlay",
+  "datei": "Finlay_Carlos_1833-1915.jpg",
+  "urheber": "Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 613
+ },
  "fischmarkt": {
   "quelle": "Hamburg, St.-Pauli-Fischmarkt, Fischauktionshalle -- 2016 -- 3087.jpg",
   "datei": "Hamburg, St.-Pauli-Fischmarkt, Fischauktionshalle -- 2016 -- 3087.jpg",
@@ -740,6 +859,13 @@
   "urheber": "Александр Моклецов / Совинформбюро · CC BY 4.0 · Wikimedia Commons",
   "b": 420,
   "h": 470
+ },
+ "galen": {
+  "quelle": "wiki:Galenos",
+  "datei": "Galenou_Apanta.tif",
+  "urheber": "Galenus, Claudius · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 612
  },
  "galilei": {
   "quelle": "Jupiter and the Galilean Satellites.jpg",
@@ -874,6 +1000,13 @@
   "b": 568,
   "h": 420
  },
+ "hanaoka": {
+  "quelle": "wiki:Hanaoka Seishū",
+  "datei": "HanaokaSeishu.gif",
+  "urheber": "Public domain · Wikimedia Commons",
+  "b": 377,
+  "h": 378
+ },
  "hangeul": {
   "quelle": "Hunminjeongum.jpg",
   "datei": "Hunminjeongum.jpg",
@@ -887,6 +1020,20 @@
   "urheber": "Gustav Droysen · Public domain · Wikimedia Commons",
   "b": 632,
   "h": 420
+ },
+ "hansen": {
+  "quelle": "wiki:Gerhard Armauer Hansen",
+  "datei": "Gerhard_Henrik_Armauer_Hansen2.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 518
+ },
+ "harvey": {
+  "quelle": "wiki:William Harvey",
+  "datei": "Harvey_William_color.jpg",
+  "urheber": "Daniel Mytens · Public domain · Wikimedia Commons",
+  "b": 372,
+  "h": 414
  },
  "hastings": {
   "quelle": "wiki:Schlacht bei Hastings",
@@ -930,12 +1077,26 @@
   "b": 627,
   "h": 420
  },
+ "hesire": {
+  "quelle": "wiki:Hesire",
+  "datei": "Hesy-Ra_CG1426_c.jpg",
+  "urheber": "Hesy-Ra_CG1426.jpg : User:GDK : James Edward Quibell († 5… · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 555
+ },
  "hhrathaus": {
   "quelle": "Hamburg Rathausmarkt und Rathaus.jpg",
   "datei": "Hamburg Rathausmarkt und Rathaus.jpg",
   "urheber": "Arnoldius · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 420,
   "h": 420
+ },
+ "hildegard": {
+  "quelle": "wiki:Hildegard von Bingen",
+  "datei": "Hildegard_von_Bingen.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 614
  },
  "hillary": {
   "quelle": "Edmund Hillary and Tenzing Norgay.jpg",
@@ -993,6 +1154,13 @@
   "b": 541,
   "h": 420
  },
+ "insulin": {
+  "quelle": "wiki:Frederick Banting",
+  "datei": "Fredrick_banting.jpg",
+  "urheber": "Arthur Goss · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 553
+ },
  "iphone": {
   "quelle": "IPhone First Generation.jpg",
   "datei": "IPhone First Generation.jpg",
@@ -1020,6 +1188,13 @@
   "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
   "b": 536,
   "h": 335
+ },
+ "jenner": {
+  "quelle": "wiki:Edward Jenner",
+  "datei": "Edward_Jenner.jpg",
+  "urheber": "John Raphael Smith · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 531
  },
  "k2": {
   "quelle": "K2 2006b.jpg",
@@ -1119,6 +1294,13 @@
   "b": 570,
   "h": 420
  },
+ "koch": {
+  "quelle": "wiki:Robert Koch",
+  "datei": "Robert_Koch.jpg",
+  "urheber": "Wilhelm Fechner · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 521
+ },
  "koehlbrand": {
   "quelle": "Koehlbrandbruecke, WPAhoi, Hamburg (P1080547).jpg",
   "datei": "Koehlbrandbruecke, WPAhoi, Hamburg (P1080547).jpg",
@@ -1175,6 +1357,13 @@
   "b": 420,
   "h": 421
  },
+ "laennec": {
+  "quelle": "wiki:René Laënnec",
+  "datei": "Rene-Theophile-Hyacinthe_Laennec.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 581
+ },
  "laetoli": {
   "quelle": "wiki:Laetoli",
   "datei": "Laetoli.jpg",
@@ -1188,6 +1377,13 @@
   "urheber": "Giustino · CC BY 2.0 · Wikimedia Commons",
   "b": 560,
   "h": 420
+ },
+ "landsteiner": {
+  "quelle": "wiki:Karl Landsteiner",
+  "datei": "Karl_Landsteiner_nobel.jpg",
+  "urheber": "Bachrach Studios · Public domain · Wikimedia Commons",
+  "b": 280,
+  "h": 396
  },
  "lanseauxmeadows": {
   "quelle": "2022-08-27 01 Silhouette sculpture of Norsemen above L'Anse aux Meadows, NFL CAN.jpg",
@@ -1216,6 +1412,20 @@
   "urheber": "Public domain · Wikimedia Commons",
   "b": 558,
   "h": 420
+ },
+ "laveran": {
+  "quelle": "wiki:Alphonse Laveran",
+  "datei": "Charles_Laveran_nobel.jpg",
+  "urheber": "Laveran.jpg : Eugène Pirou (1841–1909) derivative work: M… · Public domain · Wikimedia Commons",
+  "b": 280,
+  "h": 396
+ },
+ "leeuwenhoek": {
+  "quelle": "wiki:Antoni van Leeuwenhoek",
+  "datei": "Anthonie_van_Leeuwenhoek_(1632-1723)._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg",
+  "urheber": "Jan Verkolje · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 498
  },
  "lego": {
   "quelle": "14-05-28-LEGO-by-RalfR-053.jpg",
@@ -1476,6 +1686,13 @@
   "b": 672,
   "h": 420
  },
+ "nightingale": {
+  "quelle": "wiki:Florence Nightingale",
+  "datei": "Florence_Nightingale_CDV_by_H_Lenthall.jpg",
+  "urheber": "H. Lenthall, London · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 552
+ },
  "nilquelle": {
   "quelle": "wiki:John Hanning Speke",
   "datei": "John_Hanning_Speke_(1827-64)_RMG_F8616_(cropped).jpg",
@@ -1609,12 +1826,33 @@
   "b": 420,
   "h": 598
  },
+ "papyrussmith": {
+  "quelle": "wiki:Papyrus Edwin Smith",
+  "datei": "Edwin_Smith_Papyrus_v2.jpg",
+  "urheber": "Jeff Dahl · Public domain · Wikimedia Commons",
+  "b": 548,
+  "h": 420
+ },
  "parthenon": {
   "quelle": "wiki:Parthenon",
   "datei": "Parthenon_(30276156187).jpg",
   "urheber": "Phanatic · CC BY-SA 2.0 · Wikimedia Commons",
   "b": 630,
   "h": 420
+ },
+ "pasteur": {
+  "quelle": "wiki:Louis Pasteur",
+  "datei": "Louis_Pasteur,_foto_av_Paul_Nadar,_Crisco_edit.jpg",
+  "urheber": "Paul Nadar · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 579
+ },
+ "pawlow": {
+  "quelle": "wiki:Iwan Petrowitsch Pawlow",
+  "datei": "Ivan_Pavlov_NLM3.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 613
  },
  "penicillin": {
   "quelle": "Penicillium notatum.jpg",
@@ -1672,6 +1910,13 @@
   "b": 420,
   "h": 560
  },
+ "polio": {
+  "quelle": "wiki:Jonas Salk",
+  "datei": "Jonas_Salk_1988.jpg",
+  "urheber": "CDC · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 500
+ },
  "pompeji": {
   "quelle": "Pompeii Forum & Mt. Vesuvius (9809458366).jpg",
   "datei": "Pompeii Forum & Mt. Vesuvius (9809458366).jpg",
@@ -1721,6 +1966,13 @@
   "b": 420,
   "h": 634
  },
+ "razi": {
+  "quelle": "wiki:Abu Bakr Muhammad ibn Zakariya ar-Razi",
+  "datei": "Zakariya_Razi_001.JPG",
+  "urheber": "Jacopo188 · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 582
+ },
  "reduktion": {
   "quelle": "Jesuit Ruins of Trinidad - Flickr - GregTheBusker.jpg",
   "datei": "Jesuit Ruins of Trinidad - Flickr - GregTheBusker.jpg",
@@ -1762,6 +2014,20 @@
   "urheber": "Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 420,
   "h": 672
+ },
+ "ross": {
+  "quelle": "wiki:Ronald Ross",
+  "datei": "Ronald_Ross.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 597
+ },
+ "rotkreuz": {
+  "quelle": "wiki:Henry Dunant",
+  "datei": "Jean_Henri_Dunant.jpg",
+  "urheber": "Time Life Pictures · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 564
  },
  "rutherford": {
   "quelle": "Ernest Rutherford LOC.jpg",
@@ -1805,6 +2071,13 @@
   "b": 420,
   "h": 521
  },
+ "schrittmacher": {
+  "quelle": "wiki:Herzschrittmacher",
+  "datei": "Pacemaker_GuidantMeridianSR.jpg",
+  "urheber": "J. Heuser JHeuser · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 459
+ },
  "schwarzesloch": {
   "quelle": "Black hole - Messier 87 crop max res.jpg",
   "datei": "Black hole - Messier 87 crop max res.jpg",
@@ -1818,6 +2091,13 @@
   "urheber": "Unbekannt Unknown · CC BY-SA 3.0 de · Wikimedia Commons",
   "b": 420,
   "h": 623
+ },
+ "semmelweis": {
+  "quelle": "wiki:Ignaz Semmelweis",
+  "datei": "Borsos_&_Doctor_Semmelweis_Ignác_cropped.jpg",
+  "urheber": "József Borsos / Albert Doctor · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 436
  },
  "shibam": {
   "quelle": "wiki:Schibam",
@@ -1874,6 +2154,13 @@
   "urheber": "Pumbaa80 · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 420
+ },
+ "snow": {
+  "quelle": "wiki:John Snow (Mediziner)",
+  "datei": "John_Snow.jpg",
+  "urheber": "Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 617
  },
  "sonnenblumen": {
   "quelle": "Vincent van Gogh - Sunflowers (1888, National Gallery London).jpg",
@@ -1978,6 +2265,13 @@
   "datei": "Surtsey eruption 1963.jpg",
   "urheber": "Howell Williams, NOAA · Public domain · Wikimedia Commons",
   "b": 633,
+  "h": 420
+ },
+ "sushruta": {
+  "quelle": "wiki:Sushruta",
+  "datei": "Shushrut_statue.jpg",
+  "urheber": "Alokprasad at en.wikipedia · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 560,
   "h": 420
  },
  "taipei101": {
@@ -2134,6 +2428,13 @@
   "b": 630,
   "h": 420
  },
+ "trota": {
+  "quelle": "wiki:Trota von Salerno",
+  "datei": "Trotula_of_Salerno.jpg",
+  "urheber": "Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 672
+ },
  "tulpen": {
   "quelle": "wiki:Tulpenmanie",
   "datei": "Tooneel_van_Flora_Handel_der_Floristen_in_Amsterdam_1637_(Tulip_mania).png",
@@ -2239,6 +2540,13 @@
   "b": 630,
   "h": 420
  },
+ "vesal": {
+  "quelle": "wiki:Andreas Vesalius",
+  "datei": "Vesalius_Fabrica_portrait.jpg",
+  "urheber": "Jan Stephan van Calcar zugeschrieben · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 583
+ },
  "vespa": {
   "quelle": "Vespa LXV 125ie.jpg",
   "datei": "Vespa LXV 125ie.jpg",
@@ -2252,6 +2560,13 @@
   "urheber": "Diego Delso · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 671,
   "h": 420
+ },
+ "vitaminc": {
+  "quelle": "wiki:Albert Szent-Györgyi",
+  "datei": "Szent-Györgyi_Albert,_Nobel-díjas_és_Kossuth-díjas_orvos,_biokémikus._Fortepan_74535.jpg",
+  "urheber": "FOTO:Fortepan — ID 74535 : Adományozó/Donor: Semmelweis E… · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 600
  },
  "vivaldi": {
   "quelle": "Antonio Vivaldi portrait.jpg",
@@ -2322,6 +2637,13 @@
   "urheber": "Peter Arnold · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 672,
   "h": 420
+ },
+ "weigl": {
+  "quelle": "wiki:Rudolf Weigl",
+  "datei": "Rudolf_Weigl_2.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 474
  },
  "welle": {
   "quelle": "Katsushika Hokusai - Thirty-Six Views of Mount Fuji- The Great Wave Off the Coast of Kanagawa - Google Art Project.jpg",
@@ -2434,6 +2756,13 @@
   "urheber": "Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 630,
   "h": 420
+ },
+ "zahnbuerste": {
+  "quelle": "wiki:Zahnbürste",
+  "datei": "IMG_Zähneputzen.jpg",
+  "urheber": "Mitumial · CC0 · Wikimedia Commons",
+  "b": 420,
+  "h": 523
  },
  "zauberfloete": {
   "quelle": "Karl Friedrich Schinkel Die Sternenhalle der Königin der Nacht Bühnenbild Zauberflöte Mozart.tif",
