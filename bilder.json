@@ -84,11 +84,11 @@
   "h": 531
  },
  "amref": {
-  "quelle": "wiki:Amref Health Africa",
-  "datei": "AMREF_Logo1.jpg",
-  "urheber": "Camille JOLIVET · CC BY-SA 4.0 · Wikimedia Commons",
-  "b": 220,
-  "h": 155
+  "quelle": "AMREF Flying Doctors 5Y-FDB at Wilson Airport (12406953134).jpg",
+  "datei": "AMREF Flying Doctors 5Y-FDB at Wilson Airport (12406953134).jpg",
+  "urheber": "Sebastian Kippe · CC BY 2.0 · Wikimedia Commons",
+  "b": 632,
+  "h": 420
  },
  "angelfalls": {
   "quelle": "Salto del Angel-Canaima-Venezuela18.JPG",
@@ -385,11 +385,11 @@
   "h": 420
  },
  "brille": {
-  "quelle": "wiki:Brille",
-  "datei": "Half_rim_glasses.JPG",
-  "urheber": "Victorrocha · CC BY-SA 3.0 · Wikimedia Commons",
-  "b": 672,
-  "h": 420
+  "quelle": "Conrad von Soest, 'Brillenapostel' (1403).jpg",
+  "datei": "Conrad von Soest, 'Brillenapostel' (1403).jpg",
+  "urheber": "Conrad von Soest · Public domain · Wikimedia Commons",
+  "b": 323,
+  "h": 377
  },
  "bruecke": {
   "quelle": "Ernst Ludwig Kirchner Brücke bei Wiesen.jpg",
@@ -1896,6 +1896,13 @@
   "b": 420,
   "h": 560
  },
+ "pflaster": {
+  "quelle": "Band-Aid close-up.jpg",
+  "datei": "Band-Aid close-up.jpg",
+  "urheber": "User:W0lfie · Public domain · Wikimedia Commons",
+  "b": 671,
+  "h": 420
+ },
  "phonograph": {
   "quelle": "Edison and phonograph edit2.jpg",
   "datei": "Edison and phonograph edit2.jpg",
@@ -1909,6 +1916,13 @@
   "urheber": "Raimond Spekking · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 420,
   "h": 560
+ },
+ "pockenende": {
+  "quelle": "Smallpox virus virions TEM PHIL 1849.JPG",
+  "datei": "Smallpox virus virions TEM PHIL 1849.JPG",
+  "urheber": "Content Providers(s): CDC/ Dr. Fred Murphy; Sylvia Whitfield · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 457
  },
  "polio": {
   "quelle": "wiki:Jonas Salk",
@@ -2758,11 +2772,18 @@
   "h": 420
  },
  "zahnbuerste": {
-  "quelle": "wiki:Zahnbürste",
-  "datei": "IMG_Zähneputzen.jpg",
-  "urheber": "Mitumial · CC0 · Wikimedia Commons",
-  "b": 420,
-  "h": 523
+  "quelle": "Toothbrush with ear spoon (ca. 1750).jpg",
+  "datei": "Toothbrush with ear spoon (ca. 1750).jpg",
+  "urheber": "Викидим · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 672,
+  "h": 420
+ },
+ "zahrawi": {
+  "quelle": "Al-zahrawi surgical tools.png",
+  "datei": "Al-zahrawi surgical tools.png",
+  "urheber": "Peter Argellata · Public domain · Wikimedia Commons",
+  "b": 251,
+  "h": 389
  },
  "zauberfloete": {
   "quelle": "Karl Friedrich Schinkel Die Sternenhalle der Königin der Nacht Bühnenbild Zauberflöte Mozart.tif",
