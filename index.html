@@ -246,7 +246,9 @@ const summ = ms => {
 let KARTEN = new Map();   // id → Karte
 let FAECHER = [];
 let S = lade("spiel", null);          // laufendes Spiel
-let E = Object.assign({ modus: "gemeinsam", ziel: 10, faecher: [], namen: ["", ""], anker: [], art: "zeit" }, lade("einstellungen", {}));
+let E = Object.assign({ modus: "gemeinsam", ziel: 10, faecher: [], namen: ["", ""], anker: [], art: "zeit", thema: "alle" }, lade("einstellungen", {}));
+/** Gewählte Fächer – „Nur Medizin“ geht vor die Fächerwahl. */
+const gewaehlteFaecher = () => E.thema === "medizin" ? ["Medizin"] : E.faecher;
 let geloescht = lade("geloescht", []);
 let verlauf = lade("verlauf", {});     // id → [Minuten seit 1970, wie oft falsch gelegt (netto)]
 let ansicht = S ? "spiel" : "start";
@@ -345,7 +347,7 @@ function sortiere(r) { r.sort((a, b) => karte(a).jahr - karte(b).jahr); }
 function punkte(p) { return p.reihe.filter(x => !x.anker).length; }
 
 function neuesSpiel() {
-  const faecher = E.faecher.length ? E.faecher : FAECHER;
+  const faecher = gewaehlteFaecher().length ? gewaehlteFaecher() : FAECHER;
   if (TV) return neuesSpielTV(faecher);
   const stapel = mischeNachVerlauf([...KARTEN.values()].filter(k => faecher.includes(k.fach) && !geloescht.includes(k.id)).map(k => k.id));
   const anker = E.anker.filter(a => a.titel.trim() && Number.isInteger(a.jahr))
@@ -640,8 +642,10 @@ function zeigeEnde() {
 
 function zeigeStart() {
   const alleF = !E.faecher.length;
+  const med = E.thema === "medizin";
   const weg = TV ? [] : geloescht;
-  const imSpiel = [...KARTEN.values()].filter(k => (alleF || E.faecher.includes(k.fach)) && !weg.includes(k.id));
+  const imSpiel = [...KARTEN.values()].filter(k => (med ? k.fach === "Medizin" : (alleF || E.faecher.includes(k.fach))) && !weg.includes(k.id));
+  const medOrte = [...KARTEN.values()].filter(k => k.fach === "Medizin" && k.land && k.lat != null).length;
   const anzahl = imSpiel.length;
   const nie = TV ? (B && B.frisch) : imSpiel.filter(k => !verlauf[k.id]).length;
   const raus = TV ? (B && B.geloescht) || 0 : geloescht.length;
@@ -655,6 +659,11 @@ function zeigeStart() {
         <button data-art="zeit" aria-pressed="${E.art !== "welt"}"><b>Zeitstrahl</b><span>Wann war das?</span></button>
         <button data-art="welt" aria-pressed="${E.art === "welt"}"><b>Weltkarte</b><span>In welchem Land war das?</span></button>
       </div>` : ""}
+      <h2 class="hand">Welches Thema?</h2>
+      <div class="wahl">
+        <button data-thema="alle" aria-pressed="${!med}"><b>Alles</b><span>alle Fächer gemischt</span></button>
+        <button data-thema="medizin" aria-pressed="${med}"><b>Nur Medizin</b><span>Ärzte, Heilmittel, Entdeckungen</span></button>
+      </div>
       <h2 class="hand">Wie spielt ihr?</h2>
       <div class="wahl">
         <button data-modus="gemeinsam" aria-pressed="${E.modus === "gemeinsam"}"><b>Gemeinsam</b><span>ein Zeitstrahl für alle</span></button>
@@ -669,12 +678,12 @@ function zeigeStart() {
         ${E.namen.length < 4 ? `<button class="link" id="mehr">+ noch jemand</button>` : ""}` : ""}
       <h2 class="hand">${TV && E.art === "welt" ? "Wie viele Karten pro Spieler?" : "Wie viele Karten bis zum Ziel?"}</h2>
       <div class="chips" id="ziel">${[5, 10, 15, 20].map(z => `<button data-z="${z}" aria-pressed="${E.ziel === z}">${z}</button>`).join("")}</div>
-      ${TV && E.art === "welt" ? `<p class="hinweis">${B && B.weltKarten ? B.weltKarten : "Alle"} Karten mit Ort im Spiel. Globus drehen und zoomen, dann das Land antippen.</p><div hidden>` : ""}
-      <h2 class="hand">Fächer</h2>
+      ${TV && E.art === "welt" ? `<p class="hinweis">${med ? medOrte : B && B.weltKarten ? B.weltKarten : "Alle"} Karten mit Ort im Spiel. Globus drehen und zoomen, dann das Land antippen.</p><div hidden>` : ""}
+      ${med ? "" : `<h2 class="hand">Fächer</h2>
       <div class="chips" id="faecher">
         <button data-f="" aria-pressed="${alleF}">Alle</button>
         ${FAECHER.map(f => `<button data-f="${esc(f)}" aria-pressed="${E.faecher.includes(f)}">${esc(f)}</button>`).join("")}
-      </div>
+      </div>`}
       <p class="hinweis">${anzahl} Karten im Spiel${nie != null ? `, ${nie} davon noch nie gespielt` : ""}${raus ? ` · ${raus} aussortiert <button class="link" id="zurueck">${TV ? "letzte zurückholen" : "alle zurückholen"}</button>` : ""}</p>
       <h2 class="hand">Ankerkarten</h2>
       <div class="zeilen" id="anker">${E.anker.map((a, i) => `
@@ -694,6 +703,7 @@ function zeigeStart() {
   const m = $("#main");
   m.querySelectorAll("[data-modus]").forEach(b => b.onclick = () => { E.modus = b.dataset.modus; sichern(); zeige(); });
   m.querySelectorAll("[data-art]").forEach(b => b.onclick = () => { E.art = b.dataset.art; sichern(); zeige(); });
+  m.querySelectorAll("[data-thema]").forEach(b => b.onclick = () => { E.thema = b.dataset.thema; sichern(); zeige(); });
   m.querySelectorAll("#ziel [data-z]").forEach(b => b.onclick = () => { E.ziel = +b.dataset.z; sichern(); zeige(); });
   m.querySelectorAll("#faecher [data-f]").forEach(b => b.onclick = () => {
     const f = b.dataset.f;
@@ -1046,7 +1056,7 @@ async function neuesSpielTV(faecher) {
   const anker = E.anker.filter(a => a.titel.trim() && Number.isInteger(a.jahr)).map(a => a.titel.trim().replace(/[|:]/g, "") + ":" + a.jahr).join("|");
   const welt = E.art === "welt";
   const q = new URLSearchParams({ modus: E.modus, spieler: namen.join("|"), anker: welt ? "" : anker, ziel: E.ziel,
-    faecher: E.faecher.length && !welt ? faecher.join("|") : "", art: welt ? "welt" : "zeit" });
+    faecher: gewaehlteFaecher().length && (!welt || E.thema === "medizin") ? faecher.join("|") : "", art: welt ? "welt" : "zeit" });
   const b = await frageBox("/schaukasten/neu?" + q.toString().replace(/\+/g, "%20"), true);
   if (!b) return melde("Der Fernseher antwortet gerade nicht.");
   zumEnde = false;

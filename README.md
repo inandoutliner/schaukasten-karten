@@ -54,7 +54,11 @@ Wertung: richtiges Land ★★★, sonst Abstand vom echten Ort zur Grenze des g
 
 - Länder: `globus.json` (178 Länder, vereinfacht aus [johan/world.geo.json](https://github.com/johan/world.geo.json), Unlicense, nach Natural Earth; deutsche Namen). Sehr kleine Inseln fehlen dort – solche Karten zählen fürs Land, zu dem sie gehören (Hawaii → USA, Osterinsel → Chile).
 - `welt.json` ist die ältere Plattkarte (Version 11) und wird nicht mehr gebraucht.
-- 202 Karten haben einen Ort in 135 Ländern. Titel neuer Globus-Karten verraten den Ort nicht.
+- 253 Karten haben einen Ort. Titel neuer Globus-Karten verraten den Ort nicht.
+
+## Nur Medizin
+
+Im Startbildschirm „Welches Thema?“ → „Nur Medizin“: beide Spiele (Zeitstrahl und Globus) nur mit Karten aus dem Fach „Medizin“ (54 Karten, alle mit Jahr und Ort).
 
 ## Vorgemerkt
 

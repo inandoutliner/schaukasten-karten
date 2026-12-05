@@ -15,7 +15,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 FAECHER = {"Weltgeschichte", "Bauen & Erfinden", "Hamburg", "Neuseeland", "Kunst", "Design",
-           "Musik", "Entdeckungen", "Bremen"}
+           "Musik", "Entdeckungen", "Bremen", "Medizin"}
 TEXT_MAX = 230
 TITEL_MAX = 46   # mehr passt nicht auf die kleine Karte im Zeitstrahl
 
