@@ -111,6 +111,13 @@
   "b": 525,
   "h": 420
  },
+ "aoraki": {
+  "quelle": "wiki:Aoraki/Mount Cook",
+  "datei": "Mt_Cook_LC0247.jpg",
+  "urheber": "Jörg Hempel · CC BY-SA 3.0 de · Wikimedia Commons",
+  "b": 420,
+  "h": 420
+ },
  "arecibo": {
   "quelle": "Arecibo Observatory Aerial View.jpg",
   "datei": "Arecibo Observatory Aerial View.jpg",
@@ -132,6 +139,13 @@
   "b": 420,
   "h": 631
  },
+ "artdeco": {
+  "quelle": "wiki:Napier (Neuseeland)",
+  "datei": "Napier_City_in_NZ_2017.svg",
+  "urheber": "Furfur · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 578
+ },
  "artemisinin": {
   "quelle": "wiki:Tu Youyou",
   "datei": "Tu_Youyou_5012-1-2015.jpg",
@@ -145,6 +159,13 @@
   "urheber": "Bayer · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 521
+ },
+ "atomfrei": {
+  "quelle": "wiki:David Lange",
+  "datei": "David_Lange_Posts_a_Letter.jpg",
+  "urheber": "Courtesy of Horowhenua Historical Society inc, Levin, New… · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 421
  },
  "atomium": {
   "quelle": "wiki:Atomium",
@@ -235,6 +256,13 @@
   "datei": "Prise_de_la_Bastille.jpg",
   "urheber": "Jean-Pierre Houël · Public domain · Wikimedia Commons",
   "b": 552,
+  "h": 420
+ },
+ "batten": {
+  "quelle": "wiki:Jean Batten",
+  "datei": "Jean_Batten's_Percival_Gull.jpg",
+  "urheber": "Die Autorenschaft wurde nicht in einer maschinell lesbare… · CC BY 2.5 · Wikimedia Commons",
+  "b": 560,
   "h": 420
  },
  "bauhaus": {
@@ -432,6 +460,13 @@
   "urheber": "Joi · CC-by 2.0 · Wikimedia Commons",
   "b": 420,
   "h": 632
+ },
+ "cablecar": {
+  "quelle": "wiki:Wellington Cable Car",
+  "datei": "WellingtonPanorama.jpg",
+  "urheber": "en:User:Dhum Dhum · Copyrighted free use · Wikimedia Commons",
+  "b": 339,
+  "h": 225
  },
  "caesar": {
   "quelle": "wiki:Gaius Iulius Caesar",
@@ -706,6 +741,13 @@
   "b": 630,
   "h": 420
  },
+ "elektrozaun": {
+  "quelle": "wiki:Elektrozaun",
+  "datei": "Gelbes_Hinweisschild_Achtung_Elektrozaun.JPG",
+  "urheber": "4028mdk09 · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 518,
+  "h": 420
+ },
  "elvis": {
   "quelle": "Elvis Presley Love Me Tender Publicity Photo, 1956.jpg",
   "datei": "Elvis Presley Love Me Tender Publicity Photo, 1956.jpg",
@@ -824,6 +866,13 @@
   "urheber": "Marion Halft · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 420,
   "h": 560
+ },
+ "franzjosef": {
+  "quelle": "wiki:Franz-Josef-Gletscher",
+  "datei": "Franz_Josef_glacier.JPG",
+  "urheber": "en:user:dramatic · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 446,
+  "h": 420
  },
  "frauenwahlrecht": {
   "quelle": "Mrs. K. W. Sheppard (cropped).jpg",
@@ -970,6 +1019,13 @@
   "datei": "Gutenberg Bible, New York Public Library, USA. Pic 01.jpg",
   "urheber": "Joshua Keller · CC BY 2.0 · Wikimedia Commons",
   "b": 630,
+  "h": 420
+ },
+ "haastadler": {
+  "quelle": "wiki:Haastadler",
+  "datei": "Giant_Haasts_eagle_attacking_New_Zealand_moa.jpg",
+  "urheber": "John Megahan · CC BY 2.5 · Wikimedia Commons",
+  "b": 524,
   "h": 420
  },
  "hafen": {
@@ -1133,6 +1189,13 @@
   "b": 630,
   "h": 420
  },
+ "hymne": {
+  "quelle": "wiki:God Defend New Zealand",
+  "datei": "God_Defend_New_Zealand_(Aotearoa)_Sheet_Music.svg",
+  "urheber": "theFIZZYnator · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 522,
+  "h": 420
+ },
  "ibnbattuta": {
   "quelle": "Tangier Medina (39929539205).jpg",
   "datei": "Tangier Medina (39929539205).jpg",
@@ -1160,6 +1223,13 @@
   "urheber": "Arthur Goss · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 553
+ },
+ "interislander": {
+  "quelle": "wiki:Interislander",
+  "datei": "Cookstraitferry.jpg",
+  "urheber": "James Dignan · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 577,
+  "h": 361
  },
  "iphone": {
   "quelle": "IPhone First Generation.jpg",
@@ -1196,6 +1266,13 @@
   "b": 420,
   "h": 531
  },
+ "jetboot": {
+  "quelle": "wiki:Jetboot",
+  "datei": "Shotover_Jet,_Jet_Boating_the_Shotover_River_Canyons,_Queenstown,_New_Zealand.jpg",
+  "urheber": "Alex Proimos from Sydney, Australia · CC BY 2.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 560
+ },
  "k2": {
   "quelle": "K2 2006b.jpg",
   "datei": "K2 2006b.jpg",
@@ -1216,6 +1293,20 @@
   "urheber": "Bill Cameron · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 672,
   "h": 420
+ },
+ "kakapo": {
+  "quelle": "wiki:Kakapo",
+  "datei": "Strigops_habroptilus_1.jpg",
+  "urheber": "Mnolf · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
+ },
+ "kamate": {
+  "quelle": "wiki:Te Rauparaha",
+  "datei": "Te_Raparaha,_chief_of_the_Kawias,_watercolour_by_R._Hall,_c._1840s.jpg",
+  "urheber": "Hall, R, fl 1840s · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 652
  },
  "kanaltunnel": {
   "quelle": "wiki:Eurotunnel",
@@ -1448,6 +1539,13 @@
   "b": 420,
   "h": 630
  },
+ "lindauer": {
+  "quelle": "wiki:Gottfried Lindauer",
+  "datei": "Gottfried_Bohumir_Lindauer_self_portrait.jpg",
+  "urheber": "Gottfried Lindauer · Public domain · Wikimedia Commons",
+  "b": 260,
+  "h": 321
+ },
  "lissabon": {
   "quelle": "Earthquake at Lisbon.jpg",
   "datei": "Earthquake at Lisbon.jpg",
@@ -1461,6 +1559,13 @@
   "urheber": "Squelle · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 523,
   "h": 420
+ },
+ "lorde": {
+  "quelle": "wiki:Lorde",
+  "datei": "Lorde_Glasto2025-9_(cropped).jpg",
+  "urheber": "Raph_PH · CC BY 4.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 560
  },
  "lucy": {
   "quelle": "Lucy Skeleton.jpg",
@@ -1511,6 +1616,13 @@
   "b": 420,
   "h": 543
  },
+ "mansfield": {
+  "quelle": "wiki:Katherine Mansfield",
+  "datei": "Katherinemansfield.jpg",
+  "urheber": "Charlotte Mary Pickthall, 1887-1966 · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 672
+ },
  "maori": {
   "quelle": "Te Paranihi - Māori waka taua (war canoe) from the Otago Museum 01.jpg",
   "datei": "Te Paranihi - Māori waka taua (war canoe) from the Otago Museum 01.jpg",
@@ -1531,6 +1643,13 @@
   "urheber": "Ralf Roletschek ( talk ) – Fahrradtechnik auf fahrradmont… · FAL · Wikimedia Commons",
   "b": 632,
   "h": 420
+ },
+ "marsden": {
+  "quelle": "wiki:Samuel Marsden",
+  "datei": "Samuel_marsden.jpg",
+  "urheber": "Artist not credited · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 534
  },
  "mauerchina": {
   "quelle": "Great Wall of China July 2006.JPG",
@@ -1566,6 +1685,13 @@
   "urheber": "Thomas Wolf , www.foto-tw.de · CC BY-SA 3.0 de · Wikimedia Commons",
   "b": 420,
   "h": 672
+ },
+ "milford": {
+  "quelle": "wiki:Milford Track",
+  "datei": "MilfordTrack02.jpg",
+  "urheber": "Wuhte · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 633,
+  "h": 420
  },
  "moa": {
   "quelle": "Moa Heinrich Harder.jpg",
@@ -1621,6 +1747,13 @@
   "datei": "Antonov_An-225_with_Buran_at_Le_Bourget_1989_Manteufel.jpg",
   "urheber": "Ralf Manteufel · GFDL 1.2 · Wikimedia Commons",
   "b": 631,
+  "h": 420
+ },
+ "munro": {
+  "quelle": "wiki:Burt Munro",
+  "datei": "1920_Indian_Scout_Land_Speed_Record_Motorcycle_(14605496828).jpg",
+  "urheber": "Sicnag · CC BY 2.0 · Wikimedia Commons",
+  "b": 630,
   "h": 420
  },
  "nachtwache": {
@@ -1853,6 +1986,13 @@
   "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 613
+ },
+ "pearse": {
+  "quelle": "wiki:Richard Pearse",
+  "datei": "Richard_Pearse_1903.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 274,
+  "h": 365
  },
  "penicillin": {
   "quelle": "Penicillium notatum.jpg",
@@ -2106,6 +2246,13 @@
   "b": 420,
   "h": 623
  },
+ "scottbase": {
+  "quelle": "wiki:Scott Base",
+  "datei": "Scott_Base_from_air.jpg",
+  "urheber": "David Saul · Public domain · Wikimedia Commons",
+  "b": 560,
+  "h": 420
+ },
  "semmelweis": {
   "quelle": "wiki:Ignaz Semmelweis",
   "datei": "Borsos_&_Doctor_Semmelweis_Ignác_cropped.jpg",
@@ -2124,6 +2271,13 @@
   "quelle": "wiki:Shinkansen",
   "datei": "JR_East_Shinkansen_lineup_at_Niigata_Depot_200910.jpg",
   "urheber": "DAMASA · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
+ "shrek": {
+  "quelle": "wiki:Shrek (Schaf)",
+  "datei": "Shrek_the_Sheep,_Tarras.jpg",
+  "urheber": "John Abel · CC BY-SA 2.0 · Wikimedia Commons",
   "b": 630,
   "h": 420
  },
@@ -2225,6 +2379,13 @@
   "b": 350,
   "h": 560
  },
+ "steinkreis": {
+  "quelle": "wiki:Stonehenge Aotearoa",
+  "datei": "StonehengeAotearoa.JPG",
+  "urheber": "Der ursprünglich hochladende Benutzer war Adzze in der Wi… · CC BY-SA 2.5 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
+ },
  "stillenacht": {
   "quelle": "Chapel2.jpg",
   "datei": "Chapel2.jpg",
@@ -2300,6 +2461,13 @@
   "datei": "Taj Mahal, Agra, India edit3.jpg",
   "urheber": "Taj_Mahal,_Agra,_India_edit2.jpg : Yann ; edited by King … · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 607,
+  "h": 420
+ },
+ "takahe": {
+  "quelle": "wiki:Takahe",
+  "datei": "Takahe3.jpg",
+  "urheber": "M. Falk · Public domain · Wikimedia Commons",
+  "b": 582,
   "h": 420
  },
  "tango": {
@@ -2603,6 +2771,13 @@
   "b": 600,
   "h": 420
  },
+ "waitomo": {
+  "quelle": "wiki:Waitomo Caves",
+  "datei": "Waitomo_Cave_Entrance_n.jpg",
+  "urheber": "CC BY 2.5 · Wikimedia Commons",
+  "b": 632,
+  "h": 420
+ },
  "walkman": {
   "quelle": "Original Sony Walkman TPS-L2.JPG",
   "datei": "Original Sony Walkman TPS-L2.JPG",
@@ -2797,6 +2972,13 @@
   "datei": "Rubik's cube resolved, solo.svg",
   "urheber": "User:Cbuckley · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 420,
+  "h": 420
+ },
+ "zorb": {
+  "quelle": "wiki:Zorbing",
+  "datei": "Zorbing.jpg",
+  "urheber": "CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 560,
   "h": 420
  }
 }
