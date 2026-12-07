@@ -20,6 +20,20 @@
   "b": 630,
   "h": 420
  },
+ "adventskalender": {
+  "quelle": "wiki:Adventskalender",
+  "datei": "Richard_Ernst_Kepler_-_Im_Lande_des_Christkinds.jpg",
+  "urheber": "Richard Ernst Kepler · Public domain · Wikimedia Commons",
+  "b": 566,
+  "h": 420
+ },
+ "adventskranz": {
+  "quelle": "wiki:Johann Hinrich Wichern",
+  "datei": "Johann_Hinrich_Wichern.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 584
+ },
  "aether": {
   "quelle": "wiki:William Thomas Green Morton",
   "datei": "WilliamMorton.jpg",
@@ -517,6 +531,13 @@
   "b": 574,
   "h": 420
  },
+ "bucketfountain": {
+  "quelle": "Bucket Fountain, 2020.png",
+  "datei": "Bucket Fountain, 2020.png",
+  "urheber": "Aubernas · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 560
+ },
  "buenavista": {
   "quelle": "wiki:Buena Vista Social Club",
   "datei": "ZMF_2015_Buena_Vista_Social_Club_Orchestra_IMGP9357.jpg",
@@ -798,11 +819,11 @@
   "h": 420
  },
  "dollar": {
-  "quelle": "wiki:Neuseeland-Dollar",
-  "datei": "100Neuseeland-Dollar_vorderseite.jpg",
-  "urheber": "nicht angegeben · Bild-frei · Wikimedia Commons",
-  "b": 256,
-  "h": 160
+  "quelle": "Coin set (AM 1967.188.1.8-4).jpg",
+  "datei": "Coin set (AM 1967.188.1.8-4).jpg",
+  "urheber": "Royal Mint; Arnold Machin; James Berry; New Zealand Treasury · CC BY 4.0 · Wikimedia Commons",
+  "b": 671,
+  "h": 420
  },
  "donauwalzer": {
   "quelle": "wiki:An der schönen blauen Donau",
@@ -851,6 +872,13 @@
   "datei": "TSS_Earnslaw_(backside).jpg",
   "urheber": "Ulrich Lange, Bochum, Germany · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 560,
+  "h": 420
+ },
+ "earthrise": {
+  "quelle": "wiki:Earthrise",
+  "datei": "NASA-Apollo8-Dec24-Earthrise.jpg",
+  "urheber": "NASA/Bill Anders · Public domain · Wikimedia Commons",
+  "b": 420,
   "h": 420
  },
  "ebola": {
@@ -1041,6 +1069,13 @@
   "urheber": "Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 630,
   "h": 420
+ },
+ "flagge": {
+  "quelle": "Kyle Lockwood, New Zealand Silver Fern Flag designer portrait.jpg",
+  "datei": "Kyle Lockwood, New Zealand Silver Fern Flag designer portrait.jpg",
+  "urheber": "Nick Servian · CC BY 4.0 · Wikimedia Commons",
+  "b": 506,
+  "h": 388
  },
  "flughafen": {
   "quelle": "wiki:Flughafen Hamburg",
@@ -1588,6 +1623,13 @@
   "b": 420,
   "h": 560
  },
+ "jinglebells": {
+  "quelle": "wiki:Jingle Bells",
+  "datei": "Schlittenpferde.jpg",
+  "urheber": "-- Xocolatl 15:25, 10 February 2008 (UTC) · Public domain · Wikimedia Commons",
+  "b": 560,
+  "h": 420
+ },
  "k2": {
   "quelle": "K2 2006b.jpg",
   "datei": "K2 2006b.jpg",
@@ -2085,6 +2127,13 @@
   "b": 420,
   "h": 560
  },
+ "meerjungfrau": {
+  "quelle": "The Little Mermaid home.jpg",
+  "datei": "The Little Mermaid home.jpg",
+  "urheber": "klndonnelly · CC BY 2.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
  "meroe": {
   "quelle": "wiki:Meroe",
   "datei": "Sudan_Meroe_Pyramids_30sep2005_2.jpg",
@@ -2147,6 +2196,13 @@
   "urheber": "Piet Mondrian · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 428
+ },
+ "monopoly": {
+  "quelle": "Monopoly board game.jpg",
+  "datei": "Monopoly board game.jpg",
+  "urheber": "Yahya · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
  },
  "moog": {
   "quelle": "1st commercial Moog synthesizer (1964, commissioned by the Alwin Nikolai Dance Theater of NY) @ Stearns Collection (Stearns 2035), University of Michigan.jpg",
@@ -3065,6 +3121,13 @@
   "b": 633,
   "h": 420
  },
+ "tannenbaum": {
+  "quelle": "wiki:O Tannenbaum",
+  "datei": "Abies_alba1.jpg",
+  "urheber": "CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 560
+ },
  "tarawera": {
   "quelle": "Inside the Tarawera rift.jpg",
   "datei": "Inside the Tarawera rift.jpg",
@@ -3512,6 +3575,13 @@
   "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 474
+ },
+ "weihnachtsfrieden": {
+  "quelle": "wiki:Weihnachtsfrieden (Erster Weltkrieg)",
+  "datei": "Christmas_Truce_1914_IWM_Q_50719.jpg",
+  "urheber": "Harold Burge Robson · Public domain · Wikimedia Commons",
+  "b": 672,
+  "h": 420
  },
  "weihnachtskarte": {
   "quelle": "wiki:Weihnachtskarte",
