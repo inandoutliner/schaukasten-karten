@@ -97,6 +97,13 @@
   "b": 651,
   "h": 420
  },
+ "ampel": {
+  "quelle": "wiki:Ampel",
+  "datei": "Led_traffic_lights.jpg",
+  "urheber": "Petey21 · Public domain · Wikimedia Commons",
+  "b": 560,
+  "h": 420
+ },
  "ampelmann": {
   "quelle": "20241025-Berlin-Ampelmännchen-3.jpg",
   "datei": "20241025-Berlin-Ampelmännchen-3.jpg",
@@ -305,6 +312,13 @@
   "datei": "Prise_de_la_Bastille.jpg",
   "urheber": "Jean-Pierre Houël · Public domain · Wikimedia Commons",
   "b": 552,
+  "h": 420
+ },
+ "bathhouse": {
+  "quelle": "Rotorua Bath House reflecting in pond.jpg",
+  "datei": "Rotorua Bath House reflecting in pond.jpg",
+  "urheber": "Pseudopanax at en.wikipedia · Public domain · Wikimedia Commons",
+  "b": 560,
   "h": 420
  },
  "batten": {
@@ -532,10 +546,10 @@
   "h": 632
  },
  "buzzybee": {
-  "quelle": "Busy buzzy bee (19187826754).jpg",
-  "datei": "Busy buzzy bee (19187826754).jpg",
-  "urheber": "Holly Victoria Norval · CC BY 2.0 · Wikimedia Commons",
-  "b": 606,
+  "quelle": "2024 Dunedin Santa Parade buzzy bee.jpg",
+  "datei": "2024 Dunedin Santa Parade buzzy bee.jpg",
+  "urheber": "DrThneed · CC BY 4.0 · Wikimedia Commons",
+  "b": 560,
   "h": 420
  },
  "cablecar": {
@@ -558,6 +572,13 @@
   "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
   "b": 375,
   "h": 469
+ },
+ "castlepoint": {
+  "quelle": "Castlepoint Lighthouse.jpg",
+  "datei": "Castlepoint Lighthouse.jpg",
+  "urheber": "Karora · Public domain · Wikimedia Commons",
+  "b": 633,
+  "h": 420
  },
  "cd": {
   "quelle": "CD autolev crop new.jpg",
@@ -776,6 +797,13 @@
   "b": 620,
   "h": 420
  },
+ "draisine": {
+  "quelle": "Draisine or Laufmaschine, around 1820. Archetype of the Bicycle. Pic 01.jpg",
+  "datei": "Draisine or Laufmaschine, around 1820. Archetype of the Bicycle. Pic 01.jpg",
+  "urheber": "Gun Powder Ma · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
+ },
  "dschingis": {
   "quelle": "wiki:Dschingis Khan",
   "datei": "YuanEmperorAlbumGenghisPortrait.jpg",
@@ -881,6 +909,13 @@
   "b": 269,
   "h": 170
  },
+ "ente": {
+  "quelle": "wiki:Citroën 2CV",
+  "datei": "Paris_-_Bonhams_2013_-_Citroën_2CV_A_-_1950_-_002.jpg",
+  "urheber": "Thesupermat · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
  "eratosthenes": {
   "quelle": "Mappa di Eratostene.png",
   "datei": "Mappa di Eratostene.png",
@@ -908,6 +943,13 @@
   "urheber": "Avij ( Diskussion · Beiträge ) · Public domain · Wikimedia Commons",
   "b": 560,
   "h": 420
+ },
+ "eurovision": {
+  "quelle": "wiki:Eurovision Song Contest 1956",
+  "datei": "ESC_1956_logo.svg",
+  "urheber": "Original: Europäische Rundfunkunion , Radiotelevisione Sv… · Public domain · Wikimedia Commons",
+  "b": 660,
+  "h": 413
  },
  "feldhase": {
   "quelle": "Albrecht Dürer - Hare, 1502 - Google Art Project.jpg",
@@ -1126,6 +1168,13 @@
   "b": 489,
   "h": 306
  },
+ "grimm": {
+  "quelle": "wiki:Kinder- und Hausmärchen",
+  "datei": "Grimm's_Kinder-_und_Hausmärchen,_Erster_Theil_(1812).cover.jpg",
+  "urheber": "Public domain · Wikimedia Commons",
+  "b": 239,
+  "h": 307
+ },
  "grosssimbabwe": {
   "quelle": "wiki:Great Zimbabwe",
   "datei": "Great-Zimbabwe-2.jpg",
@@ -1322,6 +1371,13 @@
   "b": 630,
   "h": 420
  },
+ "homertunnel": {
+  "quelle": "wiki:Homer Tunnel",
+  "datei": "Homer_tunnel_east.jpg",
+  "urheber": "Mikedux in der Wikipedia auf Englisch · Public domain · Wikimedia Commons",
+  "b": 550,
+  "h": 413
+ },
  "honeheke": {
   "quelle": "wiki:Hone Heke",
   "datei": "HoneHeke1845.jpg",
@@ -1357,6 +1413,13 @@
   "b": 420,
   "h": 630
  },
+ "hundertwasser": {
+  "quelle": "Hundertwasser Toilets - Outside 2023.jpg",
+  "datei": "Hundertwasser Toilets - Outside 2023.jpg",
+  "urheber": "Saycheeselouise · CC BY 4.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 560
+ },
  "hymne": {
   "quelle": "Thomas Bracken, 1882.jpg",
   "datei": "Thomas Bracken, 1882.jpg",
@@ -1372,11 +1435,11 @@
   "h": 420
  },
  "ikea": {
-  "quelle": "wiki:IKEA",
-  "datei": "Ikea_logo.svg",
-  "urheber": "IKEA International Group · Public domain · Wikimedia Commons",
-  "b": 614,
-  "h": 384
+  "quelle": "Flat pack furniture.jpg",
+  "datei": "Flat pack furniture.jpg",
+  "urheber": "Danaildanail · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 672,
+  "h": 420
  },
  "iloveny": {
   "quelle": "I Love New York.svg",
@@ -1434,12 +1497,26 @@
   "b": 560,
   "h": 420
  },
+ "jandals": {
+  "quelle": "wiki:Zehensandale",
+  "datei": "Nikko_black_sandal.jpg",
+  "urheber": "Geoffreyrabbit · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
+ },
  "jazz": {
   "quelle": "ODJBcard.JPG",
   "datei": "ODJBcard.JPG",
   "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
   "b": 536,
   "h": 335
+ },
+ "jeans": {
+  "quelle": "wiki:Levi Strauss",
+  "datei": "Levi_Strauss.gif",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 370,
+  "h": 481
  },
  "jenner": {
   "quelle": "wiki:Edward Jenner",
@@ -1540,8 +1617,8 @@
   "h": 616
  },
  "kellytarlton": {
-  "quelle": "wiki:Kelly Tarlton’s Sea Life Aquarium",
-  "datei": "Kelly_Tarlton's_Entrance_And_Shark_Bus.jpg",
+  "quelle": "Aquarium Tunnels, Kelly Tarlton Aquarium.jpg",
+  "datei": "Aquarium Tunnels, Kelly Tarlton Aquarium.jpg",
   "urheber": "Ingolfson · Public domain · Wikimedia Commons",
   "b": 560,
   "h": 420
@@ -1665,6 +1742,13 @@
   "b": 420,
   "h": 421
  },
+ "ladyknox": {
+  "quelle": "wiki:Lady Knox Geyser",
+  "datei": "Lady_Knox_Geyser_Wai-o-tapu.-.jpg",
+  "urheber": "PIERRE ANDRE LECLERCQ · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 560
+ },
  "laennec": {
   "quelle": "wiki:René Laënnec",
   "datei": "Rene-Theophile-Hyacinthe_Laennec.jpg",
@@ -1778,11 +1862,11 @@
   "h": 420
  },
  "locomotion": {
-  "quelle": "wiki:Stockton and Darlington Railway",
-  "datei": "Stockton_and_Darlington_seal.jpg",
-  "urheber": "Autor/-in unbekannt Unknown author Uncredited image of a … · Public domain · Wikimedia Commons",
-  "b": 420,
-  "h": 426
+  "quelle": "Locomotion No. 1..jpg",
+  "datei": "Locomotion No. 1..jpg",
+  "urheber": "Chris55 · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 566,
+  "h": 420
  },
  "lorde": {
   "quelle": "wiki:Lorde",
@@ -1909,6 +1993,13 @@
   "urheber": "Public domain · Wikimedia Commons",
   "b": 647,
   "h": 420
+ },
+ "mcindoe": {
+  "quelle": "McIndoe statue, East Grinstead.jpg",
+  "datei": "McIndoe statue, East Grinstead.jpg",
+  "urheber": "Poliphilo · CC0 · Wikimedia Commons",
+  "b": 420,
+  "h": 560
  },
  "meroe": {
   "quelle": "wiki:Meroe",
@@ -2211,6 +2302,13 @@
   "b": 624,
   "h": 420
  },
+ "pania": {
+  "quelle": "Napier Pania of The Reef.jpg",
+  "datei": "Napier Pania of The Reef.jpg",
+  "urheber": "Pierre André Leclercq · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 560
+ },
  "pantheon": {
   "quelle": "wiki:Pantheon (Rom)",
   "datei": "Pantheon_Rom_1_cropped.jpg",
@@ -2330,6 +2428,13 @@
   "b": 420,
   "h": 529
  },
+ "pinguine": {
+  "quelle": "wiki:Zwergpinguin",
+  "datei": "Blue_Penguin_Kapiti.jpg",
+  "urheber": "Duncan Wright · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
  "pippi": {
   "quelle": "wiki:Pippi Langstrumpf",
   "datei": "Pippi_Langkous_in_Nederland_1.jpg",
@@ -2357,6 +2462,13 @@
   "urheber": "Unknown, From: Semi-centennial volume of the American Ped… · CC BY 4.0 · Wikimedia Commons",
   "b": 420,
   "h": 643
+ },
+ "pluto": {
+  "quelle": "wiki:Clyde Tombaugh",
+  "datei": "Clyde_W._Tombaugh.jpeg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 548
  },
  "pockenende": {
   "quelle": "Smallpox virus virions TEM PHIL 1849.JPG",
@@ -2919,11 +3031,11 @@
   "h": 563
  },
  "tetrapak": {
-  "quelle": "wiki:Tetra Pak",
-  "datei": "TetraPak-Logo_DE.svg",
-  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "quelle": "Tetra Pak Housewife with Tetra Classic 1950s.jpg",
+  "datei": "Tetra Pak Housewife with Tetra Classic 1950s.jpg",
+  "urheber": "Tetra Pak · CC BY-SA 2.0 · Wikimedia Commons",
   "b": 420,
-  "h": 420
+  "h": 574
  },
  "thonet14": {
   "quelle": "Thonet-modell 4KJ.jpg",
@@ -2979,6 +3091,13 @@
   "datei": "Sahelanthropus_tchadensis_-_TM_266-01-060-1.jpg",
   "urheber": "Didier Descouens · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 498,
+  "h": 420
+ },
+ "tourdefrance": {
+  "quelle": "wiki:Tour de France 1903",
+  "datei": "Tour_de_France_1904_map-fr.svg",
+  "urheber": "Tour_de_France_1904.png : * France_blank.png : Sting deri… · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 420,
   "h": 420
  },
  "transsib": {
@@ -3191,6 +3310,13 @@
   "b": 420,
   "h": 560
  },
+ "wassermusik": {
+  "quelle": "wiki:Wassermusik (Händel)",
+  "datei": "GeorgIvonGroßbritannienGeorgFriedrichHaendelHamman.jpg",
+  "urheber": "Edouard Jean Conrad Hamman · Public domain · Wikimedia Commons",
+  "b": 521,
+  "h": 420
+ },
  "wasserpuppen": {
   "quelle": "wiki:Wasserpuppentheater",
   "datei": "Thang_Long_Water_Puppet_Theatre2.JPG",
@@ -3289,12 +3415,26 @@
   "b": 630,
   "h": 420
  },
+ "wiffen": {
+  "quelle": "Reconstruction of Joan Wiffen's Theropod.png",
+  "datei": "Reconstruction of Joan Wiffen's Theropod.png",
+  "urheber": "Joel Field · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 596,
+  "h": 420
+ },
  "willendorf": {
   "quelle": "wiki:Venus von Willendorf",
   "datei": "Willendorf-Venus-1468.jpg",
   "urheber": "Don Hitchcock · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 420,
   "h": 667
+ },
+ "winterspiele": {
+  "quelle": "wiki:Olympische Winterspiele 1924",
+  "datei": "1924WOlympicPoster.jpg",
+  "urheber": "Auguste Philippe Matisse · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 595
  },
  "wm1930": {
   "quelle": "wiki:Fußball-Weltmeisterschaft 1930",
