@@ -797,6 +797,13 @@
   "b": 268,
   "h": 168
  },
+ "dishdrawer": {
+  "quelle": "DishDrawers.jpg",
+  "datei": "DishDrawers.jpg",
+  "urheber": "Kowloonese at en.wikipedia · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 560
+ },
  "dmanissi": {
   "quelle": "Dmanisi skull 1.8 MYA front.jpg",
   "datei": "Dmanisi skull 1.8 MYA front.jpg",
@@ -991,6 +998,13 @@
   "datei": "1903 Baku Oil Wells.jpg",
   "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
   "b": 652,
+  "h": 420
+ },
+ "ersteschafe": {
+  "quelle": "John Webber - Ship Cove, Queen Charlotte Sound - cropped.jpg",
+  "datei": "John Webber - Ship Cove, Queen Charlotte Sound - cropped.jpg",
+  "urheber": "Johann Wäber · Public domain · Wikimedia Commons",
+  "b": 546,
   "h": 420
  },
  "erxleben": {
@@ -1398,6 +1412,13 @@
   "urheber": "Robert Krewaldt, Kaiserplatz 16, Bonn · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 549
+ },
+ "herzklappe": {
+  "quelle": "wiki:Herzklappe",
+  "datei": "Blausen_0469_HeartValves.png",
+  "urheber": "BruceBlaus . When using this image in external sources it… · CC BY 3.0 · Wikimedia Commons",
+  "b": 300,
+  "h": 480
  },
  "herztransplantation": {
   "quelle": "Groote Schuur Hospital.jpg",
@@ -1945,6 +1966,13 @@
   "b": 420,
   "h": 630
  },
+ "lichterbaum": {
+  "quelle": "White Christmas Tree Lights at Night.jpg",
+  "datei": "White Christmas Tree Lights at Night.jpg",
+  "urheber": "http://www.photos-public-domain.com/ · CC0 · Wikimedia Commons",
+  "b": 420,
+  "h": 560
+ },
  "lindauer": {
   "quelle": "wiki:Gottfried Lindauer",
   "datei": "Gottfried_Bohumir_Lindauer_self_portrait.jpg",
@@ -2128,9 +2156,9 @@
   "h": 560
  },
  "meerjungfrau": {
-  "quelle": "The Little Mermaid home.jpg",
-  "datei": "The Little Mermaid home.jpg",
-  "urheber": "klndonnelly · CC BY 2.0 · Wikimedia Commons",
+  "quelle": "Expo 2010 Denmark Pavilion- Little Mermaid Statue from Copenhagen Harbor 01.jpg",
+  "datei": "Expo 2010 Denmark Pavilion- Little Mermaid Statue from Copenhagen Harbor 01.jpg",
+  "urheber": "Gary Todd · CC0 · Wikimedia Commons",
   "b": 630,
   "h": 420
  },
@@ -2666,6 +2694,13 @@
   "b": 542,
   "h": 420
  },
+ "puzzlingworld": {
+  "quelle": "Puzzle tower at Puzzling World, Wanaka (4264965812).jpg",
+  "datei": "Puzzle tower at Puzzling World, Wanaka (4264965812).jpg",
+  "urheber": "Rexness · CC BY-SA 2.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
  "qin": {
   "quelle": "wiki:Qin Shihuangdi",
   "datei": "Jingkeciqinwang.png",
@@ -2771,6 +2806,13 @@
   "b": 634,
   "h": 420
  },
+ "rudolph": {
+  "quelle": "20070818-0001-strolling reindeer.jpg",
+  "datei": "20070818-0001-strolling reindeer.jpg",
+  "urheber": "Alexandre Buisse ( Nattfodd ) · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 632,
+  "h": 420
+ },
  "rugbywm": {
   "quelle": "wiki:Rugby-Union-Weltmeisterschaft 1987",
   "datei": "Rugby_World_Cup_Trophy.JPG",
@@ -2811,6 +2853,13 @@
   "datei": "A Saxophone.jpg",
   "urheber": "Sally V · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 630,
+  "h": 420
+ },
+ "schafe22": {
+  "quelle": "Mid range view of a flock of sheep (AM 81325-1).jpg",
+  "datei": "Mid range view of a flock of sheep (AM 81325-1).jpg",
+  "urheber": "Collins, Tudor Washington, 1898-1970, photographer · CC BY 4.0 · Wikimedia Commons",
+  "b": 560,
   "h": 420
  },
  "schaffer": {
@@ -3590,6 +3639,13 @@
   "b": 660,
   "h": 420
  },
+ "weisserkiwi": {
+  "quelle": "White Kiwi (57248330).jpeg",
+  "datei": "White Kiwi (57248330).jpeg",
+  "urheber": "Michael Welsh · CC BY 3.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 630
+ },
  "welle": {
   "quelle": "Katsushika Hokusai - Thirty-Six Views of Mount Fuji- The Great Wave Off the Coast of Kanagawa - Google Art Project.jpg",
   "datei": "Katsushika Hokusai - Thirty-Six Views of Mount Fuji- The Great Wave Off the Coast of Kanagawa - Google Art Project.jpg",
@@ -3750,6 +3806,13 @@
   "urheber": "Judi Lapsley Miller · CC BY 4.0 · Wikimedia Commons",
   "b": 630,
   "h": 420
+ },
+ "zealandiakontinent": {
+  "quelle": "Zealandia, topographic map.jpg",
+  "datei": "Zealandia, topographic map.jpg",
+  "urheber": "Ulrich Lange, Bochum, Germany · CC0 · Wikimedia Commons",
+  "b": 420,
+  "h": 476
  },
  "zoo": {
   "quelle": "wiki:Wellington Zoo",
