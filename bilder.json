@@ -139,6 +139,20 @@
   "b": 420,
   "h": 420
  },
+ "archaeopteryx": {
+  "quelle": "wiki:Archaeopteryx",
+  "datei": "Archaeopteryx_lithographica_paris.JPG",
+  "urheber": "LadyofHats · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 558
+ },
+ "ardern": {
+  "quelle": "wiki:Jacinda Ardern",
+  "datei": "Jacinda_Ardern_May_2022.jpg",
+  "urheber": "Office of the Vice President of the United States · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 548
+ },
  "arecibo": {
   "quelle": "Arecibo Observatory Aerial View.jpg",
   "datei": "Arecibo Observatory Aerial View.jpg",
@@ -258,11 +272,18 @@
   "b": 509,
   "h": 420
  },
+ "banksy": {
+  "quelle": "Girl with Balloon (IMG 20230615 150813).jpg",
+  "datei": "Girl with Balloon (IMG 20230615 150813).jpg",
+  "urheber": "Monoxyde · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 560
+ },
  "barbie": {
-  "quelle": "wiki:Barbie",
-  "datei": "Barbie_Logo.svg",
-  "urheber": "Mattel, Inc. · Public domain · Wikimedia Commons",
-  "b": 671,
+  "quelle": "Barbie Doll Display at Barbie Expo Les Cours Mont-Royal.jpg",
+  "datei": "Barbie Doll Display at Barbie Expo Les Cours Mont-Royal.jpg",
+  "urheber": "Librarygurl · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 560,
   "h": 420
  },
  "barrierriff": {
@@ -355,6 +376,13 @@
   "urheber": "Franz Marc · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 562
+ },
+ "bobbycar": {
+  "quelle": "wiki:Bobby-Car",
+  "datei": "Big_bobby_car_rot.JPG",
+  "urheber": "4028mdk09 · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
  },
  "boettcherstrasse": {
   "quelle": "Lichtbringer böttcherstraße bremen 2019-04-19 -1.jpg",
@@ -504,10 +532,10 @@
   "h": 632
  },
  "buzzybee": {
-  "quelle": "Toy, pull-along (AM 1999.104.24-10).jpg",
-  "datei": "Toy, pull-along (AM 1999.104.24-10).jpg",
-  "urheber": "H.E. Ramsey & Co. Ltd · CC BY 4.0 · Wikimedia Commons",
-  "b": 630,
+  "quelle": "Busy buzzy bee (19187826754).jpg",
+  "datei": "Busy buzzy bee (19187826754).jpg",
+  "urheber": "Holly Victoria Norval · CC BY 2.0 · Wikimedia Commons",
+  "b": 606,
   "h": 420
  },
  "cablecar": {
@@ -551,6 +579,13 @@
   "urheber": "Unbekannt Unknown · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 530
+ },
+ "chauvet": {
+  "quelle": "wiki:Chauvet-Höhle",
+  "datei": "Chauvet´s_cave_horses.jpg",
+  "urheber": "Thomas T. from somewhere on Earth · CC BY-SA 2.0 · Wikimedia Commons",
+  "b": 424,
+  "h": 420
  },
  "cheops": {
   "quelle": "Kheops-Pyramid.jpg",
@@ -670,6 +705,13 @@
   "urheber": "Eddi Laumanns aka RX-Guru · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 420,
   "h": 630
+ },
+ "darksky": {
+  "quelle": "Mount John University Observatory (9618676129).jpg",
+  "datei": "Mount John University Observatory (9618676129).jpg",
+  "urheber": "Bernard Spragg. NZ from Christchurch, New Zealand · CC0 · Wikimedia Commons",
+  "b": 668,
+  "h": 420
  },
  "darvaza": {
   "quelle": "The Door to Hell.jpg",
@@ -1000,6 +1042,13 @@
   "b": 420,
   "h": 672
  },
+ "gangnam": {
+  "quelle": "Psy 2012.jpg",
+  "datei": "Psy 2012.jpg",
+  "urheber": "Eva Rinaldi · CC BY-SA 2.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 591
+ },
  "ggantija": {
   "quelle": "wiki:Ġgantija",
   "datei": "Ggantija_Temples,_Xaghra,_Gozo.jpg",
@@ -1161,6 +1210,20 @@
   "b": 420,
   "h": 518
  },
+ "happybirthday": {
+  "quelle": "wiki:Happy Birthday to You",
+  "datei": "Urfassung_des_HappyBirthdayLiedes.jpg",
+  "urheber": "Mildred J. Hill (1859–1916), Patty Smith Hill (1868–1946) · Bild-PD-alt · Wikimedia Commons",
+  "b": 542,
+  "h": 420
+ },
+ "harbourbridge": {
+  "quelle": "wiki:Auckland Harbour Bridge",
+  "datei": "AucklandHarbourBridge.jpg",
+  "urheber": "CC BY-SA 2.0 · Wikimedia Commons",
+  "b": 640,
+  "h": 400
+ },
  "harvey": {
   "quelle": "wiki:William Harvey",
   "datei": "Harvey_William_color.jpg",
@@ -1308,6 +1371,13 @@
   "b": 560,
   "h": 420
  },
+ "ikea": {
+  "quelle": "wiki:IKEA",
+  "datei": "Ikea_logo.svg",
+  "urheber": "IKEA International Group · Public domain · Wikimedia Commons",
+  "b": 614,
+  "h": 384
+ },
  "iloveny": {
   "quelle": "I Love New York.svg",
   "datei": "I Love New York.svg",
@@ -1406,6 +1476,13 @@
   "b": 672,
   "h": 420
  },
+ "kaikoura": {
+  "quelle": "Diving sperm whale near Kaikoura.jpg",
+  "datei": "Diving sperm whale near Kaikoura.jpg",
+  "urheber": "Mathijs van den Berg · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 628,
+  "h": 420
+ },
  "kakapo": {
   "quelle": "wiki:Kakapo",
   "datei": "Strigops_habroptilus_1.jpg",
@@ -1462,6 +1539,13 @@
   "b": 385,
   "h": 616
  },
+ "kellytarlton": {
+  "quelle": "wiki:Kelly Tarlton’s Sea Life Aquarium",
+  "datei": "Kelly_Tarlton's_Entrance_And_Shark_Bus.jpg",
+  "urheber": "Ingolfson · Public domain · Wikimedia Commons",
+  "b": 560,
+  "h": 420
+ },
  "kilimandscharo": {
   "quelle": "Mt. Kilimanjaro 12.2006.jpg",
   "datei": "Mt. Kilimanjaro 12.2006.jpg",
@@ -1489,6 +1573,13 @@
   "urheber": "Unbekannter Maler · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 581
+ },
+ "kleinerprinz": {
+  "quelle": "wiki:Der kleine Prinz",
+  "datei": "Littleprince.JPG",
+  "urheber": "Antoine de Saint-Exupéry · Bild-PD-alt · Wikimedia Commons",
+  "b": 343,
+  "h": 429
  },
  "klett": {
   "quelle": "wiki:Klettverschluss",
@@ -1686,6 +1777,13 @@
   "b": 523,
   "h": 420
  },
+ "locomotion": {
+  "quelle": "wiki:Stockton and Darlington Railway",
+  "datei": "Stockton_and_Darlington_seal.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author Uncredited image of a … · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 426
+ },
  "lorde": {
   "quelle": "wiki:Lorde",
   "datei": "Lorde_Glasto2025-9_(cropped).jpg",
@@ -1706,6 +1804,13 @@
   "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 565
+ },
+ "lyuba": {
+  "quelle": "wiki:Ljuba (Mammut)",
+  "datei": "Lyuba.jpg",
+  "urheber": "Matt Howry from Ardmore, OK, USA · CC BY 2.0 · Wikimedia Commons",
+  "b": 423,
+  "h": 420
  },
  "maathai": {
   "quelle": "wiki:Wangari Maathai",
@@ -1732,6 +1837,13 @@
   "quelle": "Magellan Strait 01.jpg",
   "datei": "Magellan Strait 01.jpg",
   "urheber": "Valmin · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
+ },
+ "manapouri": {
+  "quelle": "wiki:Kraftwerk Manapouri",
+  "datei": "Manapouri_Power_Station.jpg",
+  "urheber": "Jens Bludau · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 560,
   "h": 420
  },
@@ -1789,6 +1901,13 @@
   "datei": "West and East Germans at the Brandenburg Gate in 1989.jpg",
   "urheber": "Unknown photographer, Reproduction by Lear 21 in der Wiki… · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 557,
+  "h": 420
+ },
+ "maxmoritz": {
+  "quelle": "wiki:Max und Moritz",
+  "datei": "MaxMoritz.jpg",
+  "urheber": "Public domain · Wikimedia Commons",
+  "b": 647,
   "h": 420
  },
  "meroe": {
@@ -2064,6 +2183,13 @@
   "b": 632,
   "h": 420
  },
+ "otis": {
+  "quelle": "wiki:Elisha Graves Otis",
+  "datei": "Otis.jpg",
+  "urheber": "Unknown · Public domain · Wikimedia Commons",
+  "b": 364,
+  "h": 450
+ },
  "palme": {
   "quelle": "Palm Jumeirah on 8 May 2008 Pict 1.jpg",
   "datei": "Palm Jumeirah on 8 May 2008 Pict 1.jpg",
@@ -2204,6 +2330,13 @@
   "b": 420,
   "h": 529
  },
+ "pippi": {
+  "quelle": "wiki:Pippi Langstrumpf",
+  "datei": "Pippi_Langkous_in_Nederland_1.jpg",
+  "urheber": "Hans Peters für Anefo · CC0 · Wikimedia Commons",
+  "b": 633,
+  "h": 420
+ },
  "planetarium": {
   "quelle": "Hamburg Planetarium.jpg",
   "datei": "Hamburg Planetarium.jpg",
@@ -2212,10 +2345,10 @@
   "h": 560
  },
  "playmobil": {
-  "quelle": "wiki:Playmobil",
-  "datei": "MfKF-SPWz-Spielfiguren-IMG_9340.jpg",
-  "urheber": "Kandschwar · CC BY-SA 4.0 · Wikimedia Commons",
-  "b": 630,
+  "quelle": "Three Playmobil figures with contemporary clothes.jpg",
+  "datei": "Three Playmobil figures with contemporary clothes.jpg",
+  "urheber": "fdecomite · CC BY 2.0 · Wikimedia Commons",
+  "b": 560,
   "h": 420
  },
  "plunket": {
@@ -2722,6 +2855,13 @@
   "b": 630,
   "h": 420
  },
+ "tearaora": {
+  "quelle": "wiki:Te Araroa",
+  "datei": "Te_Araroa_(main_road).jpg",
+  "urheber": "Ulanwp · CC BY 3.0 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
+ },
  "teddy": {
   "quelle": "wiki:Steiff",
   "datei": "Steiff-Logo.jpg",
@@ -2777,6 +2917,13 @@
   "urheber": "Napoleon Sarony · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 563
+ },
+ "tetrapak": {
+  "quelle": "wiki:Tetra Pak",
+  "datei": "TetraPak-Logo_DE.svg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 420
  },
  "thonet14": {
   "quelle": "Thonet-modell 4KJ.jpg",
@@ -3217,6 +3364,20 @@
   "datei": "Rubik's cube resolved, solo.svg",
   "urheber": "User:Cbuckley · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 420,
+  "h": 420
+ },
+ "zealandia": {
+  "quelle": "Tuatara at Zealandia EcoSanctuary.jpg",
+  "datei": "Tuatara at Zealandia EcoSanctuary.jpg",
+  "urheber": "Judi Lapsley Miller · CC BY 4.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
+ "zoo": {
+  "quelle": "wiki:Wellington Zoo",
+  "datei": "Wellington_Zoo_Elephant_House.JPG",
+  "urheber": "Spawn Man · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 560,
   "h": 420
  },
  "zorb": {
