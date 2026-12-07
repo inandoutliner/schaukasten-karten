@@ -1,4 +1,11 @@
 {
+ "abba": {
+  "quelle": "wiki:ABBA",
+  "datei": "ABBA_-_TopPop_1974_5.png",
+  "urheber": "AVRO · CC BY-SA 3.0 nl · Wikimedia Commons",
+  "b": 493,
+  "h": 420
+ },
  "abeltasmanpark": {
   "quelle": "AbelTasmanFrenchmanBay.jpg",
   "datei": "AbelTasmanFrenchmanBay.jpg",
@@ -27,11 +34,25 @@
   "b": 420,
   "h": 566
  },
+ "akaroa": {
+  "quelle": "wiki:Akaroa",
+  "datei": "Akaroa_township.jpg",
+  "urheber": "J Montagu ( HerrSchnapps ) · CC BY 3.0 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
+ },
  "alaska": {
   "quelle": "Heinrich Berann NPS Panorama of Denali without labels.jpg",
   "datei": "Heinrich Berann NPS Panorama of Denali without labels.jpg",
   "urheber": "Heinrich C. Berann · Public domain · Wikimedia Commons",
   "b": 607,
+  "h": 420
+ },
+ "albatros": {
+  "quelle": "wiki:Taiaroa Head",
+  "datei": "Dunedin_-_Taiaroa_Head_4.jpg",
+  "urheber": "eyeintim · CC BY 2.0 · Wikimedia Commons",
+  "b": 560,
   "h": 420
  },
  "alhambra": {
@@ -140,11 +161,11 @@
   "h": 631
  },
  "artdeco": {
-  "quelle": "wiki:Napier (Neuseeland)",
-  "datei": "Napier_City_in_NZ_2017.svg",
-  "urheber": "Furfur · CC BY-SA 4.0 · Wikimedia Commons",
-  "b": 420,
-  "h": 578
+  "quelle": "Art Deco Centre Napier 1 (31711006941).jpg",
+  "datei": "Art Deco Centre Napier 1 (31711006941).jpg",
+  "urheber": "Tony Hisgett from Birmingham, UK · CC BY 2.0 · Wikimedia Commons",
+  "b": 553,
+  "h": 420
  },
  "artemisinin": {
   "quelle": "wiki:Tu Youyou",
@@ -235,6 +256,13 @@
   "datei": "Taller_Buddha_of_Bamiyan_before_and_after_destruction.jpg",
   "urheber": "Buddha Bamiyan 1963.jpg : UNESCO/A Lezine; Original uploa… · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 509,
+  "h": 420
+ },
+ "barbie": {
+  "quelle": "wiki:Barbie",
+  "datei": "Barbie_Logo.svg",
+  "urheber": "Mattel, Inc. · Public domain · Wikimedia Commons",
+  "b": 671,
   "h": 420
  },
  "barrierriff": {
@@ -356,6 +384,13 @@
   "b": 669,
   "h": 420
  },
+ "brahms": {
+  "quelle": "wiki:Johannes Brahms",
+  "datei": "JohannesBrahms.jpg",
+  "urheber": "C. Brasch , Berlin ( biography ) · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 550
+ },
  "brancusi": {
   "quelle": "wiki:Constantin Brâncuși",
   "datei": "Constantin_Brancusi_c.1905.jpg",
@@ -403,6 +438,13 @@
   "datei": "Havenwelten - Bremerhaven 01.jpg",
   "urheber": "H. Zell · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 610,
+  "h": 420
+ },
+ "bremerloch": {
+  "quelle": "wiki:Bremer Loch",
+  "datei": "RathausDomBuergerschaft-01.jpg",
+  "urheber": "Jürgen Howaldt · CC BY-SA 2.0 de · Wikimedia Commons",
+  "b": 630,
   "h": 420
  },
  "bremerrathaus": {
@@ -460,6 +502,13 @@
   "urheber": "Joi · CC-by 2.0 · Wikimedia Commons",
   "b": 420,
   "h": 632
+ },
+ "buzzybee": {
+  "quelle": "Toy, pull-along (AM 1999.104.24-10).jpg",
+  "datei": "Toy, pull-along (AM 1999.104.24-10).jpg",
+  "urheber": "H.E. Ramsey & Co. Ltd · CC BY 4.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
  },
  "cablecar": {
   "quelle": "wiki:Wellington Cable Car",
@@ -636,6 +685,13 @@
   "b": 672,
   "h": 420
  },
+ "david": {
+  "quelle": "wiki:David (Michelangelo)",
+  "datei": "Michelangelo's_David_-_right_view_2.jpg",
+  "urheber": "Commonists · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 616
+ },
  "dinoeier": {
   "quelle": "Resized pan-flaming-cropped2.jpg",
   "datei": "Resized pan-flaming-cropped2.jpg",
@@ -691,6 +747,13 @@
   "urheber": "Der ursprünglich hochladende Benutzer war Sonett72 in der… · Public domain · Wikimedia Commons",
   "b": 400,
   "h": 285
+ },
+ "earnslaw": {
+  "quelle": "wiki:TSS Earnslaw",
+  "datei": "TSS_Earnslaw_(backside).jpg",
+  "urheber": "Ulrich Lange, Bochum, Germany · CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 560,
+  "h": 420
  },
  "ebola": {
   "quelle": "wiki:Ebolavirus",
@@ -860,6 +923,13 @@
   "b": 630,
   "h": 420
  },
+ "flughafen": {
+  "quelle": "wiki:Flughafen Hamburg",
+  "datei": "Aerial_image_of_the_Hamburg_airport.jpg",
+  "urheber": "Carsten Steger · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 672,
+  "h": 420
+ },
  "frankfurterkueche": {
   "quelle": "Festung Ehrenbreitstein Frankfurter Küche (01).jpg",
   "datei": "Festung Ehrenbreitstein Frankfurter Küche (01).jpg",
@@ -963,6 +1033,13 @@
   "datei": "Old Arrowtown Otago NZ FZ200 (14123916507).jpg",
   "urheber": "Bernard Spragg. NZ from Christchurch, New Zealand · CC0 · Wikimedia Commons",
   "b": 672,
+  "h": 420
+ },
+ "gondel": {
+  "quelle": "Skyline Queenstown Gondola.jpg",
+  "datei": "Skyline Queenstown Gondola.jpg",
+  "urheber": "Skyline Enterprises NZ · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 559,
   "h": 420
  },
  "google": {
@@ -1126,6 +1203,13 @@
   "b": 634,
   "h": 420
  },
+ "hertz": {
+  "quelle": "wiki:Heinrich Hertz",
+  "datei": "HEINRICH_HERTZ.JPG",
+  "urheber": "Robert Krewaldt, Kaiserplatz 16, Bonn · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 549
+ },
  "herztransplantation": {
   "quelle": "Groote Schuur Hospital.jpg",
   "datei": "Groote Schuur Hospital.jpg",
@@ -1175,6 +1259,13 @@
   "b": 630,
   "h": 420
  },
+ "honeheke": {
+  "quelle": "wiki:Hone Heke",
+  "datei": "HoneHeke1845.jpg",
+  "urheber": "Merrett, Joseph Jenner, 1816?-1854 · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 672
+ },
  "hsv": {
   "quelle": "RK 1009 9831 Volksparkstadion.jpg",
   "datei": "RK 1009 9831 Volksparkstadion.jpg",
@@ -1189,12 +1280,26 @@
   "b": 630,
   "h": 420
  },
- "hymne": {
-  "quelle": "wiki:God Defend New Zealand",
-  "datei": "God_Defend_New_Zealand_(Aotearoa)_Sheet_Music.svg",
-  "urheber": "theFIZZYnator · CC BY-SA 4.0 · Wikimedia Commons",
-  "b": 522,
+ "hubschrauber": {
+  "quelle": "wiki:Focke-Wulf Fw 61",
+  "datei": "Fw_61_V.JPG",
+  "urheber": "CC BY-SA 3.0 · Wikimedia Commons",
+  "b": 671,
   "h": 420
+ },
+ "hummel": {
+  "quelle": "wiki:Hans Hummel",
+  "datei": "Hummelbrunnen_in_Hamburg-Neustadt.jpg",
+  "urheber": "Hinnerk11 · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 630
+ },
+ "hymne": {
+  "quelle": "Thomas Bracken, 1882.jpg",
+  "datei": "Thomas Bracken, 1882.jpg",
+  "urheber": "Photographic copy of a montage of photographic portraits … · Public domain · Wikimedia Commons",
+  "b": 372,
+  "h": 509
  },
  "ibnbattuta": {
   "quelle": "Tangier Medina (39929539205).jpg",
@@ -1250,6 +1355,13 @@
   "datei": "CB_Upper_Falls.png",
   "urheber": "Pgbk87 · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 671,
+  "h": 420
+ },
+ "jahr2000": {
+  "quelle": "Gisborne NZ Sunrise Waikanae Beach.jpg",
+  "datei": "Gisborne NZ Sunrise Waikanae Beach.jpg",
+  "urheber": "Ray Sheldrake: GisborneSpecials.co.nz · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 560,
   "h": 420
  },
  "jazz": {
@@ -1364,12 +1476,26 @@
   "b": 563,
   "h": 420
  },
+ "kiwipolitur": {
+  "quelle": "1930s tin of Kiwi Boot Polish made in England by The Kiwi Polish Co Pty Ltd.jpg",
+  "datei": "1930s tin of Kiwi Boot Polish made in England by The Kiwi Polish Co Pty Ltd.jpg",
+  "urheber": "R. Henrik Nilsson · CC BY 4.0 · Wikimedia Commons",
+  "b": 422,
+  "h": 420
+ },
  "klavier": {
   "quelle": "wiki:Bartolomeo Cristofori",
   "datei": "Bartolomeo_Cristofori.jpg",
   "urheber": "Unbekannter Maler · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 581
+ },
+ "klett": {
+  "quelle": "wiki:Klettverschluss",
+  "datei": "Velcro_Hooks.jpg",
+  "urheber": "Alexander Klink · CC BY 3.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
  },
  "klimahaus": {
   "quelle": "Klimahaus Bremerhaven 01.jpg",
@@ -1707,6 +1833,13 @@
   "b": 420,
   "h": 626
  },
+ "monalisaklau": {
+  "quelle": "wiki:Vincenzo Peruggia",
+  "datei": "Vincenzo_peruggia.jpg",
+  "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 461
+ },
  "mondlandung": {
   "quelle": "Aldrin Apollo 11.jpg",
   "datei": "Aldrin Apollo 11.jpg",
@@ -1734,6 +1867,13 @@
   "urheber": "Dean Franklin · Public domain · Wikimedia Commons",
   "b": 630,
   "h": 420
+ },
+ "mozart": {
+  "quelle": "wiki:Wolfgang Amadeus Mozart",
+  "datei": "The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg",
+  "urheber": "Johann Nepomuk della Croce · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 560
  },
  "mp3": {
   "quelle": "S1 mp3 player example.jpg",
@@ -1980,6 +2120,13 @@
   "b": 420,
   "h": 579
  },
+ "pavlova": {
+  "quelle": "Pavlova garnished with cream and strawberries.jpg",
+  "datei": "Pavlova garnished with cream and strawberries.jpg",
+  "urheber": "brett jordan · CC BY 2.0 · Wikimedia Commons",
+  "b": 531,
+  "h": 420
+ },
  "pawlow": {
   "quelle": "wiki:Iwan Petrowitsch Pawlow",
   "datei": "Ivan_Pavlov_NLM3.jpg",
@@ -2000,6 +2147,13 @@
   "urheber": "Crulina 98 · CC BY-SA 3.0 · Wikimedia Commons",
   "b": 437,
   "h": 420
+ },
+ "pennyblack": {
+  "quelle": "wiki:Penny Black",
+  "datei": "Penny_black.jpg",
+  "urheber": "General Post Office of the United Kingdom of Great Britai… · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 489
  },
  "perle": {
   "quelle": "1665 Girl with a Pearl Earring.jpg",
@@ -2057,12 +2211,33 @@
   "b": 420,
   "h": 560
  },
+ "playmobil": {
+  "quelle": "wiki:Playmobil",
+  "datei": "MfKF-SPWz-Spielfiguren-IMG_9340.jpg",
+  "urheber": "Kandschwar · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
+ "plunket": {
+  "quelle": "Frederic Truby King.jpg",
+  "datei": "Frederic Truby King.jpg",
+  "urheber": "Unknown, From: Semi-centennial volume of the American Ped… · CC BY 4.0 · Wikimedia Commons",
+  "b": 420,
+  "h": 643
+ },
  "pockenende": {
   "quelle": "Smallpox virus virions TEM PHIL 1849.JPG",
   "datei": "Smallpox virus virions TEM PHIL 1849.JPG",
   "urheber": "Content Providers(s): CDC/ Dr. Fred Murphy; Sylvia Whitfield · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 457
+ },
+ "pokarekare": {
+  "quelle": "Paraire-Tomoana.jpg",
+  "datei": "Paraire-Tomoana.jpg",
+  "urheber": "Samuel Carnell 1900 · Public domain · Wikimedia Commons",
+  "b": 345,
+  "h": 471
  },
  "polio": {
   "quelle": "wiki:Jonas Salk",
@@ -2105,6 +2280,13 @@
   "urheber": "Autor/-in unbekannt Unknown author · Public domain · Wikimedia Commons",
   "b": 508,
   "h": 318
+ },
+ "quastenflosser": {
+  "quelle": "wiki:Quastenflosser",
+  "datei": "Latimeria_Paris.jpg",
+  "urheber": "sybarite48 · CC BY 2.0 · Wikimedia Commons",
+  "b": 632,
+  "h": 420
  },
  "radio": {
   "quelle": "Westend Haus des Rundfunks Mikrofon.jpg",
@@ -2169,6 +2351,13 @@
   "b": 420,
   "h": 672
  },
+ "rosetta": {
+  "quelle": "wiki:Stein von Rosette",
+  "datei": "2007-08-27_Rosetta_Stone_London_0309.JPG",
+  "urheber": "Olaf Herrmann · Copyrighted free use · Wikimedia Commons",
+  "b": 420,
+  "h": 672
+ },
  "ross": {
   "quelle": "wiki:Ronald Ross",
   "datei": "Ronald_Ross.jpg",
@@ -2182,6 +2371,13 @@
   "urheber": "Time Life Pictures · Public domain · Wikimedia Commons",
   "b": 420,
   "h": 564
+ },
+ "rugbywm": {
+  "quelle": "wiki:Rugby-Union-Weltmeisterschaft 1987",
+  "datei": "Rugby_World_Cup_Trophy.JPG",
+  "urheber": "Carrington & Co, London (trophy, based on the cup and cov… · Public domain · Wikimedia Commons",
+  "b": 420,
+  "h": 632
  },
  "rutherford": {
   "quelle": "Ernest Rutherford LOC.jpg",
@@ -2201,6 +2397,13 @@
   "quelle": "A Saxophone.jpg",
   "datei": "A Saxophone.jpg",
   "urheber": "Sally V · CC BY-SA 4.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
+ "schaffer": {
+  "quelle": "wiki:Schaffermahlzeit",
+  "datei": "Schaffermahlzeit_2009-08.jpg",
+  "urheber": "rudimente · CC BY-SA 2.0 · Wikimedia Commons",
   "b": 630,
   "h": 420
  },
@@ -2351,6 +2554,13 @@
   "b": 672,
   "h": 420
  },
+ "spritze": {
+  "quelle": "Baxa syringe.jpg",
+  "datei": "Baxa syringe.jpg",
+  "urheber": "多多123 · CC BY 4.0 · Wikimedia Commons",
+  "b": 632,
+  "h": 420
+ },
  "stadtmusikanten": {
   "quelle": "Stadtmusikanten 1 Herrfurth 500x804.jpg",
   "datei": "Stadtmusikanten 1 Herrfurth 500x804.jpg",
@@ -2449,6 +2659,13 @@
   "b": 560,
   "h": 420
  },
+ "swanndri": {
+  "quelle": "Swanndri JohnMack logo 1960s.jpg",
+  "datei": "Swanndri JohnMack logo 1960s.jpg",
+  "urheber": "Rudolph89 · CC BY 4.0 · Wikimedia Commons",
+  "b": 446,
+  "h": 420
+ },
  "taipei101": {
   "quelle": "wiki:Taipei 101",
   "datei": "Taipei_101_2009_amk-EditMylius.jpg",
@@ -2497,6 +2714,27 @@
   "urheber": "IssamBarhoumi · CC BY-SA 4.0 · Wikimedia Commons",
   "b": 420,
   "h": 630
+ },
+ "taupo": {
+  "quelle": "Lake Taupo and Waikato River aerial view.jpg",
+  "datei": "Lake Taupo and Waikato River aerial view.jpg",
+  "urheber": "Phillip Capper from Wellington, New Zealand · CC BY 2.0 · Wikimedia Commons",
+  "b": 630,
+  "h": 420
+ },
+ "teddy": {
+  "quelle": "wiki:Steiff",
+  "datei": "Steiff-Logo.jpg",
+  "urheber": "Grey Geezer · Public domain · Wikimedia Commons",
+  "b": 471,
+  "h": 411
+ },
+ "tekanawa": {
+  "quelle": "wiki:Kiri Te Kanawa",
+  "datei": "Kiri_Te_Kanawa_2013_(cropped).jpg",
+  "urheber": "New Zealand Government, Office of the Governor-General · CC BY 4.0 · Wikimedia Commons",
+  "b": 340,
+  "h": 504
  },
  "tenere": {
   "quelle": "Arbre-du-tenere-1961.jpg",
@@ -2650,6 +2888,13 @@
   "datei": "Harry Beck's tube map at Finchley central tube station - geograph.org.uk - 6206154.jpg",
   "urheber": "Mike Quinn · CC BY-SA 2.0 · Wikimedia Commons",
   "b": 560,
+  "h": 420
+ },
+ "ueberseemuseum": {
+  "quelle": "wiki:Übersee-Museum Bremen",
+  "datei": "Bremen-Uebersee-Museum_1.jpg",
+  "urheber": "Jürgen Howaldt · CC BY-SA 2.0 de · Wikimedia Commons",
+  "b": 636,
   "h": 420
  },
  "ulughbeg": {
